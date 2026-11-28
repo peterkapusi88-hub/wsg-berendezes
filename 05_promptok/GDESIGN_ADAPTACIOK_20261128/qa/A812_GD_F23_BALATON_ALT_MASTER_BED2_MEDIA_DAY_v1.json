@@ -1,0 +1,68 @@
+{
+  "id": "A812_GD_F23_BALATON_ALT_MASTER_BED2_MEDIA_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "fő háló",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "BED2_MEDIA",
+  "physical_camera": "BED2_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_ALT_MASTER_BED2_MEDIA_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Ellenirányú funkciónézet azonos anyagokkal. A 05.1-ből látható fürdő és a 05.2-ből látható mosóhelyiség beépített forráskapcsolattal egyeztetett; gyerekszobánál a régi médiabútor helyén tanulóasztal.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Both smaller rooms covered in four functions HERO/MEDIA; mainbed option DAY/NIGHT both cameras, original single/double footprint retained.",
+      "Bathroom08 sourcecompanion linked; side-by-side utility appliances retained; function-dependent doorway peeks updated without importing headwall.",
+      "Wardrobe diagonals and rug shape/color drift corrected; fine stone/fabric patterns and minor reflected/decor differences remain. Geometry/cost not metrically validated."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_ALT_MASTER_BED2_MEDIA_DAY_v1.png",
+  "sha256": "a1c2b700e0947e440fd2ccd8280a57c9738f7c1033c03d8ca2dffbb6b8a61d7f",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "sha256": "1e3e7fb694e43dd5171d4b038d9dc84b7fa6958cf1b1740326820baba67d0bd5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_ALT_MASTER_BED2_HERO_DAY_v1.png",
+      "sha256": "db14d3d045ad6d0dcd6b24a6e228e22dd371a882649add878623d88cc9505457"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_UTILITY_HERO_DAY_v1.png",
+      "sha256": "9c4bf24fb48075b55d6b50688b34509f8f04ba7bc113b06fc3e71d2f48bc7cf5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+      "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+      "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+    }
+  ],
+  "prompt_sha256": "6a3a9fc728f716e4f6037b91302188ff16058e01da4af3fc896e9cd5b8729e61",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "source_album_ids": [
+    "GD115"
+  ]
+}
