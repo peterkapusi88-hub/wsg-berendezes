@@ -1,0 +1,53 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED2_MEDIA_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "fő háló",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "BED2_MEDIA",
+  "physical_camera": "BED2_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED2_MEDIA_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Az A812 05.2 szobája négy egymást kizáró funkcióval. A meglévő nyílászáró és az eredeti ágytengely megtartásával; méretezett tervben ellenőrizendő.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell/camera, glazing and door footprints visually retained.",
+      "Four mutually exclusive room functions, both main-bedroom DAY/NIGHT pairs, four utility connected-role views.",
+      "Utility preserves two side-by-side machines and original white fixtures; slat-wall leakage corrected in child/dressing glimpses.",
+      "Fine decor, machine-control details, reflections and wood grain vary across viewpoints.",
+      "Bed/desk/wardrobe clearances, exact furniture dimensions, real skyline micro-details and budget require measured validation."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED2_MEDIA_NIGHT_v1.png",
+  "sha256": "a1fa5d1c4faec56d03392c86b9c37fc22d3365ef3ecf7fee57e4c828582a83d5",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED2_MEDIA_DAY_v1.png",
+      "sha256": "145a485b52527e327291e6047fa5b141b366714b65b2b34e071d555f98038338"
+    }
+  ],
+  "prompt_sha256": "cef46fb1ea594489c9b665005953ac025505b3063ae2c838df4744365588f22c",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "source_album_ids": [
+    "GD107",
+    "GD2023_02"
+  ]
+}

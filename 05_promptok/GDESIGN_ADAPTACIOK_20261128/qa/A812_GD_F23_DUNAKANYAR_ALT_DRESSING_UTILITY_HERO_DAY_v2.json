@@ -1,0 +1,95 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v2",
+  "apartment": "A812",
+  "physical_room": "06.1",
+  "function": "háztartási helyiség",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "DEPENDENT_VIEW_OF_ROOM_FUNCTION_ALTERNATIVE",
+  "adaptation_notes_hu": "A háztartási helyiség változatlan; csak a 05.2 szoba ajtón át látható részlete követi a választott funkciót.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell/camera, glazing and door footprints visually retained.",
+      "Four mutually exclusive room functions, both main-bedroom DAY/NIGHT pairs, four utility connected-role views.",
+      "Utility preserves two side-by-side machines and original white fixtures; slat-wall leakage corrected in child/dressing glimpses.",
+      "Fine decor, machine-control details, reflections and wood grain vary across viewpoints.",
+      "Bed/desk/wardrobe clearances, exact furniture dimensions, real skyline micro-details and budget require measured validation."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_role": "DRESSING",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "DEPENDENT_VIEW_OF_ROOM_FUNCTION_ALTERNATIVE",
+      "adaptation_notes_hu": "A háztartási helyiség változatlan; csak a 05.2 szoba ajtón át látható részlete követi a választott funkciót.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "DRESSING",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+      ],
+      "sha256": "a7d1428c168ea3301eb46d1b048a16d50a664c0eb3cae84dedde9bd74d7abd6e",
+      "failure": "Connected doorway exposed black slat wall inconsistent with original side-wall geometry; restore light greige side wall."
+    }
+  ],
+  "sha256": "728107abccb54c55d2c02061123a0dd479295b7caf986e2a92c2cd0f72e34e1f",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_UTILITY_HERO_DAY_v1.png",
+      "sha256": "a7d1428c168ea3301eb46d1b048a16d50a664c0eb3cae84dedde9bd74d7abd6e"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_UTILITY_HERO_DAY_v1.png",
+      "sha256": "c643b495fd4f75fe82d8c48aa389090a490e121fb9c0727261e5707c75c67e45"
+    }
+  ],
+  "prompt_sha256": "87b4d06413275f0bf1fb34b5913cf015466106957bb9da7f283e1e82fbf31732",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_02"
+  ]
+}
