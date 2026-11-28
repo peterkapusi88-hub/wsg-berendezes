@@ -1,0 +1,56 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_ALT_CHILD_MASTER_GARD3_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "10.3",
+  "function": "gardrób",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "GARD3_HERO",
+  "physical_camera": "GARD3_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_GARD3_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_CHILD_MASTER_GARD3_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_DEPENDENT_VIEW_UPDATE",
+  "adaptation_notes_hu": "A fő hálóhoz kapcsolódó meglévő gardrób új világos fa frontokat kap. A tükör és az ajtó helye marad; a belátás a Dunakanyar hálóváltozatát követi.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell/cameras retained; mutually exclusive functions in physical room05.3.",
+      "Child single-bed axis/desk, study recliner/desk/shelves, dressing cabinetry/bench/mirror visually checked across views.",
+      "Dependent GARD3 glimpse updated; study glimpse corrected to retain original beige wall plane.",
+      "Exact metrics, mirror optical reconstruction, joinery and costs remain unvalidated."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_CHILD_MASTER_GARD3_NIGHT_v1.png",
+  "dependent_function_alternative_group": "A812_05.3",
+  "related_room_function": "gyerekszoba",
+  "sha256": "361a9f38095144774ebb058fe5240ef0c9a633366dd280553a3120a7d8d3ef8f",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_GARD3_HERO_NIGHT_v1.png",
+      "sha256": "4e1428aa62844058c31a43f37300d13fffdb163ea3d4672c34ba2b678b5f5e5e"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+      "sha256": "2a9f88c0d592dcb5cdc3c530113de66129940dfeb623d1e6664717037e695054"
+    }
+  ],
+  "prompt_sha256": "92289ca8bfc1e21fd9f137da2ee5afe4822662f741c3ac35831dd89be555c059",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "source_album_ids": [
+    "GD107",
+    "GD2023_02"
+  ]
+}

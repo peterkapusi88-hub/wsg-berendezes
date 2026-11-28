@@ -1,0 +1,58 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_ALT_STUDY_MASTER_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.3",
+  "function": "dolgozó",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "MASTER_HERO",
+  "physical_camera": "MASTER_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_STUDY_MASTER_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Az A812 05.3 szobájának egymást helyettesítő funkcióváltozata a Dunakanyar anyagaival; a kapcsolódó gardrób ajtón át látható részlete külön nézetben követi.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell/cameras retained; mutually exclusive functions in physical room05.3.",
+      "Child single-bed axis/desk, study recliner/desk/shelves, dressing cabinetry/bench/mirror visually checked across views.",
+      "Dependent GARD3 glimpse updated; study glimpse corrected to retain original beige wall plane.",
+      "Exact metrics, mirror optical reconstruction, joinery and costs remain unvalidated."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+  "function_alternative_group": "A812_05.3",
+  "sha256": "8eb7db442eaf02ee4ec773516ff22e145b4d5fef1289c018c45461a2cbcf4bef",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_MASTER_HERO_DAY_v1.png",
+      "sha256": "b855d2fb7814960c2dbad58ab773f592457da58d96ca20e27072ad53ec39930e"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_ALT_STUDY_Cam_04_DAY_v1.png",
+      "sha256": "f9ffb97a2ea487e2ab42811b385fa163be7825f8347d9678321fbf739fab044d"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+      "sha256": "5038d3b3da8bf54429d7eb221effff6d661db1988554c6733c2585fae434d68d"
+    }
+  ],
+  "prompt_sha256": "70a90d863dfa91fb17879dd8eb7cac047a5ed7cc062f200bcd25d5871816c18b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "source_album_ids": [
+    "GD107"
+  ]
+}
