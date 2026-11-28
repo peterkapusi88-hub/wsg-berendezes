@@ -1,0 +1,50 @@
+{
+  "id": "A902_GD_F23_DUNAKANYAR_Cam_10_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "06.2",
+  "function": "fürdő",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": "M25_LIGHT_SPA",
+  "camera_id": "Cam_10",
+  "physical_camera": "Cam_10",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_DUNAKANYAR_Cam_10_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_PAIRING_NOT_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A GD048 külön fürdőprojekt kreatív forrástárs. A bordázott mosdóbútor és az integrált medence részleteit használjuk, a saját fürdő burkolataival, üvegével és berendezési helyeivel. A függesztékek, kád és új mennyezeti pontok nem kerülnek át.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Existing tiles, shower, glass line and original vanity footprint visually retained.",
+      "Integrated stone basin and fluted dark fronts derive from separate GD048 companion; light oak upper cabinet is creative palette adaptation.",
+      "Glass reflection is conceptual; metric glass width, watertight joinery and electrical feasibility not validated."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_Cam_10_NIGHT_v1.png",
+  "sha256": "e620791d4d8ef20c89da181d9815d957065d36f6397a9e0120fd63f3d5d71068",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+      "sha256": "6cd5a90b3a90d2b1a1998e65c29c2212ebb7a88c53e87885ad6e65836d7830ab"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+      "sha256": "24a8af6d871edaca62688dfd202fd7122cefe1267597146ac1977d544bbe0cd7"
+    }
+  ],
+  "prompt_sha256": "2e357e879415452c9562d076e64ec2ee632b10e9934079a814a9b6e736ec96d5",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+  ],
+  "source_album_ids": [
+    "GD048"
+  ]
+}
