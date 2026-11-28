@@ -1,0 +1,39 @@
+{
+  "style_id": "GD_F23_BALATON",
+  "label": "Balaton-parti kislakás – kő, réz és konyak",
+  "verified_same_project_albums": [
+    "GD116",
+    "GD115"
+  ],
+  "identity_evidence": "GD116 names Balaton-parti kislakás; GD115 caption explicitly continues this apartment.",
+  "proposed_creative_companions": [
+    {
+      "module_id": "M23_ROCK_MASTER",
+      "album_id": "GD105",
+      "scope": [
+        "bath",
+        "optional master module"
+      ],
+      "same_project": false
+    },
+    {
+      "module_id": "M25_ENTRY_ROCK",
+      "album_id": "GD037",
+      "scope": [
+        "entry"
+      ],
+      "same_project": false
+    }
+  ],
+  "appearance_hu": [
+    "Világosszürke rusztikus kőpanelek a meglévő dekorációs felületek helyén.",
+    "Taupe fa, finom bordázott szekrényfrontok; konyhában greige síkfront és sötét szürkén erezett kő.",
+    "Középszürke szövött kanapé, grafit párnák, fekete kőtömb dohányzóasztal.",
+    "Konyakbőr étkezőszékek fekete szánkótalppal, taupe fa téglalap étkezőasztal, vékony réz Y-ágas lámpa.",
+    "Hálóban konyak párnázott fejvég, grafitszürke ágynemű, fekete-taupe éjjeliszekrény."
+  ],
+  "geometry_rule": "Original apartment shell/cameras/real skyline/white ceilings and original floors fixed; source architecture not copied.",
+  "lighting_rule": "Existing points only, 2200–2700K furniture light. Living and mainbed DAY/NIGHT all cameras.",
+  "role_policy": "Every feasible dry room role is mutually exclusive, A902 only physical05.1. No extra room.",
+  "budget": "A811/A8129M+1Mreserve, A90218M+2Mreserve; not yet product/costvalidated"
+}

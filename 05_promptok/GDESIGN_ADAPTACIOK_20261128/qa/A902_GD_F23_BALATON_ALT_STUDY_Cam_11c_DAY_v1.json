@@ -1,0 +1,58 @@
+{
+  "id": "A902_GD_F23_BALATON_ALT_STUDY_Cam_11c_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "dolgozó",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_STUDY_Cam_11c_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+      "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+      "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+      "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+      "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+    ]
+  },
+  "function_alternative_group": "A902_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_11c_DAY_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1.png"
+  ],
+  "sha256": "8e722eb43f56d7d2b6a7d24794f4968885f4694be985e6852fe8ede040a1d37e",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_DAY_v1.png",
+      "sha256": "fc31a4446a96520d5b548d4c685d3d429a974b71628ad32ba74aed05d8e3d96e"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1.png",
+      "sha256": "36cbc7d96765a949412e09d5f440d2ac30ba68b1e7a51ceeb69c87400bfeb75f"
+    }
+  ],
+  "prompt_sha256": "2cc22e4077ea4970b546b08565ce7ce932adc9b740332845be9b0a7711ed16c5",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg"
+  ],
+  "source_album_ids": [
+    "GD116"
+  ]
+}

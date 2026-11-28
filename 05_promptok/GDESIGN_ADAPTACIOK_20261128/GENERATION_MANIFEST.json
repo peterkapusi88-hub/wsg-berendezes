@@ -12848,6 +12848,980 @@
         "GD048",
         "GD107"
       ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_02_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_02",
+      "physical_camera": "Cam_02",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_02_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A GD116 nappalijának rusztikus világos kőfala, taupe bútorai, szürke kanapéja és sötét kőtömb asztala az A902 eredeti bútorhelyein. A réz ágvilágítás meglévő kiállásra adaptálva.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_DAY_v1.png",
+      "sha256": "2c1634640f2e1a03f1d60ab81e377f8e1ee77feac98d209f5e734d2d95f0d88a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+          "sha256": "294a9a548483b7c181acd15e85579e66d75ce9143fdbcccacbd8a215ed1d9158"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+          "sha256": "67bcf88527c8992ee379b29813b130bc56194758429581443cb5287c33cb1340"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+          "sha256": "3a7c7ee7e019a0f665a92ed89701799bcdd56fc927dff530fb5ca39f8f8b08f9"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+          "sha256": "990673b275825aa98c9c27f815ea6811fe97a089ade705dc7f5959a33d8e8b58"
+        }
+      ],
+      "prompt_sha256": "ae184eac562e7d81407b461a321766d2f2df43e97adae7a6c40609e0980301d0",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A GD115 igazolt folytatás: konyak párnázott fejvég, grafitszürke textil és taupe fa az eredeti hálóhelyen. A kért gömblámpák és fejvégfény megmaradnak; a forrás új fali kiállásait nem másoljuk.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png",
+      "sha256": "e03f9ca3e15f26b432bdff37101cd36e5de40b5bb22f0f6f3f2f571bd10dbf67",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+          "sha256": "5c1c2d182e378986508969a2d9b73cff49ed1de12ee30a6e36b08ee8318dda76"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+          "sha256": "f3e7ebe3e131741149107423cb007aa6be2153b0ed10e3d7184b93e987678d04"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+          "sha256": "01348dd19a7ec1d39d96be1296dd986c44745b180dd3d53c6c5712d007019502"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+          "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+        }
+      ],
+      "prompt_sha256": "1de3a7bd369bddab668b89af4db0c29e94b743582b4c9e111a7fa7e1762ebe28",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_12_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_12",
+      "physical_camera": "Cam_12",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_12_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_12_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Az A902 változatlan étkező-konyhája: négy konyakbőr szék, taupe asztal, réz ágvilágítás és sötét kő, a GD116 alapján.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_12_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_DAY_v1.png"
+      ],
+      "sha256": "15ec8677ee1f88048db3ef5bb8258093256ca978bcdd1100d98661812619f750",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_12_v1.png",
+          "sha256": "1324984fcbd660f789a9d9add520dfee471f81d439df3053e9654ac8fc331652"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_DAY_v1.png",
+          "sha256": "2c1634640f2e1a03f1d60ab81e377f8e1ee77feac98d209f5e734d2d95f0d88a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+          "sha256": "990673b275825aa98c9c27f815ea6811fe97a089ade705dc7f5959a33d8e8b58"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+          "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+        }
+      ],
+      "prompt_sha256": "8d1f39744612ed967275d12d07f89c7e210daacec163b69f8881c79594a37007",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Ugyanazon háló ellenirányú nézete a valós városi kilátással, a GD115 anyagaival.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png"
+      ],
+      "sha256": "fc31a4446a96520d5b548d4c685d3d429a974b71628ad32ba74aed05d8e3d96e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+          "sha256": "04e626cef893663e7d0fa1fa4ec892fa0f2ee62c3e697531d26b917e577f9d8d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png",
+          "sha256": "e03f9ca3e15f26b432bdff37101cd36e5de40b5bb22f0f6f3f2f571bd10dbf67"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+          "sha256": "01348dd19a7ec1d39d96be1296dd986c44745b180dd3d53c6c5712d007019502"
+        }
+      ],
+      "prompt_sha256": "a6ddfdeabe1212a77ce18ef9537107159bb51de1ae7b63dbe23d200c7b5a7293",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_03_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_03",
+      "physical_camera": "Cam_03",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_03_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_03_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Az eredeti két párhuzamos konyhasor, szabad közlekedősáv és géphelyek; a GD116 greige–taupe–sötétkő anyagaival.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_03_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_12_DAY_v1.png"
+      ],
+      "sha256": "f81f66a5d354550d07bec78a30c77fa9f848b4901a6dd645a15607701f706d4d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_03_v1.png",
+          "sha256": "1a32b8028488754e43cf8734d8994858127bdff9863a5dec89b359af6871556a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_12_DAY_v1.png",
+          "sha256": "15ec8677ee1f88048db3ef5bb8258093256ca978bcdd1100d98661812619f750"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg",
+          "sha256": "9b914cb25a12a4185878aa29320cb068fea84e1ac0fffdc68f36319f9a3c8c81"
+        }
+      ],
+      "prompt_sha256": "8d6596fbb8cf97631252b61e55454e24e584395396abb5c5531035fef6cbd483",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_02_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_02",
+      "physical_camera": "Cam_02",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_02_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A GD116 nappalijának rusztikus világos kőfala, taupe bútorai, szürke kanapéja és sötét kőtömb asztala az A902 eredeti bútorhelyein. A réz ágvilágítás meglévő kiállásra adaptálva.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_NIGHT_v1.png",
+      "sha256": "56acd94e92f806c88d0c67084c4bb9717f737b027d4090f8d78fa640a7891ad3",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_DAY_v1.png",
+          "sha256": "2c1634640f2e1a03f1d60ab81e377f8e1ee77feac98d209f5e734d2d95f0d88a"
+        }
+      ],
+      "prompt_sha256": "ecb50f350383135a5e99a4d5228ff0bffa5bc25271ca6416c546b21eb4f56e1e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_12_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_12",
+      "physical_camera": "Cam_12",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_12_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_12_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Az A902 változatlan étkező-konyhája: négy konyakbőr szék, taupe asztal, réz ágvilágítás és sötét kő, a GD116 alapján.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_12_NIGHT_v1.png",
+      "sha256": "fc72952144f69dfe85fb1ef0fd63ea55e7f2e89785e822da067a6461d9a2eb41",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_12_DAY_v1.png",
+          "sha256": "15ec8677ee1f88048db3ef5bb8258093256ca978bcdd1100d98661812619f750"
+        }
+      ],
+      "prompt_sha256": "ecb50f350383135a5e99a4d5228ff0bffa5bc25271ca6416c546b21eb4f56e1e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_04_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_04_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A GD115 igazolt folytatás: konyak párnázott fejvég, grafitszürke textil és taupe fa az eredeti hálóhelyen. A kért gömblámpák és fejvégfény megmaradnak; a forrás új fali kiállásait nem másoljuk.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_NIGHT_v1.png",
+      "sha256": "258c216168bf1ef25b7101c2de1f6af149aa81695f4b6cd6988abe7fc5e8f55b",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png",
+          "sha256": "e03f9ca3e15f26b432bdff37101cd36e5de40b5bb22f0f6f3f2f571bd10dbf67"
+        }
+      ],
+      "prompt_sha256": "3a6bc7670cd932387eacff8223650770384ff7a62ca58935bfbcd4e4388f07f6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_11c_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_11c_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Ugyanazon háló ellenirányú nézete a valós városi kilátással, a GD115 anyagaival.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_NIGHT_v1.png",
+      "sha256": "6facbd7e3af68a7cc96c384cbabc0edd9293dc6b4cc0ede9efa64e2cac2b6bb2",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_DAY_v1.png",
+          "sha256": "fc31a4446a96520d5b548d4c685d3d429a974b71628ad32ba74aed05d8e3d96e"
+        }
+      ],
+      "prompt_sha256": "3a6bc7670cd932387eacff8223650770384ff7a62ca58935bfbcd4e4388f07f6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_03_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_03",
+      "physical_camera": "Cam_03",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_03_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_03_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Az eredeti két párhuzamos konyhasor, szabad közlekedősáv és géphelyek; a GD116 greige–taupe–sötétkő anyagaival.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_12_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_03_NIGHT_v1.png",
+      "sha256": "8a3b96b9007a5e502e1ce068056bcb1cda70d925d7b87dbd5c43baf1d429e9c1",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_03_DAY_v1.png",
+          "sha256": "f81f66a5d354550d07bec78a30c77fa9f848b4901a6dd645a15607701f706d4d"
+        }
+      ],
+      "prompt_sha256": "ecb50f350383135a5e99a4d5228ff0bffa5bc25271ca6416c546b21eb4f56e1e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_ALT_CHILD_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_CHILD_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_CHILD_Cam_04_DAY_v1.png",
+      "function_alternative_group": "A902_05.1",
+      "sha256": "657e0149537b6c58356b8ee5af00ed95fd826a50c45744f5102b3f98c4346fca",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png",
+          "sha256": "e03f9ca3e15f26b432bdff37101cd36e5de40b5bb22f0f6f3f2f571bd10dbf67"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+          "sha256": "01348dd19a7ec1d39d96be1296dd986c44745b180dd3d53c6c5712d007019502"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+          "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+        }
+      ],
+      "prompt_sha256": "67044d3cf1806eed758cc311a91f2147b84973d4d414a42a1d4d5434f60a2c34",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD115",
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1.png",
+      "function_alternative_group": "A902_05.1",
+      "sha256": "36cbc7d96765a949412e09d5f440d2ac30ba68b1e7a51ceeb69c87400bfeb75f",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png",
+          "sha256": "e03f9ca3e15f26b432bdff37101cd36e5de40b5bb22f0f6f3f2f571bd10dbf67"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+          "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+          "sha256": "3a7c7ee7e019a0f665a92ed89701799bcdd56fc927dff530fb5ca39f8f8b08f9"
+        }
+      ],
+      "prompt_sha256": "638092dd80633a2ebada285413ece9855f2340c2472f1ac9695db6afa9a3f1bc",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_ALT_DRESSING_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_DRESSING_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_DRESSING_Cam_04_DAY_v1.png",
+      "function_alternative_group": "A902_05.1",
+      "sha256": "2336fc7e86ef67e050b464267968420307b1a097607f5b76ee19b6114d2421d3",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_04_DAY_v1.png",
+          "sha256": "e03f9ca3e15f26b432bdff37101cd36e5de40b5bb22f0f6f3f2f571bd10dbf67"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+          "sha256": "f3e7ebe3e131741149107423cb007aa6be2153b0ed10e3d7184b93e987678d04"
+        }
+      ],
+      "prompt_sha256": "e139c077af11fe29e248b4517b82619ad6e7181afeb1c80e634468b33cbb4711",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_Cam_10_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": "M23_ROCK_MASTER",
+      "camera_id": "Cam_10",
+      "physical_camera": "Cam_10",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_10_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_NOT_SAME_PROJECT",
+      "functional_pairing": "GD105_BATH_WITH_BALATON_TAUPE",
+      "adaptation_notes_hu": "A GD105 kőfürdő külön forrástárs. A Balaton taupe fájával és a kötelező integrált mosdóval párosítva; eredeti csempe, zuhany és üveg megmarad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_10_NIGHT_v1.png",
+      "sha256": "049afb4146c0325ed3131bf7e50035699e96f8ae69255968f56b9f26bbb3c292",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+          "sha256": "6cd5a90b3a90d2b1a1998e65c29c2212ebb7a88c53e87885ad6e65836d7830ab"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg",
+          "sha256": "49abcef06086130dc07a8f35fd97776757805b241aea1d0a1fd6d9526265be43"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+          "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+        }
+      ],
+      "prompt_sha256": "572c2c788176c55e6b18758f2beabe41c36ba308338da4774b85f31000f57976",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+      ],
+      "source_album_ids": [
+        "GD105",
+        "GD115"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_ALT_CHILD_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_CHILD_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_CHILD_Cam_11c_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_CHILD_Cam_04_DAY_v1.png"
+      ],
+      "sha256": "b4586cb8a0ea4aeb5d3adab4ffc491c2e884f29731fc878262fb57b1dcab47d9",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_DAY_v1.png",
+          "sha256": "fc31a4446a96520d5b548d4c685d3d429a974b71628ad32ba74aed05d8e3d96e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_CHILD_Cam_04_DAY_v1.png",
+          "sha256": "657e0149537b6c58356b8ee5af00ed95fd826a50c45744f5102b3f98c4346fca"
+        }
+      ],
+      "prompt_sha256": "02d02c7865beb1d9fb93db2eeea1848d1417327b652c645847c860fd8be36c51",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD115",
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_ALT_STUDY_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_STUDY_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_11c_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1.png"
+      ],
+      "sha256": "8e722eb43f56d7d2b6a7d24794f4968885f4694be985e6852fe8ede040a1d37e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_DAY_v1.png",
+          "sha256": "fc31a4446a96520d5b548d4c685d3d429a974b71628ad32ba74aed05d8e3d96e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_STUDY_Cam_04_DAY_v1.png",
+          "sha256": "36cbc7d96765a949412e09d5f440d2ac30ba68b1e7a51ceeb69c87400bfeb75f"
+        }
+      ],
+      "prompt_sha256": "2cc22e4077ea4970b546b08565ce7ce932adc9b740332845be9b0a7711ed16c5",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_BALATON_ALT_DRESSING_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_ALT_DRESSING_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A meglévő A902 05.1 szoba alternatív funkciója a Balaton-család anyagaival. Kreatív áttervezés, nem állítás az eredeti projekt azonos helyiségfunkciójáról.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+          "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+          "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+          "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+          "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+        ]
+      },
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_DRESSING_Cam_11c_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_DRESSING_Cam_04_DAY_v1.png"
+      ],
+      "sha256": "0d23b87811536ba0b5e0caa5d2e8fda70df09b3d45d3bffefef3cb8577881264",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_11c_DAY_v1.png",
+          "sha256": "fc31a4446a96520d5b548d4c685d3d429a974b71628ad32ba74aed05d8e3d96e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_ALT_DRESSING_Cam_04_DAY_v1.png",
+          "sha256": "2336fc7e86ef67e050b464267968420307b1a097607f5b76ee19b6114d2421d3"
+        }
+      ],
+      "prompt_sha256": "3ca3ef00a551bf48929b284a49456942d676bba8d8dab1ec019371c84c2becc8",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
     }
   ],
   "other_styles_status": "DUNAKANYAR_IN_PROGRESS_37_OTHERS_PENDING",
@@ -13093,10 +14067,35 @@
       "physical_camera": "BED1_MEDIA",
       "day": "A811_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_DAY_v1",
       "night": "A811_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_02",
+      "day": "A902_GD_F23_BALATON_Cam_02_DAY_v1",
+      "night": "A902_GD_F23_BALATON_Cam_02_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_12",
+      "day": "A902_GD_F23_BALATON_Cam_12_DAY_v1",
+      "night": "A902_GD_F23_BALATON_Cam_12_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_04",
+      "day": "A902_GD_F23_BALATON_Cam_04_DAY_v1",
+      "night": "A902_GD_F23_BALATON_Cam_04_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_11c",
+      "day": "A902_GD_F23_BALATON_Cam_11c_DAY_v1",
+      "night": "A902_GD_F23_BALATON_Cam_11c_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_03",
+      "day": "A902_GD_F23_BALATON_Cam_03_DAY_v1",
+      "night": "A902_GD_F23_BALATON_Cam_03_NIGHT_v1"
     }
   ],
   "rejected_attempts": 15,
-  "generated_count": 200,
+  "generated_count": 217,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -13121,6 +14120,20 @@
       ],
       "status": "COMPLETE_CONCEPT_REVIEW_ONLY",
       "images": 100
+    },
+    {
+      "style_id": "GD_F23_BALATON",
+      "label": "Balaton-parti kislakás",
+      "source_album_ids": [
+        "GD116",
+        "GD115"
+      ],
+      "creative_companions": [
+        "GD105",
+        "GD037"
+      ],
+      "status": "A902_COMPLETE_A812_A811_PENDING",
+      "images": 17
     }
   ],
   "legacy_initial_family_metadata": {
