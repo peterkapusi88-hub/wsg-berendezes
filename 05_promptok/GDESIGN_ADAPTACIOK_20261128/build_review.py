@@ -86,8 +86,12 @@ for b in audit['base_records']:
 role_comparisons=[]
 for apt,room in sorted(set((j['apartment'],j['physical_room']) for j in manifest['jobs'] if j.get('function_alternative_group'))):
     for cam in sorted(set(j['physical_camera'] for j in manifest['jobs'] if j['apartment']==apt and j['physical_room']==room and j.get('function_alternative_group'))):
-        variants=[j for j in manifest['jobs'] if j['apartment']==apt and j['physical_room']==room and j.get('physical_camera')==cam and j.get('lighting')=='DAY' and j.get('output')]
-        role_comparisons.append('<article><h3>'+apt+' · '+room+' · '+cam+'</h3><p>Ezek a berendezések ugyanazt a szobát helyettesítő alternatívák, nem egyszerre kialakított helyiségek.</p><div class=rolegrid>'+''.join(img(j['output'],j['function']) for j in variants)+'</div></article>')
+        candidates=[j for j in manifest['jobs'] if j['apartment']==apt and j['physical_room']==room and j.get('physical_camera')==cam and j.get('output')]
+        variants=[]
+        for function in dict.fromkeys(j['function'] for j in candidates):
+            same=[j for j in candidates if j['function']==function]
+            variants.append(next((j for j in same if j.get('lighting')=='DAY'),same[0]))
+        role_comparisons.append('<article><h3>'+apt+' · '+room+' · '+cam+'</h3><p>Ezek a berendezések ugyanazt a szobát helyettesítő alternatívák, nem egyszerre kialakított helyiségek.</p><div class=rolegrid>'+''.join(img(j['output'],j['function']+' · '+('nappali' if j.get('lighting')=='DAY' else 'esti')) for j in variants)+'</div></article>')
 
 table=''.join('<tr><td>'+r['apartment']+'</td><td>'+r['physical_room']+'</td><td>'+', '.join(r['function_options'])+'</td><td>'+', '.join(r['cameras'])+'</td></tr>' for r in rooms)
 page='''<!doctype html><html lang="hu"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G.Design → Péter lakásai · Forrás és adaptáció</title><style>
