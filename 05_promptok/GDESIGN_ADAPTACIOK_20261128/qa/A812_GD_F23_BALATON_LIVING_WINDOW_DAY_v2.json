@@ -1,0 +1,94 @@
+{
+  "id": "A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2",
+  "apartment": "A812",
+  "physical_room": "living_kitchen_dining",
+  "function": "nappali / étkező",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "LIVING_WINDOW",
+  "physical_camera": "LIVING_WINDOW",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+      "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+      "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Corrected sofa/mainback/low dining-side chaise retained visually; four dining chairs; source materials and lamps coordinated.",
+          "Fine generated fabric/stone relief differs from exact source texture. Nominal dimensions/rear passage not metrically validated."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1.png",
+      "sha256": "e94b7ca506e495dc73e3035aa1aeff32aee4af86ee784c7fe209201616b7b336",
+      "failure": "Dining table support drifted from HERO solid endpanels to narrower round support."
+    }
+  ],
+  "sha256": "61dc09bcea558cdc4e940de83a6adbcd967cd637435a80cf15f0574da9687d81",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1.png",
+      "sha256": "e94b7ca506e495dc73e3035aa1aeff32aee4af86ee784c7fe209201616b7b336"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+      "sha256": "8f6cfbd960364d0ea3d92c632de5d9c3dab9dc75ab4281a75403dfbf5a52e3d6"
+    }
+  ],
+  "prompt_sha256": "7fa96ee2074e17cde5091d375bca43445609194793e0562e6128baaa054ae858",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+  ],
+  "source_album_ids": [
+    "GD116"
+  ]
+}

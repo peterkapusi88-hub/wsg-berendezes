@@ -13822,6 +13822,498 @@
       "source_album_ids": [
         "GD115"
       ]
+    },
+    {
+      "id": "A812_GD_F23_BALATON_LIVING_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+          "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+          "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+      "sha256": "8f6cfbd960364d0ea3d92c632de5d9c3dab9dc75ab4281a75403dfbf5a52e3d6",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "sha256": "4c2fe9815b86b2640fd5e85986a99aadafd6b96ebec843c5b8eec187c20cddb9"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+          "sha256": "67bcf88527c8992ee379b29813b130bc56194758429581443cb5287c33cb1340"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+          "sha256": "3a7c7ee7e019a0f665a92ed89701799bcdd56fc927dff530fb5ca39f8f8b08f9"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+          "sha256": "990673b275825aa98c9c27f815ea6811fe97a089ade705dc7f5959a33d8e8b58"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_02_DAY_v1.png",
+          "sha256": "2c1634640f2e1a03f1d60ab81e377f8e1ee77feac98d209f5e734d2d95f0d88a"
+        }
+      ],
+      "prompt_sha256": "8acef9101f0feae3acfb45cfd4e00798319896baeafe80d4c81bab4344ec0a5f",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BALATON_KITCHEN_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_KITCHEN_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+          "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+          "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_KITCHEN_HERO_DAY_v1.png",
+      "sha256": "09e891e3da9b213e11981a6f2f14d8adbab9ef7a3e2b61b817b2e98fc6335e23",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "sha256": "c2f5a781577dfe863e89fae2ec7c8eddae1442739cfefd3f06131c926f0f15cc"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+          "sha256": "8f6cfbd960364d0ea3d92c632de5d9c3dab9dc75ab4281a75403dfbf5a52e3d6"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+          "sha256": "990673b275825aa98c9c27f815ea6811fe97a089ade705dc7f5959a33d8e8b58"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg",
+          "sha256": "9b914cb25a12a4185878aa29320cb068fea84e1ac0fffdc68f36319f9a3c8c81"
+        }
+      ],
+      "prompt_sha256": "6d116666e58ae59f73e38c838995c430bbbdc09c6dec0b5d781cc65e8f7cc88d",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+          "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+          "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "nappali / étkező",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v1.png",
+          "sha256": "a079c9fc524f7909995add731489ede328dd917a909528f2d8d75754ecb8315d",
+          "failure": "Night generation invented illuminated niche at extremeLEFTedge absent inDAYgeometry."
+        }
+      ],
+      "sha256": "6c2de4e2d7664122bf6a87dc9a135e0b5d7f6fb1896553f8080c96e492636a65",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v1.png",
+          "sha256": "a079c9fc524f7909995add731489ede328dd917a909528f2d8d75754ecb8315d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+          "sha256": "8f6cfbd960364d0ea3d92c632de5d9c3dab9dc75ab4281a75403dfbf5a52e3d6"
+        }
+      ],
+      "prompt_sha256": "d0eaada84222fdc9903df1869d568cc6a0dd0aed5729428ee261545b17d0fdc4",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+          "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+          "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "konyha / étkező",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v1.png",
+          "sha256": "f58cb44dde71155bc159c1ed88f8b82699bee7c5c955291829a373b1c1f52861",
+          "failure": "Invented skyscrapers in leftwindow/TVreflection and removed existing picturelight."
+        }
+      ],
+      "sha256": "2a09606664c48a8df9ee75d7936446a2822d3405c7ade0ee4f48646c39e8e8c7",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v1.png",
+          "sha256": "f58cb44dde71155bc159c1ed88f8b82699bee7c5c955291829a373b1c1f52861"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_KITCHEN_HERO_DAY_v1.png",
+          "sha256": "09e891e3da9b213e11981a6f2f14d8adbab9ef7a3e2b61b817b2e98fc6335e23"
+        }
+      ],
+      "prompt_sha256": "d8ace9ea1c60441893243adc363d8a8b75d476964690773e7add63d0b86632ad",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+          "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+          "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "nappali / étkező",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "LIVING_WINDOW",
+          "physical_camera": "LIVING_WINDOW",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PASS_WITH_LIMITATIONS",
+            "notes": [
+              "Corrected sofa/mainback/low dining-side chaise retained visually; four dining chairs; source materials and lamps coordinated.",
+              "Fine generated fabric/stone relief differs from exact source texture. Nominal dimensions/rear passage not metrically validated."
+            ]
+          },
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "e94b7ca506e495dc73e3035aa1aeff32aee4af86ee784c7fe209201616b7b336",
+          "failure": "Dining table support drifted from HERO solid endpanels to narrower round support."
+        }
+      ],
+      "sha256": "61dc09bcea558cdc4e940de83a6adbcd967cd637435a80cf15f0574da9687d81",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "e94b7ca506e495dc73e3035aa1aeff32aee4af86ee784c7fe209201616b7b336"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+          "sha256": "8f6cfbd960364d0ea3d92c632de5d9c3dab9dc75ab4281a75403dfbf5a52e3d6"
+        }
+      ],
+      "prompt_sha256": "7fa96ee2074e17cde5091d375bca43445609194793e0562e6128baaa054ae858",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Three-camera DAY/NIGHT living series visually checked; corrected sofa and four-chair dining retained.",
+          "Night invented niche/skyscrapers corrected; dining table endpanel structure synchronized.",
+          "Fine generated stone/fabric texture and minor decor/grain differences remain; nominal dimensions,850mm rearpassage and budget require measured/product validation."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "nappali / étkező",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "LIVING_WINDOW",
+          "physical_camera": "LIVING_WINDOW",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD116 világos rusztikus kő, taupe fa, szürke kanapé, konyak szék és vékony réz világítás az A812 javított kanapéhelyével. Az ablaknézet javított ZŐD geometriai bemenetet használ; a forráslakás alaprajza és kilátása nem kerül át.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v1.png",
+          "sha256": "1ad2f5206001839faddacc1906fcc3f971731db43b01bdcece0eaa6755959b90",
+          "failure": "Regenerate lighting-only partner after DAY dining-table endpanel geometry correction."
+        }
+      ],
+      "sha256": "b2f0225d93eb8c0b5b2db727a8f2ec76ac0166d0064908d92bffee756718ec47",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2.png",
+          "sha256": "61dc09bcea558cdc4e940de83a6adbcd967cd637435a80cf15f0574da9687d81"
+        }
+      ],
+      "prompt_sha256": "f3c589ced49e30f8a5c8754d6842c7e75feb6eb33462a28d5f299c93a4d6f779",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "source_album_ids": [
+        "GD116"
+      ]
     }
   ],
   "other_styles_status": "DUNAKANYAR_IN_PROGRESS_37_OTHERS_PENDING",
@@ -14092,10 +14584,25 @@
       "physical_camera": "Cam_03",
       "day": "A902_GD_F23_BALATON_Cam_03_DAY_v1",
       "night": "A902_GD_F23_BALATON_Cam_03_NIGHT_v1"
+    },
+    {
+      "physical_camera": "LIVING_HERO",
+      "day": "A812_GD_F23_BALATON_LIVING_HERO_DAY_v1",
+      "night": "A812_GD_F23_BALATON_LIVING_HERO_NIGHT_v2"
+    },
+    {
+      "physical_camera": "LIVING_WINDOW",
+      "day": "A812_GD_F23_BALATON_LIVING_WINDOW_DAY_v2",
+      "night": "A812_GD_F23_BALATON_LIVING_WINDOW_NIGHT_v2"
+    },
+    {
+      "physical_camera": "KITCHEN_HERO",
+      "day": "A812_GD_F23_BALATON_KITCHEN_HERO_DAY_v1",
+      "night": "A812_GD_F23_BALATON_KITCHEN_HERO_NIGHT_v2"
     }
   ],
   "rejected_attempts": 15,
-  "generated_count": 217,
+  "generated_count": 223,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -14132,8 +14639,8 @@
         "GD105",
         "GD037"
       ],
-      "status": "A902_COMPLETE_A812_A811_PENDING",
-      "images": 17
+      "status": "A902_COMPLETE_A812_LIVING_COMPLETE_OTHER_ROOMS_PENDING",
+      "images": 23
     }
   ],
   "legacy_initial_family_metadata": {
