@@ -6024,6 +6024,388 @@
       "source_album_ids": [
         "GD111"
       ]
+    },
+    {
+      "id": "A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD110_CHILD",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "SAME_PROJECT_CHILD_MODULE",
+      "function_alternative_group": "A811_05.2–3",
+      "camera_id": "MASTER_HERO",
+      "physical_camera": "MASTER_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/05_804588011667126.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png"
+      ],
+      "shared_unchanged_views": [
+        "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v2.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v2.png",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+          "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+        ]
+      },
+      "checkpoint": null,
+      "attempts": [
+        {
+          "id": "A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "05.2–3",
+          "function": "gyerekszoba",
+          "style_id": "GD_F23_ZOD",
+          "module_id": "GD110_CHILD",
+          "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+          "functional_pairing": "SAME_PROJECT_CHILD_MODULE",
+          "function_alternative_group": "A811_05.2–3",
+          "camera_id": "MASTER_HERO",
+          "physical_camera": "MASTER_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/05_804588011667126.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png"
+          ],
+          "shared_unchanged_views": [
+            "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+          ],
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v1.txt",
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+          "status": "REJECTED_VISUAL",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false
+          },
+          "checkpoint": null,
+          "sha256": "0e5a771afb0f2983da0d1f24224c0a19c5db188ee845e174648db4978d467f44",
+          "failure": "Single child bed rotated sideways with head right instead of head against original backwall."
+        }
+      ],
+      "sha256": "210c0f5b14d735c4e9aefe92be89a5f26019daa7045fae11020f3a7fbbcbcde2",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+          "sha256": "0e5a771afb0f2983da0d1f24224c0a19c5db188ee845e174648db4978d467f44"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png",
+          "sha256": "ebe10639850d25789dffb5d68f1ac24d56f36caa88db3e723913d8f1007c63ce"
+        }
+      ],
+      "prompt_sha256": "17880d18ac75e7261da0b3bcfa218277d0b36b076580c5f35654b6f5df5222e9",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/05_804588011667126.jpg"
+      ],
+      "source_album_ids": [
+        "GD110"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_ZOD_ALT_CHILD_MASTER_MEDIA_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD110_CHILD",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "SAME_PROJECT_CHILD_MODULE",
+      "function_alternative_group": "A811_05.2–3",
+      "camera_id": "MASTER_MEDIA",
+      "physical_camera": "MASTER_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/05_804588011667126.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v2.png"
+      ],
+      "shared_unchanged_views": [
+        "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_CHILD_MASTER_MEDIA_DAY_v1.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_MEDIA_DAY_v1.png",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+          "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "a7d0f8d11623a252abdc02ff0c0718717837f9d029244051b878794c6dd9e0ac",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "cadf43c2d2c6232f21419b549d14df86e4297786e2b0f227011eeb090829fe75"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/05_804588011667126.jpg",
+          "sha256": "a15e098a7164e4bbed73678be121891c8746d23578d1fa4ccc90b00b76ed4d57"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_CHILD_MASTER_HERO_DAY_v2.png",
+          "sha256": "210c0f5b14d735c4e9aefe92be89a5f26019daa7045fae11020f3a7fbbcbcde2"
+        }
+      ],
+      "prompt_sha256": "dbf7f4727b5a54b06146d56436bc8d57fb9a5a0bbed5598ce98eb7a10860a5d3",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/05_804588011667126.jpg"
+      ],
+      "source_album_ids": [
+        "GD110"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "function": "dolgozó",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD110_CREATIVE_STUDY",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION_SAME_PROJECT_MATERIALS",
+      "function_alternative_group": "A811_05.2–3",
+      "camera_id": "MASTER_HERO",
+      "physical_camera": "MASTER_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png"
+      ],
+      "shared_unchanged_views": [
+        "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+          "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "ea27975758aac18374552eb985e144e2b955c42f0ec59b99a918e1fc5ddd936a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png",
+          "sha256": "ebe10639850d25789dffb5d68f1ac24d56f36caa88db3e723913d8f1007c63ce"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg",
+          "sha256": "f30e26870e0922dbc0dc337ae4970efe64a99bf0a0e562cedb16b02e78c75099"
+        }
+      ],
+      "prompt_sha256": "4f927684dfb8563228b273a1960bc45e9a061cd35fa0f28ab60118d957f18530",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+      ],
+      "source_album_ids": [
+        "GD110"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_ZOD_ALT_STUDY_MASTER_MEDIA_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "function": "dolgozó",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD110_CREATIVE_STUDY",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION_SAME_PROJECT_MATERIALS",
+      "function_alternative_group": "A811_05.2–3",
+      "camera_id": "MASTER_MEDIA",
+      "physical_camera": "MASTER_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.png"
+      ],
+      "shared_unchanged_views": [
+        "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_STUDY_MASTER_MEDIA_DAY_v1.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_MEDIA_DAY_v1.png",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+          "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "b8ebfa4a2ae91159457fcdad0e7e13840c57270fca0a83d9f1b8da9ab722d671",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "cadf43c2d2c6232f21419b549d14df86e4297786e2b0f227011eeb090829fe75"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg",
+          "sha256": "f30e26870e0922dbc0dc337ae4970efe64a99bf0a0e562cedb16b02e78c75099"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+          "sha256": "ea27975758aac18374552eb985e144e2b955c42f0ec59b99a918e1fc5ddd936a"
+        }
+      ],
+      "prompt_sha256": "e1eb817e2ccb0f19ebbda3e0838dcb45fe86876160b3e7598e2e2a3b30b74c88",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+      ],
+      "source_album_ids": [
+        "GD110"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_ZOD_ALT_DRESSING_MASTER_HERO_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD111_WARDROBE",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "SAME_PROJECT_WARDROBE_MODULE",
+      "function_alternative_group": "A811_05.2–3",
+      "camera_id": "MASTER_HERO",
+      "physical_camera": "MASTER_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png"
+      ],
+      "shared_unchanged_views": [
+        "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_DRESSING_MASTER_HERO_DAY_v1.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_DRESSING_MASTER_HERO_DAY_v1.png",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+          "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "c8e89f4cdba0d6d5b226c34e060b07eb76048fc1a11888e187c95d06fcb55ab7",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png",
+          "sha256": "ebe10639850d25789dffb5d68f1ac24d56f36caa88db3e723913d8f1007c63ce"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg",
+          "sha256": "4841cba6809b9e31577d91a67aba713e675af8824f6756a5588526544cb366a0"
+        }
+      ],
+      "prompt_sha256": "aaa90f3d6e41a8a7f7ec37ec65361a942fb42bcc8480f53067cd3716f2c08a8a",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+      ],
+      "source_album_ids": [
+        "GD111"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_ZOD_ALT_DRESSING_MASTER_MEDIA_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD111_WARDROBE",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "SAME_PROJECT_WARDROBE_MODULE",
+      "function_alternative_group": "A811_05.2–3",
+      "camera_id": "MASTER_MEDIA",
+      "physical_camera": "MASTER_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+      ],
+      "shared_unchanged_views": [
+        "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_DRESSING_MASTER_MEDIA_DAY_v1.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_DRESSING_MASTER_MEDIA_DAY_v1.png",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+          "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "4e1b99cd7e10963f668df815550ce3e99f45cf5af2f51d0fba0a1e8b5604495e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "cadf43c2d2c6232f21419b549d14df86e4297786e2b0f227011eeb090829fe75"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg",
+          "sha256": "4841cba6809b9e31577d91a67aba713e675af8824f6756a5588526544cb366a0"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_DRESSING_MASTER_HERO_DAY_v1.png",
+          "sha256": "c8e89f4cdba0d6d5b226c34e060b07eb76048fc1a11888e187c95d06fcb55ab7"
+        }
+      ],
+      "prompt_sha256": "ceb32a9a48007ea8ea434441d5e8ff7ee9ee3e140eea99a9f8ccb39a953dff91",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+      ],
+      "source_album_ids": [
+        "GD111"
+      ]
     }
   ],
   "other_styles_status": "NOT_STARTED",
@@ -6167,5 +6549,5 @@
     }
   ],
   "rejected_attempts": 15,
-  "generated_count": 94
+  "generated_count": 100
 }
