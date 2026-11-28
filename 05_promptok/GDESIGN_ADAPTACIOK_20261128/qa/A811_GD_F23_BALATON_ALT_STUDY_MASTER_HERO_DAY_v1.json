@@ -1,0 +1,62 @@
+{
+  "id": "A811_GD_F23_BALATON_ALT_STUDY_MASTER_HERO_DAY_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "dolgozó",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "MASTER_HERO",
+  "physical_camera": "MASTER_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_STUDY_MASTER_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A GD115 háló és GD116 dolgozórészlet anyagvilága az A811 05.2–3 fizikai szobájának egymást kizáró funkcióváltozataiban. Az eredeti gardrób és nyílások megmaradnak.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A811 original shell, opening, floor and camera visually preserved. Four mutually exclusive functions, two direct cameras each; separate wardrobe common without duplicated dependent views.",
+      "Cognac headboard, charcoal linen, taupe cabinets, grey stone and matching furniture/decor across cameras. Dressing media old figurative art corrected. Two master day/night pairs.",
+      "Residual fine patterned fabric/stone differs from exact source samples. Geometry, exact material products, clearance and cost not measured/validated."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+  "sha256": "50b9e46722d868e98df9df809cc0688bd8459e44eb2360689a2c93d460f472f0",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+      "sha256": "c2f07666f7d2394da6741d43fd94c74da0b1e54aba6169c9799afe7005d15efe"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+      "sha256": "488b1ceada2ee56c5f98cf00bd62a1346637700963e38db2b7d7162bdffc080c"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+      "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+    }
+  ],
+  "prompt_sha256": "9e4229ff63a480c5f1a9eb23473c19c1c0605722fdd6d7d7ebb5d8531801b158",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+  ],
+  "source_album_ids": [
+    "GD115",
+    "GD116"
+  ]
+}
