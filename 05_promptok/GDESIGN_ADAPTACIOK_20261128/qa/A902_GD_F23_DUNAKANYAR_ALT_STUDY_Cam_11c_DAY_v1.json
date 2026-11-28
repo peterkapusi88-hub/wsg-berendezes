@@ -1,0 +1,53 @@
+{
+  "id": "A902_GD_F23_DUNAKANYAR_ALT_STUDY_Cam_11c_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "dolgozó",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_DUNAKANYAR_ALT_STUDY_Cam_11c_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A Dunakanyar igazolt dolgozó- és pihenősarkának bútorformái kerülnek az A902 egyetlen külön szobájába. A háló helyettesítő funkcióváltozata.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Same physical room and camera retained, original wardrobe and opening divisions preserved.",
+      "Child bed axis/desk, study recliner/desk, dressing bench/cabinet visually consistent in paired views.",
+      "Creative role adaptation; exact dimensions, furniture clearances and budget not validated."
+    ]
+  },
+  "function_alternative_group": "A902_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_ALT_STUDY_Cam_11c_DAY_v1.png",
+  "sha256": "262fad60189373ff8bb1affd7d4f1c9c88e423c9f7c5fd27949a8c56ada93383",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_Cam_11c_DAY_v1.png",
+      "sha256": "faa1c8b7588d180b78be8e39fae45b75bf0ed1db78d156a259ead805885db7de"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_ALT_STUDY_Cam_04_DAY_v1.png",
+      "sha256": "f9ffb97a2ea487e2ab42811b385fa163be7825f8347d9678321fbf739fab044d"
+    }
+  ],
+  "prompt_sha256": "c149f87be853b6287db3ea4d6af50a9e1ee9de8dec79f8dc89ef446e9cd4bb91",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "source_album_ids": [
+    "GD107"
+  ]
+}
