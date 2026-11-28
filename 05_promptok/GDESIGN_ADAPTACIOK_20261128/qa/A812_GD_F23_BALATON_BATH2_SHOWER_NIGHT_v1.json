@@ -1,0 +1,51 @@
+{
+  "id": "A812_GD_F23_BALATON_BATH2_SHOWER_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "06.2",
+  "function": "fürdő – zuhany",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": "M23_ROCK_MASTER",
+  "camera_id": "BATH2_SHOWER",
+  "physical_camera": "BATH2_SHOWER",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_BATH2_SHOWER_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "GD048_SPA_WITH_DUNAKANYAR_OAK",
+  "adaptation_notes_hu": "Külön forrástárs kreatív párosítása a Balaton-alapkoncepcióhoz. Az eredeti helyiség és nyílások geometriája marad; az egymásra látó bútorok és a fürdő két nézetének szerelvényei egyeztetettek.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": "Original camera, openings, floor and ceiling layout visually retained. Entry white hydrangea arrangement repeated in corridor mirror; GD037 stone panel is a creative companion. Bathroom views share round black shower, original tiles and glass; integrated basin stays dry side. Fine texture, exact dimensions and budget require measured validation."
+  },
+  "connected_glimpse_check": "GARD3_BASELINE_MATCHED",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_BATH2_SHOWER_NIGHT_v1.png",
+  "sha256": "9393e61aa6c31170883a08ee8e6317b8d08e68f53adcbafd76c435c147ddba74",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "sha256": "90525728b0deb9ef521b2ff69327301f64575dab91ac155a4701e72cf6e9b8cf"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "930f5b3a4aacedbbee661d7bb007de2f3dbbef465a6086bb71bdcf108ee17ec8"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_GARD3_HERO_NIGHT_v2.png",
+      "sha256": "a0ae5ace7a1111ad25d5a96475a504d4490b3752679d14099a6d447ea9822276"
+    }
+  ],
+  "prompt_sha256": "b6cc665a640f17ab5e0a38accde4d227db2fed62741da12aece13934b237d857",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg"
+  ],
+  "source_album_ids": [
+    "GD105"
+  ]
+}
