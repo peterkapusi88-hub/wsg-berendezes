@@ -8538,6 +8538,597 @@
         "GD107",
         "GD2023_02"
       ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "fő háló – egyszemélyes",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_DAY_v1.png",
+      "function_alternative_group": "A812_05.1",
+      "sha256": "6534f5fe7af47a69c3378964c2de2d63158e270bdf6fa8fef6028762bc048225",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "50e740b396a2b96c09609341b2ab3b5a758c3ca5de9b286052f33ba2d1efb83d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_MASTER_HERO_DAY_v1.png",
+          "sha256": "b855d2fb7814960c2dbad58ab773f592457da58d96ca20e27072ad53ec39930e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+          "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+        }
+      ],
+      "prompt_sha256": "ee8ede5e3c4d0f596f360de81d1db0f0e58afe050e490f5be0173d66ee0b1fa5",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_HERO_DAY_v1.png",
+      "function_alternative_group": "A812_05.1",
+      "sha256": "f32cf7e4b553cde61844e88aa3dd03d8867edbdf9a5cca8a023b854f9efb7649",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "50e740b396a2b96c09609341b2ab3b5a758c3ca5de9b286052f33ba2d1efb83d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_ALT_CHILD_Cam_04_DAY_v1.png",
+          "sha256": "49e3c80375fbd1acccbf409af706220ee147083b88a9bcd0e588ac54a8524817"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+          "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+        }
+      ],
+      "prompt_sha256": "2d8b812d3d75a1f276259528232c21d8c39d5ffe99469ae630540517cffcea69",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_HERO_DAY_v1.png",
+      "function_alternative_group": "A812_05.1",
+      "sha256": "348c5a874d69da40d5ac0ba5fae21df09249af2c6345a635ee2f88021c5d424d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "50e740b396a2b96c09609341b2ab3b5a758c3ca5de9b286052f33ba2d1efb83d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_ALT_STUDY_Cam_04_DAY_v1.png",
+          "sha256": "f9ffb97a2ea487e2ab42811b385fa163be7825f8347d9678321fbf739fab044d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+          "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+          "sha256": "5038d3b3da8bf54429d7eb221effff6d661db1988554c6733c2585fae434d68d"
+        }
+      ],
+      "prompt_sha256": "86d97289127e406c15917e9ea3086eaac1e074814b9d00c02b22d0f149c37e0d",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+      "function_alternative_group": "A812_05.1",
+      "sha256": "d7febebe9cb0d8a7b586e9142a344bada466a99db8e366ff474d3cc6adc19a7e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "50e740b396a2b96c09609341b2ab3b5a758c3ca5de9b286052f33ba2d1efb83d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_ALT_DRESSING_Cam_04_DAY_v1.png",
+          "sha256": "69d37c51a0e4d6beccbb0a8d67a5af404ad3689412bb10c985a09b207e7d1e7b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+          "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+        }
+      ],
+      "prompt_sha256": "0404a57de73a23f30026774c9e2b99c59f80b4a654223ce97e39603e6624dee9",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "fő háló – egyszemélyes",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+      "connected_glimpse_check": "PENDING_FIXED_ROOMS",
+      "sha256": "b297318492921317427a7943f6ef9d829dfefcf3e28edce837e15efac9ca0373",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "6534f5fe7af47a69c3378964c2de2d63158e270bdf6fa8fef6028762bc048225"
+        }
+      ],
+      "prompt_sha256": "d0700945dcf5524d8e9018b44ca70b6080b4b3b0223aabd8465553f7156bf847",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_MEDIA_DAY_v1.png",
+      "connected_glimpse_check": "PENDING_FIXED_ROOMS",
+      "sha256": "7f4fc28edd585a15ed3eaa3147f46931e03d606c932428a2e2e6fa8edfb5cf96",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_CHILD_BED1_HERO_DAY_v1.png",
+          "sha256": "f32cf7e4b553cde61844e88aa3dd03d8867edbdf9a5cca8a023b854f9efb7649"
+        }
+      ],
+      "prompt_sha256": "bc4fd37ce7ec4c169de146f3695ca42b2c969a217e5ba583f9f1b31a91a23c67",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_MEDIA_DAY_v1.png",
+      "connected_glimpse_check": "PENDING_FIXED_ROOMS",
+      "sha256": "963c577c7897b797702459d4bb0970dd51e2127e1d571ae8f307f97972841ca9",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_STUDY_BED1_HERO_DAY_v1.png",
+          "sha256": "348c5a874d69da40d5ac0ba5fae21df09249af2c6345a635ee2f88021c5d424d"
+        }
+      ],
+      "prompt_sha256": "39bc95c19671d0120645e1478401f49ea7b3411dfb8903c941adec20ebd79424",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/01_831574282301832.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_MEDIA_DAY_v1.png",
+      "connected_glimpse_check": "PENDING_FIXED_ROOMS",
+      "sha256": "14c1b1bc97125ed700415f9726017fa88971fb720855f04c75119cbd2d44e0c7",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+          "sha256": "d7febebe9cb0d8a7b586e9142a344bada466a99db8e366ff474d3cc6adc19a7e"
+        }
+      ],
+      "prompt_sha256": "53043e6ec77c7c8f9f8e3a43583aaf6f735a1b574be6d898c4eb84d941baf375",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "fő háló – egyszemélyes",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_NIGHT_v1.png",
+      "sha256": "2bd04e6806c89a84c6005310feb853534ceee64b29f6394d37c18d86c7395c3c",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "6534f5fe7af47a69c3378964c2de2d63158e270bdf6fa8fef6028762bc048225"
+        }
+      ],
+      "prompt_sha256": "c68c6456dfe5659245f2cd2eac99db0c708eb5d5fef599429f265d0174d26b5e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "fő háló – egyszemélyes",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A812 05.1 kis szobájának alternatívája. A háló egyszemélyes, az eredeti ágyhely és a meglévő szekrényhely megtartásával; a funkcióalkalmasság méretellenőrzést igényel.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original camera, door, ceiling and existing wardrobe locations visually retained.",
+          "Single bed head RIGHT/foot LEFT remains in main-bedroom and child variants; study and dressing are mutually exclusive alternatives.",
+          "Both main-bedroom cameras have matching DAY/NIGHT pairs.",
+          "Child desk depth, chair clearance and wardrobe joins require measured-plan validation.",
+          "Distant white-fixture doorway glimpse preserved from geometry input; reconcile with fixed-room series before apartment completion.",
+          "Fine wood grain and relief artwork details may vary between cameras."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "connected_glimpse_check": "PENDING_FIXED_ROOMS",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_NIGHT_v1.png",
+      "sha256": "f76f927564baafe8059085af2819b98605d97c49d28a0c75c70cc8a01735e745",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+          "sha256": "b297318492921317427a7943f6ef9d829dfefcf3e28edce837e15efac9ca0373"
+        }
+      ],
+      "prompt_sha256": "fec85ebaa07204414662c4fb8543c03b91f010767c29670b9aab288b2d730fdc",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+      ],
+      "source_album_ids": [
+        "GD107",
+        "GD2023_02"
+      ]
     }
   ],
   "other_styles_status": "DUNAKANYAR_IN_PROGRESS_37_OTHERS_PENDING",
@@ -8728,10 +9319,20 @@
       "physical_camera": "MASTER_MEDIA",
       "day": "A812_GD_F23_DUNAKANYAR_MASTER_MEDIA_DAY_v1",
       "night": "A812_GD_F23_DUNAKANYAR_MASTER_MEDIA_NIGHT_v1"
+    },
+    {
+      "physical_camera": "BED1_HERO",
+      "day": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_DAY_v1",
+      "night": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_HERO_NIGHT_v1"
+    },
+    {
+      "physical_camera": "BED1_MEDIA",
+      "day": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_DAY_v1",
+      "night": "A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED1_MEDIA_NIGHT_v1"
     }
   ],
   "rejected_attempts": 15,
-  "generated_count": 137,
+  "generated_count": 147,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -8754,8 +9355,8 @@
       "creative_companions": [
         "GD048"
       ],
-      "status": "A902_COMPLETE_A812_LIVING_MASTER_ALL_ROLES_COMPLETE_OTHER_ROOMS_PENDING",
-      "images": 37
+      "status": "A902_COMPLETE_A812_LIVING_MASTER_BED1_ALL_ROLES_COMPLETE_OTHER_ROOMS_PENDING",
+      "images": 47
     }
   ],
   "legacy_initial_family_metadata": {
