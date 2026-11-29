@@ -1,0 +1,58 @@
+{
+  "id": "A812_GD_F23_WALNUT_DINING_ALT_DRESSING_BED2_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "gardróbszoba",
+  "style_id": "GD_F23_WALNUT_DINING",
+  "style_label": "Dió és fekete korongok",
+  "module_id": "M23_WALNUT_MASTER",
+  "camera_id": "BED2_HERO",
+  "physical_camera": "BED2_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_BED2_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A kisebb szoba funkcióváltozata az eredeti geometriában. GD2023_01 háló/gardrób és GD036 dolgozó külön forrástársak kreatív adaptációja. A gyerek tanulóhely az ellenoldali médiabútor helyét használja; a házikós grafika új, saját társítás.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes_hu": "Kamerairány, nyílászárók, meglévő padló és mennyezet, funkció és bútoranyagok vizuálisan ellenőrizve. A gardrób ellenképén a régi dekoráció javítva. A kis terek pontos bútor- és közlekedési méretei még helyszíni ellenőrzést igényelnek; nem méretezett kivitelezési terv."
+  },
+  "function_alternative_group": "A812_05.2",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+  "sha256": "6b518d34088697d63a59061ffcb7ba9e3af2cbc513e6e3e6b6ccb8482c966347",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED2_HERO_DAY_v1.png",
+      "sha256": "f34a5529f6a6a00e70dff7918e0c010209ae0b3d9db226bf1b5c633bc7ab131d"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_MASTER_HERO_DAY_v1.png",
+      "sha256": "4f0a31fe5fac39c08e9a9e1e03a08fd1951005c992603d18e32991fc052a4e24"
+    }
+  ],
+  "prompt_sha256": "cf26af1ca7f64c53ce6f6c9ed370c920f84199546d7161c8a9dd7c3d2a56ebef",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_01"
+  ]
+}
