@@ -1,0 +1,58 @@
+{
+  "id": "A812_GD_F23_COGNAC_ALT_CHILD_MASTER_MEDIA_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.3",
+  "function": "gyerekszoba",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_CHILD_MASTER_MEDIA_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A 05.3 szoba funkcióváltozatának fordított nézete. A TV-fal és a külön gardrób bútorai megmaradnak, csak az előtér változik.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A fő háló két kamerájának nappali–esti párja és a kapcsolódó gardrób ellenőrizve; három kölcsönösen kizáró funkcióváltozat mindhárom kamerában.",
+      "A gardrób idegen mennyezeti lámpája és tükrözött ablaka javítva; a média- és gardróbnézet puffjának dekorációja összehangolva.",
+      "A dolgozóváltozat ajtónyílásában sincs ágy; a gardróbszoba külön padja nem az eredeti gardróbpuff helyett jelenik meg.",
+      "Generált koncepció: méretek, termékek, villamos kialakítás és költségek nem igazoltak; mikrotextúrák és részletperspektívák eltérhetnek."
+    ]
+  },
+  "function_alternative_group": "A812_05.3",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_MASTER_MEDIA_DAY_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_MASTER_HERO_DAY_v1.png"
+  ],
+  "sha256": "0dd43aa7f99b06c1bf51ae46039d62620a9123f1523bdb233d04ca35defeb837",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_MASTER_MEDIA_DAY_v2.png",
+      "sha256": "648fefc2a66282e16256a3c65661f56719c74f1c1d6ff44c12601cf9cd64f6fc"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+      "sha256": "9e15020e938ef6e69a58da82310f710c47aa17f8c7c912f4f6a22d7b1d7fdfb6"
+    }
+  ],
+  "prompt_sha256": "ad91fd17e5ec2bd8eeb8f7d00d03ed89a913aa682c422b209c54ff1c0e96b341",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg"
+  ],
+  "source_album_ids": [
+    "GD119",
+    "GD2023_05"
+  ]
+}
