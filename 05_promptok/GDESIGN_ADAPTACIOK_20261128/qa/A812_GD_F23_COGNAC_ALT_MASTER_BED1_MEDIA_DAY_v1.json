@@ -1,0 +1,71 @@
+{
+  "id": "A812_GD_F23_COGNAC_ALT_MASTER_BED1_MEDIA_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.1",
+  "function": "fő háló – egyszemélyes",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "BED1_MEDIA",
+  "physical_camera": "BED1_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_MASTER_BED1_MEDIA_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Ellenirányú szobanézet azonos funkcióval és anyagokkal. A belátszó fürdő vagy mosóhelyiség ehhez a stílushoz igazítva; a gyerekszoba íróasztala a korábbi médiabútor helyén.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Két kisebb fizikai szoba négy választható funkciója két kamerával; a hálófunkciók mindkét kamerájának nappali–esti párja ellenőrizve.",
+      "05.1 egyszemélyes ágyának eredeti iránya, 05.2 kétszemélyes ágyhelye és jobb oldali ablak megőrizve. Gyerekfunkciónál a médiabútor helyén tanulóasztal.",
+      "Belátszó sarokkádas fürdő és mosóhelyiség anyagai egyeztetve. Hibás dolgozó-kamera és hiányzó gyerekszobai dekoráció javítva.",
+      "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+    ]
+  },
+  "function_alternative_group": "A812_05.1",
+  "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_MASTER_BED1_HERO_DAY_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png"
+  ],
+  "sha256": "641e867981fa18387bf27a2dccbdbf6ba1957442556868b6f33f82ea7812b219",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_MASTER_BED1_HERO_DAY_v1.png",
+      "sha256": "8c4a06c49dac7e9da0dd35252977edf856ec46eb15b0123070814cf42913edae"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png",
+      "sha256": "b9d1642577760c292ddd29458cd85a8049491569fa3ce498b5aecff004f1a6c0"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_MASTER_MEDIA_DAY_v2.png",
+      "sha256": "648fefc2a66282e16256a3c65661f56719c74f1c1d6ff44c12601cf9cd64f6fc"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg",
+      "sha256": "508aa43ed9d2aced29f7a773b1f59b08c47e523f806750a8d3b7b50f5db2c383"
+    }
+  ],
+  "prompt_sha256": "7ef84fcdec40f03100b5b353f79638ef864986560d08a6e21f5db2595775da27",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}

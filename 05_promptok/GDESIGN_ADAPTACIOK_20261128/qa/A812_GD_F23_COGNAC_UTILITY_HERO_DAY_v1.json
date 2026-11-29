@@ -1,0 +1,60 @@
+{
+  "id": "A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "06.1",
+  "function": "háztartási helyiség",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Mosóhelyiség változatlan két egymás melletti géppel; fekete bútor és breccsa pult a GD119 anyagaiból. Az ajtónyílásban a 05.2 háló megfelelő részlete marad.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Két kisebb fizikai szoba négy választható funkciója két kamerával; a hálófunkciók mindkét kamerájának nappali–esti párja ellenőrizve.",
+      "05.1 egyszemélyes ágyának eredeti iránya, 05.2 kétszemélyes ágyhelye és jobb oldali ablak megőrizve. Gyerekfunkciónál a médiabútor helyén tanulóasztal.",
+      "Belátszó sarokkádas fürdő és mosóhelyiség anyagai egyeztetve. Hibás dolgozó-kamera és hiányzó gyerekszobai dekoráció javítva.",
+      "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_role": "MASTER",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_MASTER_BED2_HERO_DAY_v1.png"
+  ],
+  "sha256": "6acfc16b225d4ed117d226f508fb2ed72989e7419253a67b644760e3d4779efe",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "sha256": "37e3052a921d1bfeb95fb24310d3dee0ba897af83e9c3ae735c2dc74a2eeba8c"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_MASTER_BED2_HERO_DAY_v1.png",
+      "sha256": "e7b4cf85eb44b1e8e4d9e2c1afe9da0949eaaa2e172a0fedab08fad72843cd5e"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg",
+      "sha256": "790a88b0cf3291552d26e35ff3d87b620c8722e9c9ed639ec3326a35cb2fedf2"
+    }
+  ],
+  "prompt_sha256": "a4f8ad57f15cca9bbcabf87e7eeebd6291b7df48ac3f08fd3ff1101a900da254",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+  ],
+  "source_album_ids": [
+    "GD119"
+  ]
+}

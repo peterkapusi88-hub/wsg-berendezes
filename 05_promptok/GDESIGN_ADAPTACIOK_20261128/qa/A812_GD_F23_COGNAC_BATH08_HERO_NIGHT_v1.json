@@ -1,0 +1,58 @@
+{
+  "id": "A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "08/09",
+  "function": "fürdő – kád",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "BATH08_HERO",
+  "physical_camera": "BATH08_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD2023_05 fürdőanyagok az eredeti sarokkádas fürdőben. Burkolat és gépészet marad; sötét fabútor, breccsa pult, integrált medence és téglalap tükör.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Két kisebb fizikai szoba négy választható funkciója két kamerával; a hálófunkciók mindkét kamerájának nappali–esti párja ellenőrizve.",
+      "05.1 egyszemélyes ágyának eredeti iránya, 05.2 kétszemélyes ágyhelye és jobb oldali ablak megőrizve. Gyerekfunkciónál a médiabútor helyén tanulóasztal.",
+      "Belátszó sarokkádas fürdő és mosóhelyiség anyagai egyeztetve. Hibás dolgozó-kamera és hiányzó gyerekszobai dekoráció javítva.",
+      "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_10_NIGHT_v1.png"
+  ],
+  "sha256": "b9d1642577760c292ddd29458cd85a8049491569fa3ce498b5aecff004f1a6c0",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+      "sha256": "55533018c39dabc4b7f560bec4755cd64048dda82069163ea70be67f1e921493"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg",
+      "sha256": "1dda0dd0b65a269e98aed504b69344eecfab7646ecdbe4aa6ae1d973b6d73e56"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_10_NIGHT_v1.png",
+      "sha256": "1a33d25eccf40f46c9bc4c0ea96ebeef6c23f5f1c7468f1583b8aa7637991e19"
+    }
+  ],
+  "prompt_sha256": "0aaacafe18db15a379012ed81e92edfffb6ba42c3928584169dc14e681932b4f",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}
