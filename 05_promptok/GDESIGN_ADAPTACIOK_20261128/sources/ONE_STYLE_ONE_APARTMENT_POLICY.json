@@ -1,0 +1,67 @@
+{
+  "owner_instruction_hu": "Innentől egy stílus csak egy lakásra készüljön, hogy gyorsabban haladjunk.",
+  "policy": "ONE_APARTMENT_PER_NEW_STYLE",
+  "allocation": "A902, A812, A811 ismétlődő sorrend, munkaszervezési választás.",
+  "preserve_existing_images": true,
+  "sources_and_companions_required": true,
+  "day_night_living_and_main_bedroom_required": true,
+  "room_function_alternatives_required": true,
+  "remaining_assignments": [
+    {
+      "style_id": "GD_F23_WARM_BLACK",
+      "title": "Meleg konyak és fekete konyha",
+      "apartment": "A902"
+    },
+    {
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "title": "Bronz keretes lakógaléria",
+      "apartment": "A812"
+    },
+    {
+      "style_id": "GD_F23_DUBAI",
+      "title": "Dubai – bézs, arany és márvány",
+      "apartment": "A811"
+    },
+    {
+      "style_id": "GD_F23_ROCK",
+      "title": "Fekete szikla és dió",
+      "apartment": "A902"
+    },
+    {
+      "style_id": "GD_F25_PETROL",
+      "title": "Dió és fehér kő – petrol hangsúly",
+      "apartment": "A812"
+    },
+    {
+      "style_id": "GD_F25_INDUSTRIAL",
+      "title": "Ipari ház – rozsda, petrol és nyers kő",
+      "apartment": "A811"
+    },
+    {
+      "style_id": "GD_F25_COMPACT",
+      "title": "Kompakt dió–szürke lakás",
+      "apartment": "A902"
+    },
+    {
+      "style_id": "GD_F25_MONUMENT",
+      "title": "Monumentális dió–szürke nappali",
+      "apartment": "A812"
+    },
+    {
+      "style_id": "GD_F25_CLASSIC_LIGHT",
+      "title": "Világos klasszikus-modern",
+      "apartment": "A811"
+    },
+    {
+      "style_id": "GD_F25_BOUTIQUE",
+      "title": "Sötét butik lounge",
+      "apartment": "A902"
+    },
+    {
+      "style_id": "GD_F25_BURGUNDY",
+      "title": "Borvörös és törtfehér otthon",
+      "apartment": "A812"
+    }
+  ],
+  "courtyard_status": "A902 és A812 teljes sor megmarad; A811 21 meglévő kép megmarad. További A811-kiegészítés az új gyorsítási kérés miatt nincs soron."
+}
