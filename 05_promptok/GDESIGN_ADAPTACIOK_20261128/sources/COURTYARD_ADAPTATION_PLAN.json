@@ -1,0 +1,54 @@
+{
+  "style_id": "GD_F23_COURTYARD",
+  "label": "Belső udvar – beton és világos fa",
+  "source_album_ids": [
+    "GD106"
+  ],
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "original_identity_verified": false,
+  "creative_companions": [
+    {
+      "module_id": "M25_INDUSTRIAL_MASTER",
+      "album_id": "GD2025_01",
+      "same_project": false,
+      "use": "mainbed"
+    },
+    {
+      "module_id": "M25_CHILD_POWDER",
+      "album_id": "GD051",
+      "image_indices": [
+        4,
+        5,
+        6
+      ],
+      "same_project": false,
+      "use": "childroom"
+    },
+    {
+      "module_id": "M25_LIGHT_SPA",
+      "album_id": "GD048",
+      "same_project": false,
+      "use": "bathrooms"
+    },
+    {
+      "module_id": "M25_STUDY",
+      "album_id": "GD036",
+      "same_project": false,
+      "use": "study"
+    },
+    {
+      "module_id": "M25_BRONZE_WARDROBE",
+      "album_id": "GD043",
+      "same_project": false,
+      "use": "dressing"
+    }
+  ],
+  "appearance_hu": [
+    "Taupe szögletes modulkanapé tagolt háttámlával, finomszemcsés szőnyeg, két egymás melletti fekete téglalap dohányzóasztal.",
+    "Szürke ásványi TV-panel, középbarna tölgy médiabútor és világos tárolófrontok; egyenes fekete fényrúd.",
+    "Tölgy téglalap étkezőlap, keresztirányú lapláb bordázott betétekkel; sötét külső héjú, szürkés ülésű székek."
+  ],
+  "geometry_rule": "Exact existing apartment geometry, cameras, original wood floor, WHITE ceiling, openings and real view. No indoor courtyard, skylight, tree pit, concrete ceiling, new track or wall lamp. Source plants scaled to existing plant position only.",
+  "lighting": "Existing electrical points and 2200–2700K furniture LEDs only; living and mainbed cameras DAY/NIGHT.",
+  "budget": "A90218M+2Mreserve;A811/A8129M+1Mreserve;not cost validated."
+}
