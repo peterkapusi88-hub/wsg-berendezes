@@ -1,0 +1,62 @@
+{
+  "id": "A812_GD_F23_COURTYARD_BATH2_SHOWER_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "06.2",
+  "function": "fürdő – zuhany",
+  "style_id": "GD_F23_COURTYARD",
+  "style_label": "Belső udvar – beton és világos fa",
+  "module_id": "M25_LIGHT_SPA",
+  "camera_id": "BATH2_SHOWER",
+  "physical_camera": "BATH2_SHOWER",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/01_1314951370630785.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/03_1314951377297451.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_BATH2_SHOWER_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD106 előtéri anyagadaptáció; GD048 külön fürdőszobai forrástárs. Eredeti burkolatok, nyílások, gépészet és fényhelyek; egymásba látó részletek egyeztetve.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+      "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+    ]
+  },
+  "connected_glimpse_check": "GARD3_BASELINE_MATCHED",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_BATH2_HERO_NIGHT_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_GARD3_HERO_NIGHT_v2.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_BATH2_SHOWER_NIGHT_v1.png",
+  "sha256": "21824e9240c888f8d0a25b9b065b2a1f0029505db64a0bc1b5f643412e301abc",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "sha256": "90525728b0deb9ef521b2ff69327301f64575dab91ac155a4701e72cf6e9b8cf"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "86d9e6c7549c57cc13012fa93f8b59b7c942f8233f8c42fc0913a14e49defe89"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_GARD3_HERO_NIGHT_v2.png",
+      "sha256": "786c934cfe0f790d71ade19cae89b3480f5d0287237eb46366c289c97eed99a7"
+    }
+  ],
+  "prompt_sha256": "b10c6d24b9a010444922d131c8becf0b53cb728e5964a472bbff7ba8604e5258",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/01_1314951370630785.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/03_1314951377297451.jpg"
+  ],
+  "source_album_ids": [
+    "GD048"
+  ]
+}
