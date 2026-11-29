@@ -18184,6 +18184,756 @@
       "source_album_ids": [
         "GD115"
       ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_STUDY_BED1_HERO_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_STUDY_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_BED1_HERO_DAY_v1.png",
+      "sha256": "74c2da9cc9cb35f0e487bb98fb2af4271edfb94bb6e4789bad464d4927827a04",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "9876319c22685923f325331fb9787cdbb4c6b3f6032df3fb17385fc6bbe8c983"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+          "sha256": "50b9e46722d868e98df9df809cc0688bd8459e44eb2360689a2c93d460f472f0"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+          "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+        }
+      ],
+      "prompt_sha256": "a184582b59eb8b26cbf9d2f133b3d81e12915bc9818155a0c6143f245b5578bb",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD115",
+        "GD116"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+      "sha256": "ea695b8639ffcacb9f40e5fdb04d83818d148846560434a4e82e508186bea9e5",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "9876319c22685923f325331fb9787cdbb4c6b3f6032df3fb17385fc6bbe8c983"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_MASTER_HERO_DAY_v1.png",
+          "sha256": "5118ccf9ba2e61b1a0066ce913a71b6e6689e7cb31c0dedca96d2c608eb9b8f7"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+          "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+        }
+      ],
+      "prompt_sha256": "ce94cea598c8acc73423e37e49a842bd2c8796e6a64326677190a4811634e427",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "05.1",
+          "function": "fő háló",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "BED1_HERO",
+          "physical_camera": "BED1_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A811_05.1",
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "078f5fedcc4994199919cc72768ba26b454ca7ca514098b69f6ac7c460c3097b",
+          "failure": "Generated front-on centered camera instead of original oblique BED1_HERO camera."
+        }
+      ],
+      "sha256": "e2d1022e66a04ce1559ebeb32a2e0a1c08e07b7b0e8f174b99d5e57018b91e21",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "9876319c22685923f325331fb9787cdbb4c6b3f6032df3fb17385fc6bbe8c983"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "078f5fedcc4994199919cc72768ba26b454ca7ca514098b69f6ac7c460c3097b"
+        }
+      ],
+      "prompt_sha256": "80154edb109d5821bb64ebb095a194a8fc6ec6948ca12e16960c9a759d1e81a9",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "05.1",
+          "function": "gyerekszoba",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "BED1_HERO",
+          "physical_camera": "BED1_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A811_05.1",
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v1.png",
+          "sha256": "674e88fd045fac9eea8b91b1a1732c18db4e76e407e7ecb3dd4f0eb2560006db",
+          "failure": "Generated front-on centered camera instead of original oblique BED1_HERO camera."
+        }
+      ],
+      "sha256": "f6ccdaeaa692803740ea6e8cda753fa75c106914f97c3cc3403d634c48079b87",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "sha256": "9876319c22685923f325331fb9787cdbb4c6b3f6032df3fb17385fc6bbe8c983"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v1.png",
+          "sha256": "674e88fd045fac9eea8b91b1a1732c18db4e76e407e7ecb3dd4f0eb2560006db"
+        }
+      ],
+      "prompt_sha256": "cacef7dad9102092703e9677ed00786ae841a5187d1cb5318f559ff66cb970c0",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD115",
+        "GD116"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+      "sha256": "12c98c3f9cfc8810365a0b98e9353358292482811b2d373924fba71d7e1396d2",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "3fb386a1412cd6595d41b42bb82a63ee07cc2b7e3779a40b23909b7836515d7b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v2.png",
+          "sha256": "e2d1022e66a04ce1559ebeb32a2e0a1c08e07b7b0e8f174b99d5e57018b91e21"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+          "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+        }
+      ],
+      "prompt_sha256": "c7302b1fc7e31c0ba10d8aa09cf41f8cde11c2971d2acb52b156993b31f575b6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_CHILD_BED1_MEDIA_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_CHILD_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_CHILD_BED1_MEDIA_DAY_v1.png",
+      "sha256": "391b18db28ef2026c0eed285e892ebfe570735f66960df9da6762dfddc58f8fe",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "3fb386a1412cd6595d41b42bb82a63ee07cc2b7e3779a40b23909b7836515d7b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_CHILD_BED1_HERO_DAY_v2.png",
+          "sha256": "f6ccdaeaa692803740ea6e8cda753fa75c106914f97c3cc3403d634c48079b87"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+          "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg",
+          "sha256": "6f0b03c7210459251770fb319915152d88d8a7f8e073f66a89d7356412d3f87d"
+        }
+      ],
+      "prompt_sha256": "a6d4165a29ff0b1cc708ccdc5d5d2233ce6d4c1d087d9231e2302f135ae90ae7",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD115",
+        "GD116"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "05.1",
+          "function": "dolgozó",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "BED1_MEDIA",
+          "physical_camera": "BED1_MEDIA",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A811_05.1",
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v1.png",
+          "sha256": "813421f86730fcce301ba1978ee24d37262122734f53a09f81c68d47ccba7473",
+          "failure": "Reverse view retained old stone / introduced extra open wardrobe bay inconsistent with matching HERO."
+        }
+      ],
+      "sha256": "6acaaf84103c691734587a8d989cf9ca8b0c2d4f540c7fb8d557c286248b0f9c",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_BED1_MEDIA_DAY_v1.png",
+          "sha256": "813421f86730fcce301ba1978ee24d37262122734f53a09f81c68d47ccba7473"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_STUDY_BED1_HERO_DAY_v1.png",
+          "sha256": "74c2da9cc9cb35f0e487bb98fb2af4271edfb94bb6e4789bad464d4927827a04"
+        }
+      ],
+      "prompt_sha256": "e21e67f4ae0a1599a70b83b22d9a46f49586c1bf3aa645b6f69a988e83a04ab2",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/05_766887808770480.jpg"
+      ],
+      "source_album_ids": [
+        "GD115",
+        "GD116"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "05.1",
+          "function": "gardróbszoba",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "BED1_MEDIA",
+          "physical_camera": "BED1_MEDIA",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A811_05.1",
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v1.png",
+          "sha256": "b4de1c49ec4b51c05163cd848e577cae7f42e064bba1a44c84e73c94c7a61a6e",
+          "failure": "Reverse view retained old stone / introduced extra open wardrobe bay inconsistent with matching HERO."
+        }
+      ],
+      "sha256": "aa8b9ba4d29f1560b97e6cd379437297b7bd77b6d606983914f1551291fd73c8",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_BED1_MEDIA_DAY_v1.png",
+          "sha256": "b4de1c49ec4b51c05163cd848e577cae7f42e064bba1a44c84e73c94c7a61a6e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+          "sha256": "ea695b8639ffcacb9f40e5fdb04d83818d148846560434a4e82e508186bea9e5"
+        }
+      ],
+      "prompt_sha256": "f867c0791917a0572c801aae459433192fa2ac6e3b72d9446bb2dcd2578a2763",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 szoba ellenirányú nézete az adott funkcióhoz. A gyerekasztal a médiafal helyére kerül; dolgozó esetén az asztal a kamera mögött marad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_NIGHT_v1.png",
+      "sha256": "48f8eef9d454fc2b33d75f255b11ea246d47adf8b81a727f207bb1f46cce77e6",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+          "sha256": "12c98c3f9cfc8810365a0b98e9353358292482811b2d373924fba71d7e1396d2"
+        }
+      ],
+      "prompt_sha256": "0aa53409442c254215137ca37ddc3ccb076c8a673acee0fc84f0ffcd7fd3b0b5",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v2",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+          "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+          "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1",
+          "apartment": "A811",
+          "physical_room": "05.1",
+          "function": "fő háló",
+          "style_id": "GD_F23_BALATON",
+          "style_label": "Balaton-parti kislakás",
+          "module_id": null,
+          "camera_id": "BED1_HERO",
+          "physical_camera": "BED1_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "VERIFIED_SAME_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A811_05.1",
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1.png",
+          "sha256": "7ae2c6f4d4d9e1899dd4a419604d6a0c4835b34132e15d8c7390a39204aa0799",
+          "failure": "Night exterior drifted from real buildings to trees and low roofs."
+        }
+      ],
+      "sha256": "eb7a45b7d56b41cb2bb8e9b85fad1b30b2eed7aec64586662c08b6b8cca3188c",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1.png",
+          "sha256": "7ae2c6f4d4d9e1899dd4a419604d6a0c4835b34132e15d8c7390a39204aa0799"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v2.png",
+          "sha256": "e2d1022e66a04ce1559ebeb32a2e0a1c08e07b7b0e8f174b99d5e57018b91e21"
+        }
+      ],
+      "prompt_sha256": "fc5e25c0e977e27869a4a37aefd2ba171b574916e2c3739e2e8c7263e8839c3c",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "source_album_ids": [
+        "GD115"
+      ]
     }
   ],
   "other_styles_status": "DUNAKANYAR_IN_PROGRESS_37_OTHERS_PENDING",
@@ -18524,10 +19274,20 @@
       "physical_camera": "MASTER_MEDIA",
       "day": "A811_GD_F23_BALATON_MASTER_MEDIA_DAY_v1",
       "night": "A811_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v1"
+    },
+    {
+      "physical_camera": "BED1_HERO",
+      "day": "A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v2",
+      "night": "A811_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v2"
+    },
+    {
+      "physical_camera": "BED1_MEDIA",
+      "day": "A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_DAY_v1",
+      "night": "A811_GD_F23_BALATON_ALT_MASTER_BED1_MEDIA_NIGHT_v1"
     }
   ],
   "rejected_attempts": 15,
-  "generated_count": 283,
+  "generated_count": 293,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -18564,8 +19324,8 @@
         "GD105",
         "GD037"
       ],
-      "status": "A902_A812_COMPLETE_A811_LIVING_MASTER_FUNCTIONS_COMPLETE",
-      "images": 83
+      "status": "A902_A812_COMPLETE_A811_DRY_ROOM_FUNCTIONS_COMPLETE_SUPPORT_PENDING",
+      "images": 93
     }
   ],
   "legacy_initial_family_metadata": {
