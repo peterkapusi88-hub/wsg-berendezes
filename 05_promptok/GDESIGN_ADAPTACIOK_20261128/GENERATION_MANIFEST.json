@@ -36434,6 +36434,618 @@
       "source_album_ids": [
         "GD2023_01"
       ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "08/09",
+      "function": "fürdő – kád",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "BATH08_HERO",
+      "physical_camera": "BATH08_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD033 külön fürdőforrástárs a meglévő sarokkádas helyiségben: sötét dió, barnán erezett integrált kőmosdó, téglalap tükör. Az eredeti csempék és gépészet megmaradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_10_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1.png",
+      "sha256": "87df22c9bcebfe216651b8bc66edc3373238e116f13ba5a64a5a012bff02328a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+          "sha256": "55533018c39dabc4b7f560bec4755cd64048dda82069163ea70be67f1e921493"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+          "sha256": "f177636976d8c7d96e02f31b7d06d42fac74cf578fe5e635f1c57cec66b63c0e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_10_NIGHT_v1.png",
+          "sha256": "7c8ac4b9f7d379bc0099b1192a9f8eea1e534198c5dc19956e592f538e1794e0"
+        }
+      ],
+      "prompt_sha256": "e3639002fd3de390fdaf69b12693c8396adee0dda61771f71ed8043c27d8b67c",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 dió anyagai és GD033 külön forrástárs kőfelülete a mosótérben; a gépek egymás mellett maradnak. A belátszó 05.2 háló azonos berendezésű.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "MASTER",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED2_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED2_MEDIA_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_UTILITY_HERO_DAY_v1.png",
+      "sha256": "5c92ea65bcddd67c80313c0d30f670ffa5a0b151c555034261a9fba619051bf4",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+          "sha256": "37e3052a921d1bfeb95fb24310d3dee0ba897af83e9c3ae735c2dc74a2eeba8c"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED2_HERO_DAY_v1.png",
+          "sha256": "f34a5529f6a6a00e70dff7918e0c010209ae0b3d9db226bf1b5c633bc7ab131d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED2_MEDIA_DAY_v1.png",
+          "sha256": "ae2690f45ac76b9c25a9ac6ca6463a043f51160140ae461e3ac0679f74584690"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+          "sha256": "f177636976d8c7d96e02f31b7d06d42fac74cf578fe5e635f1c57cec66b63c0e"
+        }
+      ],
+      "prompt_sha256": "72352cf975341d503127280cd550ea390f50ae4b0d70bc76cb85c822c858ab0f",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033",
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_ENTRY_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "entry",
+      "function": "előszoba",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "ENTRY_HERO",
+      "physical_camera": "ENTRY_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_ENTRY_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 anyagainak előtéri adaptációja vagy GD033 külön fürdőforrástárs. Eredeti burkolatok, nyílások, gépészet és fényhelyek; az egymásba látó részletek berendezése egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ENTRY_HERO_NIGHT_v1.png",
+      "sha256": "de26eeb6d2a994a48675d334657023f6a40f6eb5ab42514129903baed20d6ae3",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+          "sha256": "dd68f13563f0a15eedfeb1f9d40d0d72324a161fd8c3c3156823a5a614140dfb"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+          "sha256": "242897b7223d54684e53411284fd9007084b68f22177fdd523440d5b83e952a8"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png",
+          "sha256": "67778d83702b9ef793db0bde90615fe87cbbe1007aabcebf94bb7729fcdc1a71"
+        }
+      ],
+      "prompt_sha256": "1ad25364e3cf9ac1e8e26acb590070074f7d415d9105e693586a560c99663e0e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_HALL_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "07",
+      "function": "közlekedő",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "HALL_HERO",
+      "physical_camera": "HALL_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_HALL_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 anyagainak előtéri adaptációja vagy GD033 külön fürdőforrástárs. Eredeti burkolatok, nyílások, gépészet és fényhelyek; az egymásba látó részletek berendezése egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "connected_glimpse_check": "BATH2_VANITY_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ENTRY_HERO_NIGHT_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED1_MEDIA_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_HALL_HERO_NIGHT_v1.png",
+      "sha256": "717ff1e6135a911c9c04d56136814e5ca3fe66f63413ae47173a987fc15241b7",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+          "sha256": "2ae4c2a99f0bd3cb5c342206d4d1edda5fe9544c7b41fc11ce47b700ec85153f"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ENTRY_HERO_NIGHT_v1.png",
+          "sha256": "de26eeb6d2a994a48675d334657023f6a40f6eb5ab42514129903baed20d6ae3"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "87df22c9bcebfe216651b8bc66edc3373238e116f13ba5a64a5a012bff02328a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+          "sha256": "7febdc9ee20c203f25433ab5378da64f18a6fc6c8b7f28e2c4b8dec0c7e3777b"
+        }
+      ],
+      "prompt_sha256": "adba26e0126e9022c153e047a48d75de5dd64af983a2086ed3b85ac688c3235f",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_BATH2_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "BATH2_HERO",
+      "physical_camera": "BATH2_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_BATH2_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 anyagainak előtéri adaptációja vagy GD033 külön fürdőforrástárs. Eredeti burkolatok, nyílások, gépészet és fényhelyek; az egymásba látó részletek berendezése egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "3315481b7e3067a470cb1b1e9de5aebbdd8f9f88a7364d97fed4a996a9954359",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+          "sha256": "8976d47a020b08c7870ef6611951da4d9f31798a6b2acfea7731096450441677"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+          "sha256": "f177636976d8c7d96e02f31b7d06d42fac74cf578fe5e635f1c57cec66b63c0e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "87df22c9bcebfe216651b8bc66edc3373238e116f13ba5a64a5a012bff02328a"
+        }
+      ],
+      "prompt_sha256": "0d823f37f78b51ff757d1fabc9627c655e2d7f23960b027659c65930670410d7",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_ALT_CHILD_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_ALT_CHILD_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosótér változatlan; az ajtóban látható 05.2 részlet a választott szobafunkciót követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "CHILD",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_CHILD_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_CHILD_UTILITY_HERO_DAY_v1.png",
+      "sha256": "2e99ad2d6065925c98ddd4593b3ad3779fcec2d10b77b2029cb7e4a437d3f564",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_UTILITY_HERO_DAY_v1.png",
+          "sha256": "5c92ea65bcddd67c80313c0d30f670ffa5a0b151c555034261a9fba619051bf4"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_CHILD_BED2_HERO_DAY_v1.png",
+          "sha256": "97dbf6c079dc0461883c683e01065cc901e3a9e097b4aab2032573a138d764c0"
+        }
+      ],
+      "prompt_sha256": "1988e5ffae4533c918bfbc525ce9b10fb1d63c4321ae0125daa68bf7070969a2",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033",
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_ALT_STUDY_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_ALT_STUDY_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosótér változatlan; az ajtóban látható 05.2 részlet a választott szobafunkciót követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "STUDY",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_STUDY_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_STUDY_UTILITY_HERO_DAY_v1.png",
+      "sha256": "f2144adc9f685bb3320b3606ef760b3ce78c259a1c3a4da8d9a7bb6bff822f98",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_UTILITY_HERO_DAY_v1.png",
+          "sha256": "5c92ea65bcddd67c80313c0d30f670ffa5a0b151c555034261a9fba619051bf4"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_STUDY_BED2_HERO_DAY_v1.png",
+          "sha256": "272ed99d869233f1d3142d01ab5f12b62a397ad0b4c58b90a4bc74769d054b1a"
+        }
+      ],
+      "prompt_sha256": "5cf80711fc93a8a218ff4ebbca7ce2d7e7dce79b72221bc85555ac3013620a52",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033",
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_ALT_DRESSING_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosótér változatlan; az ajtóban látható 05.2 részlet a választott szobafunkciót követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "DRESSING",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_UTILITY_HERO_DAY_v1.png",
+      "sha256": "a1036844cdea50c42b98a7f49e9bc2995a2d97e5cd97efdfd7efd125f5b0ffff",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_UTILITY_HERO_DAY_v1.png",
+          "sha256": "5c92ea65bcddd67c80313c0d30f670ffa5a0b151c555034261a9fba619051bf4"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+          "sha256": "6b518d34088697d63a59061ffcb7ba9e3af2cbc513e6e3e6b6ccb8482c966347"
+        }
+      ],
+      "prompt_sha256": "5cf80711fc93a8a218ff4ebbca7ce2d7e7dce79b72221bc85555ac3013620a52",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033",
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő – zuhany",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": "M25_BROWN_BATH",
+      "camera_id": "BATH2_SHOWER",
+      "physical_camera": "BATH2_SHOWER",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 anyagainak előtéri adaptációja vagy GD033 külön fürdőforrástárs. Eredeti burkolatok, nyílások, gépészet és fényhelyek; az egymásba látó részletek berendezése egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes_hu": "Vizuálisan ellenőrzött nyílások, meglévő burkolatok, gépelhelyezés, fürdőüveg és integrált mosdó. A zuhany pumpái javítva. A kapcsolódó szobák részletei funkció szerint egyeztetve; pontos méret- és kivitelezési ellenőrzés szükséges."
+      },
+      "connected_glimpse_check": "GARD3_BASELINE_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_HERO_NIGHT_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_GARD3_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "06.2",
+          "function": "fürdő – zuhany",
+          "style_id": "GD_F23_WALNUT_DINING",
+          "style_label": "Dió és fekete korongok",
+          "module_id": "M25_BROWN_BATH",
+          "camera_id": "BATH2_SHOWER",
+          "physical_camera": "BATH2_SHOWER",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD103 anyagainak előtéri adaptációja vagy GD033 külön fürdőforrástárs. Eredeti burkolatok, nyílások, gépészet és fényhelyek; az egymásba látó részletek berendezése egyeztetve.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "connected_glimpse_check": "GARD3_BASELINE_MATCHED",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_HERO_NIGHT_v1.png",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_GARD3_HERO_NIGHT_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v1.png",
+          "sha256": "dd58fe701dab7d77c2239f7fbfed6119406d8d5e1af0c4927061bb77ff4eab9e",
+          "failure": "A zuhany polcán a régi bézs pumpák maradtak; a sorozat borostyánbarna üvegpalackjai szükségesek."
+        }
+      ],
+      "sha256": "4a37af47d19323579aa38e66ddaaef57110007b19f5b1437a63c7ee7f290330f",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_SHOWER_NIGHT_v1.png",
+          "sha256": "dd58fe701dab7d77c2239f7fbfed6119406d8d5e1af0c4927061bb77ff4eab9e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_BATH2_HERO_NIGHT_v1.png",
+          "sha256": "3315481b7e3067a470cb1b1e9de5aebbdd8f9f88a7364d97fed4a996a9954359"
+        }
+      ],
+      "prompt_sha256": "0fad41198853251e153bd67386d414f22f8b2669024efe4271438300097210e6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/01_1459689142823673.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/02_1459689136157007.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/03_1459689146157006.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD033/04_1459689139490340.jpg"
+      ],
+      "source_album_ids": [
+        "GD033"
+      ]
     }
   ],
   "other_styles_status": "FIVE_COMPLETE_WALNUT_DINING_IN_PROGRESS_33_OTHERS_PENDING",
@@ -37091,7 +37703,7 @@
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 557,
+  "generated_count": 566,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -37176,8 +37788,8 @@
         "GD033",
         "GD036"
       ],
-      "status": "A902_COMPLETE_A812_LIVING_ALL_DRY_ROOM_FUNCTIONS_COMPLETE_SUPPORT_NEXT",
-      "images": 57
+      "status": "A902_A812_COMPLETE_A811_PENDING",
+      "images": 66
     }
   ],
   "legacy_initial_family_metadata": {
