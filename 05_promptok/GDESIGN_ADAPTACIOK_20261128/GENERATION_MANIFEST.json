@@ -54195,9 +54195,466 @@
       "source_album_ids": [
         "GD040"
       ]
+    },
+    {
+      "id": "A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "style_label": "Bronz keretes lakógaléria",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png",
+      "sha256": "03af657ca60da5a916448693a4a37dd479558fadac0ad3a41e193ca1d4478a70",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png",
+          "sha256": "aea651a4fd4aeca874f27b3f5f2d9e7c00d9c82e1c995a6d6f8a7ce36966ae46"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+          "sha256": "133b44e962c98404066f70ff5456e7aaf252cf7311a96259fc5b9aa75a6018d8"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+          "sha256": "642560a5e70df8bccfaf921bac304d61d335de4845b8aa8f5e6ebc57e081a5ae"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+          "sha256": "913d4b4352c513238ce82637f08bf6a4167c9d98491d03c7cd0aa0f3e3fcd387"
+        }
+      ],
+      "prompt_sha256": "892cb8c0bc8fb187223fd00d1099ed025e7daf57632f2e57a85f4f6c52fa83fe",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "source_album_ids": [
+        "GD117"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "style_label": "Bronz keretes lakógaléria",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak. A korrigált Ződ ablaknézet szolgál közvetlen geometriabemenetként; az eredeti kameraalap is megmarad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "nappali / étkező",
+          "style_id": "GD_F23_BRONZE_GALLERY",
+          "style_label": "Bronz keretes lakógaléria",
+          "module_id": null,
+          "camera_id": "LIVING_WINDOW",
+          "physical_camera": "LIVING_WINDOW",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak. A korrigált Ződ ablaknézet szolgál közvetlen geometriabemenetként; az eredeti kameraalap is megmarad.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "42558362398cc0b32a6e5a0754212a7240526a0813da2c845495466a0846e7e7",
+          "failure": "A két díszpárna színe felcserélődött a fő nézethez képest."
+        }
+      ],
+      "sha256": "bb4c5cc213804b272c8385c02a83ae5ef726c0f9cddde63be963114f5d5eb279",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "42558362398cc0b32a6e5a0754212a7240526a0813da2c845495466a0846e7e7"
+        }
+      ],
+      "prompt_sha256": "9f9db81b8143f92e37222a7712caea05dcde6a0108cb77f06e29661028473acf",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "source_album_ids": [
+        "GD117"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "style_label": "Bronz keretes lakógaléria",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak. Grafit konyha, világos szürke erezett kőpult és finoman bordázott szürke hátfal az eredeti L-konyhában. A folyosói kép a forrás világos síkreliefjének adaptációja.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_DAY_v1.png",
+      "sha256": "9368d6b02213081da8f5c3e9e25db8ac575eead5ee8ab3e189cda653b47bfc12",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "sha256": "c2f5a781577dfe863e89fae2ec7c8eddae1442739cfefd3f06131c926f0f15cc"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png",
+          "sha256": "03af657ca60da5a916448693a4a37dd479558fadac0ad3a41e193ca1d4478a70"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+          "sha256": "913d4b4352c513238ce82637f08bf6a4167c9d98491d03c7cd0aa0f3e3fcd387"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg",
+          "sha256": "e048d89de7c3e8c9c0a75c31a71aeb72b76f1ee2a6ef84bb05c77c354528a066"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+          "sha256": "642560a5e70df8bccfaf921bac304d61d335de4845b8aa8f5e6ebc57e081a5ae"
+        }
+      ],
+      "prompt_sha256": "b5af8aa23ad368360c47103af23dc275fe4a72cce7f8b2a4c02a4979dea2fa9a",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "source_album_ids": [
+        "GD117"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "style_label": "Bronz keretes lakógaléria",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak. A korrigált Ződ ablaknézet szolgál közvetlen geometriabemenetként; az eredeti kameraalap is megmarad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_NIGHT_v1.png",
+      "sha256": "ec6c8051226442be59aabead5e683f4c2e9076f1f4d2524833ea664fe490a1b4",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v2.png",
+          "sha256": "bb4c5cc213804b272c8385c02a83ae5ef726c0f9cddde63be963114f5d5eb279"
+        }
+      ],
+      "prompt_sha256": "572b39a5343239b814a5210768fdd84a7b35883c0490175f33a12e65e7a0f61b",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "source_album_ids": [
+        "GD117"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "style_label": "Bronz keretes lakógaléria",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "nappali / étkező",
+          "style_id": "GD_F23_BRONZE_GALLERY",
+          "style_label": "Bronz keretes lakógaléria",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v1.png",
+          "sha256": "9c3266125672ba227d47793293b15b4b6e549436bae6c203d1523c05f02891dd",
+          "failure": "A bal szélső falszakaszon nem tervezett vízszintes fénycsík jelent meg."
+        }
+      ],
+      "sha256": "546af7936214582beed4725f156ab3b631c98ae2f370ccc520cec096e03c71bd",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v1.png",
+          "sha256": "9c3266125672ba227d47793293b15b4b6e549436bae6c203d1523c05f02891dd"
+        }
+      ],
+      "prompt_sha256": "40ac69540dcb991f1620ae626ee108d1fd5a0b34507fa419e7e674ea47491dcc",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "source_album_ids": [
+        "GD117"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "style_label": "Bronz keretes lakógaléria",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak. Grafit konyha, világos szürke erezett kőpult és finoman bordázott szürke hátfal az eredeti L-konyhában. A folyosói kép a forrás világos síkreliefjének adaptációja.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "konyha / étkező",
+          "style_id": "GD_F23_BRONZE_GALLERY",
+          "style_label": "Bronz keretes lakógaléria",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD117 nappali–étkező anyag- és bútoradaptáció az A812 javított kanapéhelyével. A forrás kandallója, térelválasztója, kőpadlója és mennyezeti sínrendszere nem kerül át. A meglévő étkezőkiállásra rövid fekete csöves lámpa kerül; a polcok a meglévő TV-panel területén maradnak. Grafit konyha, világos szürke erezett kőpult és finoman bordázott szürke hátfal az eredeti L-konyhában. A folyosói kép a forrás világos síkreliefjének adaptációja.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v1.png",
+          "sha256": "d8ada5edf9bf5cad5a9f316ba5fb317395a056490265b69f3a4bb8aed39c1a6c",
+          "failure": "A bal szélső függöny helyén nem létező parlamenti–folyóparti kilátás jelent meg."
+        }
+      ],
+      "sha256": "7340852879577381490262f929a3e8a13b4ec18772a2198e1883234bbed9e5a1",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v1.png",
+          "sha256": "d8ada5edf9bf5cad5a9f316ba5fb317395a056490265b69f3a4bb8aed39c1a6c"
+        }
+      ],
+      "prompt_sha256": "c641dd5ae3ad5fe4e8154000195af32511eec13ad198799e47b53d6c915d93a0",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/01_756353139823947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/02_756353169823944.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/03_756353199823941.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD117/04_756353136490614.jpg"
+      ],
+      "source_album_ids": [
+        "GD117"
+      ]
     }
   ],
-  "other_styles_status": "GD_F23_WARM_BLACK A902 teljes 17 nézet; további 30 lakóalap egy-egy kijelölt lakáson készül. Következő: GD_F23_BRONZE_GALLERY A812.",
+  "other_styles_status": "GD_F23_WARM_BLACK A902 teljes 17 nézet; GD_F23_BRONZE_GALLERY A812 nappali–konyha 6 nézet kész, szobák és kötött funkciók még hátravannak. Utána GD_F23_DUBAI A811.",
   "other_apartments_status": "A902_A812_A811_BASELINE_GENERATED_OWNER_REVIEW_PENDING",
   "room_role_decision": "Owner requested all feasible room-function alternatives in all apartments, including bedroom/child/study/dressing-room. Physical rooms and cameras remain fixed; alternatives mutually exclusive. Prior count provisional.",
   "checkpoint_gate": "Wait for GDESIGN_CP4_HANDOFF_20261128.json before remote writes",
@@ -55126,10 +55583,25 @@
       "physical_camera": "Cam_11c",
       "day": "A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1",
       "night": "A902_GD_F23_WARM_BLACK_Cam_11c_NIGHT_v1"
+    },
+    {
+      "physical_camera": "LIVING_HERO",
+      "day": "A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1",
+      "night": "A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_NIGHT_v2"
+    },
+    {
+      "physical_camera": "LIVING_WINDOW",
+      "day": "A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_DAY_v2",
+      "night": "A812_GD_F23_BRONZE_GALLERY_LIVING_WINDOW_NIGHT_v1"
+    },
+    {
+      "physical_camera": "KITCHEN_HERO",
+      "day": "A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_DAY_v1",
+      "night": "A812_GD_F23_BRONZE_GALLERY_KITCHEN_HERO_NIGHT_v2"
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 804,
+  "generated_count": 810,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -55271,6 +55743,26 @@
       "apartment": "A902",
       "status": "COMPLETE_SINGLE_APARTMENT_CONCEPT_OWNER_REVIEW_PENDING",
       "images": 17
+    },
+    {
+      "style_id": "GD_F23_BRONZE_GALLERY",
+      "label": "Bronz keretes lakógaléria",
+      "source_album_ids": [
+        "GD117"
+      ],
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "original_identity_verified": false,
+      "creative_companions": [
+        "GD042",
+        "GD038",
+        "GD036",
+        "GD040",
+        "GD043",
+        "GD037"
+      ],
+      "apartment": "A812",
+      "status": "A812_LIVING_COMPLETE_OTHER_ROOMS_PENDING_SINGLE_APARTMENT",
+      "images": 6
     }
   ],
   "legacy_initial_family_metadata": {
@@ -55304,7 +55796,7 @@
         "style_id": "GD_F23_BRONZE_GALLERY",
         "title": "Bronz keretes lakógaléria",
         "apartment": "A812",
-        "status": "PENDING",
+        "status": "IN_PROGRESS_6_IMAGES",
         "source_family_id": "F23_BRONZE_GALLERY"
       },
       {
