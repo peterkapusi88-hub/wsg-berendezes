@@ -53349,7 +53349,11 @@
       "validation": {
         "geometry": "CONCEPT_NOT_VALIDATED",
         "owner_approved": false,
-        "visual": "REVIEWED_CONCEPT"
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
       },
       "continuity_inputs": [],
       "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_02_NIGHT_v1.png",
@@ -53399,7 +53403,11 @@
       "validation": {
         "geometry": "CONCEPT_NOT_VALIDATED",
         "owner_approved": false,
-        "visual": "REVIEWED_CONCEPT"
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
       },
       "continuity_inputs": [
         "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_12_DAY_v1.png"
@@ -53451,7 +53459,11 @@
       "validation": {
         "geometry": "CONCEPT_NOT_VALIDATED",
         "owner_approved": false,
-        "visual": "REVIEWED_CONCEPT"
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
       },
       "continuity_inputs": [
         "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_02_DAY_v2.png"
@@ -53513,9 +53525,679 @@
       "source_album_ids": [
         "GD112"
       ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M23_WALNUT_MASTER",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD2023_01 külön hálóforrástárs: világos kétrészes kárpitos ágy, finoman bordázott világos erezett kő, taupe–szürkésbarna dió tároló és fekete éjjelik. A lámpák a meglévő éjjeli helyeken maradnak. Kreatív párosítás a GD112 nappalival, nem igazolt közös eredeti projekt.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png",
+      "sha256": "3675e856bb6ea2fe16d615c383f74a298c408bcfa0523ba536c740ece100542b",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+          "sha256": "5c1c2d182e378986508969a2d9b73cff49ed1de12ee30a6e36b08ee8318dda76"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg",
+          "sha256": "da2e6895bef074a8403db02352c8eea78382b90da22a2493b5414137f1e3c268"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+          "sha256": "9c5c5096344b2aae03c856790edb31e51a74b4e9770d387cba54438a713baf5d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+          "sha256": "d3c17b82a7e609ebb9ee39e11bba879c3ac6e192abc54c431b96016292fc42c3"
+        }
+      ],
+      "prompt_sha256": "8a723eeaaa9aa8bcc273189c2b6b3409f137cc95ab79e5bec1ff17096fa3a31e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_01"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M23_WALNUT_MASTER",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD2023_01 külön hálóforrástárs: világos kétrészes kárpitos ágy, finoman bordázott világos erezett kő, taupe–szürkésbarna dió tároló és fekete éjjelik. A lámpák a meglévő éjjeli helyeken maradnak. Kreatív párosítás a GD112 nappalival, nem igazolt közös eredeti projekt.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1.png",
+      "sha256": "66c8c9f5e9d495089c42a21f2d8753420b39011876cafd149deb9a18b77e765c",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+          "sha256": "04e626cef893663e7d0fa1fa4ec892fa0f2ee62c3e697531d26b917e577f9d8d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png",
+          "sha256": "3675e856bb6ea2fe16d615c383f74a298c408bcfa0523ba536c740ece100542b"
+        }
+      ],
+      "prompt_sha256": "16582e9aabd69b342dc4b599e4c11928a70cab2ebfadabcaf85b8d491a9ac8b0",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_01"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_Cam_04_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M23_WALNUT_MASTER",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_Cam_04_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD2023_01 külön hálóforrástárs: világos kétrészes kárpitos ágy, finoman bordázott világos erezett kő, taupe–szürkésbarna dió tároló és fekete éjjelik. A lámpák a meglévő éjjeli helyeken maradnak. Kreatív párosítás a GD112 nappalival, nem igazolt közös eredeti projekt.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_NIGHT_v1.png",
+      "sha256": "ad8b73c843ed3deaaf6df8160d1ab2519a1480e5e2021b2963c7746739462fec",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png",
+          "sha256": "3675e856bb6ea2fe16d615c383f74a298c408bcfa0523ba536c740ece100542b"
+        }
+      ],
+      "prompt_sha256": "3a6bc7670cd932387eacff8223650770384ff7a62ca58935bfbcd4e4388f07f6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_01"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_Cam_11c_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M23_WALNUT_MASTER",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_Cam_11c_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD2023_01 külön hálóforrástárs: világos kétrészes kárpitos ágy, finoman bordázott világos erezett kő, taupe–szürkésbarna dió tároló és fekete éjjelik. A lámpák a meglévő éjjeli helyeken maradnak. Kreatív párosítás a GD112 nappalival, nem igazolt közös eredeti projekt.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_11c_NIGHT_v1.png",
+      "sha256": "1822fea9f199eab73e4ec9053494627b307b339cd5900f32cb803c006bff292d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1.png",
+          "sha256": "66c8c9f5e9d495089c42a21f2d8753420b39011876cafd149deb9a18b77e765c"
+        }
+      ],
+      "prompt_sha256": "3a6bc7670cd932387eacff8223650770384ff7a62ca58935bfbcd4e4388f07f6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_01"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_CHILD_GRAPHITE",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A902 egyetlen 05.1 szobájának gyerekszoba alternatívája. A jelölt önálló G.Design-szobamodul kreatív forrástárs a GD112 nappalihoz; nem közös eredeti projekt. A funkciók egymást helyettesítik.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_04_DAY_v1.png",
+      "sha256": "619d033f28281d7a135fa3caf197a6038fbc59c8d8dd67e19de00f67c78c662a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png",
+          "sha256": "3675e856bb6ea2fe16d615c383f74a298c408bcfa0523ba536c740ece100542b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+          "sha256": "91c3efb1ab2266430b6634c8cf8fcd463f8fe3caf31a011f515d285eec841c7f"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+          "sha256": "4d847392a8dd10334907d8799e76ac2dab25a2e4769d9fac129c029a7569c3c6"
+        }
+      ],
+      "prompt_sha256": "6b0bc35d65d454289437bb63842844a019000c9198df00a5065637a9e64c8799",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "source_album_ids": [
+        "GD051"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_STUDY",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A902 egyetlen 05.1 szobájának dolgozó alternatívája. A jelölt önálló G.Design-szobamodul kreatív forrástárs a GD112 nappalihoz; nem közös eredeti projekt. A funkciók egymást helyettesítik.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_04_DAY_v1.png",
+      "sha256": "f19b14e644a30f00bd3cac64e8653a6e042e1605903fdbc3d3e0869ff164558d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png",
+          "sha256": "3675e856bb6ea2fe16d615c383f74a298c408bcfa0523ba536c740ece100542b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+          "sha256": "799833d7688b51dc301e67d1b499fc8d177b0f32faaa3d6ca2f09bbf3762ac6f"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+          "sha256": "3bebf96441a4a80ea1ad58c2c4814cab3223d8ef37a1568afcb7abeb123db022"
+        }
+      ],
+      "prompt_sha256": "fd9833848c187e98cbde4355c676019e3184da00e848dae9f3d06a1955e0b891",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "source_album_ids": [
+        "GD036"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_04_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_BRONZE_WARDROBE",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_04_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A902 egyetlen 05.1 szobájának gardróbszoba alternatívája. A jelölt önálló G.Design-szobamodul kreatív forrástárs a GD112 nappalihoz; nem közös eredeti projekt. A funkciók egymást helyettesítik. A bal oldali meglévő tároló a fő háló taupe-dió frontját őrzi; a GD043 bronzos-taupe anyagai a hátsó gardróbfalon jelennek meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_04_DAY_v1.png",
+      "sha256": "835fc4888e5172e51e105875b975c5efacf3952e1dad6b7189fe72a7eb34a55d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1.png",
+          "sha256": "3675e856bb6ea2fe16d615c383f74a298c408bcfa0523ba536c740ece100542b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+          "sha256": "6a06319bd97eb856ae7b2c7f61f9b90b261942d2daac84115853dbfed72aa7f6"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+          "sha256": "b2df4b80708138e5ffe9681da9cdd29259172fdf2593ba03ddc93d8eec792073"
+        }
+      ],
+      "prompt_sha256": "44cf3ed7307c50ce038aae9400c86f2c641da6ca7b483a0b851f820171fa10e3",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "source_album_ids": [
+        "GD043"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_CHILD_GRAPHITE",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A902 egyetlen 05.1 szobájának gyerekszoba alternatívája. A jelölt önálló G.Design-szobamodul kreatív forrástárs a GD112 nappalihoz; nem közös eredeti projekt. A funkciók egymást helyettesítik. Ellenirányú nézet; a hátsó fali bútorok a kamera mögött maradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_11c_DAY_v1.png",
+      "sha256": "a761b54376b7cb455bede65cc08dbaf2b0e403417884c9f8a76d1b073a9fbc52",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1.png",
+          "sha256": "66c8c9f5e9d495089c42a21f2d8753420b39011876cafd149deb9a18b77e765c"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_CHILD_Cam_04_DAY_v1.png",
+          "sha256": "619d033f28281d7a135fa3caf197a6038fbc59c8d8dd67e19de00f67c78c662a"
+        }
+      ],
+      "prompt_sha256": "ad79c7a67fe6db81c781c0c5c1e0d8f5ce597a53b2600534e102f1a322bb30ff",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "source_album_ids": [
+        "GD051"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_STUDY",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A902 egyetlen 05.1 szobájának dolgozó alternatívája. A jelölt önálló G.Design-szobamodul kreatív forrástárs a GD112 nappalihoz; nem közös eredeti projekt. A funkciók egymást helyettesítik. Ellenirányú nézet; a hátsó fali bútorok a kamera mögött maradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_11c_DAY_v1.png",
+      "sha256": "17f22d46274eb328dd37da2f4a2ab7f28462b003e20eefecdb11e63466c36bf0",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1.png",
+          "sha256": "66c8c9f5e9d495089c42a21f2d8753420b39011876cafd149deb9a18b77e765c"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_STUDY_Cam_04_DAY_v1.png",
+          "sha256": "f19b14e644a30f00bd3cac64e8653a6e042e1605903fdbc3d3e0869ff164558d"
+        }
+      ],
+      "prompt_sha256": "834a10ca2b8979678a4a73dd4c622640f78f0d6ac3a4c0e45a3d9f5fe8ff5a71",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "source_album_ids": [
+        "GD036"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_BRONZE_WARDROBE",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_11c_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Az A902 egyetlen 05.1 szobájának gardróbszoba alternatívája. A jelölt önálló G.Design-szobamodul kreatív forrástárs a GD112 nappalihoz; nem közös eredeti projekt. A funkciók egymást helyettesítik. A bal oldali meglévő tároló a fő háló taupe-dió frontját őrzi; a GD043 bronzos-taupe anyagai a hátsó gardróbfalon jelennek meg. Ellenirányú nézet; a hátsó fali bútorok a kamera mögött maradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_11c_DAY_v1.png",
+      "sha256": "5ad2309d45dfdbbd81d785c6dbc89865473bff490105d0a6b5bd2a1b48633b0e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1.png",
+          "sha256": "66c8c9f5e9d495089c42a21f2d8753420b39011876cafd149deb9a18b77e765c"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_04_DAY_v1.png",
+          "sha256": "835fc4888e5172e51e105875b975c5efacf3952e1dad6b7189fe72a7eb34a55d"
+        }
+      ],
+      "prompt_sha256": "c9c064a27da64d166448d956c7c55505dcaf1da3cf0f1f08c816cd371e490e98",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "source_album_ids": [
+        "GD043"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_WARM_BLACK_Cam_10_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_F23_WARM_BLACK",
+      "style_label": "Meleg konyak és fekete konyha",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "Cam_10",
+      "physical_camera": "Cam_10",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WARM_BLACK_Cam_10_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD040 önálló fürdőforrástárs: barna fa, sötét kőből integrált mosdó és bronzos tükör. Az A902 eredeti burkolatai, üvegsíkja és vízkiállásai megtartva. Kreatív párosítás, nem igazolt eredeti projektazonosság.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_10_NIGHT_v1.png",
+      "sha256": "24a4678bb3908946d2fc3c083f3bdb3718ac2963a155314472e1be832842bff4",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+          "sha256": "6cd5a90b3a90d2b1a1998e65c29c2212ebb7a88c53e87885ad6e65836d7830ab"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+          "sha256": "609ae733c55c0d131d23c72c55994d42a2bfac274f2f945a75749ac78f80ca45"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+          "sha256": "37ef51a6c3b074694568c68709a5df55930b575c94e5eb911a8a4cd925afebd8"
+        }
+      ],
+      "prompt_sha256": "422091ca4af8bdd1520f379ca6035005af21624d25a62c861ce6d09b28677867",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg"
+      ],
+      "source_album_ids": [
+        "GD040"
+      ]
     }
   ],
-  "other_styles_status": "EIGHT_AVAILABLE_WARM_BLACK_A902_IN_PROGRESS_30_OTHERS_PENDING_SINGLE_APARTMENT_EACH",
+  "other_styles_status": "GD_F23_WARM_BLACK A902 teljes 17 nézet; további 30 lakóalap egy-egy kijelölt lakáson készül. Következő: GD_F23_BRONZE_GALLERY A812.",
   "other_apartments_status": "A902_A812_A811_BASELINE_GENERATED_OWNER_REVIEW_PENDING",
   "room_role_decision": "Owner requested all feasible room-function alternatives in all apartments, including bedroom/child/study/dressing-room. Physical rooms and cameras remain fixed; alternatives mutually exclusive. Prior count provisional.",
   "checkpoint_gate": "Wait for GDESIGN_CP4_HANDOFF_20261128.json before remote writes",
@@ -54434,10 +55116,20 @@
       "physical_camera": "Cam_03",
       "day": "A902_GD_F23_WARM_BLACK_Cam_03_DAY_v1",
       "night": "A902_GD_F23_WARM_BLACK_Cam_03_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_04",
+      "day": "A902_GD_F23_WARM_BLACK_Cam_04_DAY_v1",
+      "night": "A902_GD_F23_WARM_BLACK_Cam_04_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_11c",
+      "day": "A902_GD_F23_WARM_BLACK_Cam_11c_DAY_v1",
+      "night": "A902_GD_F23_WARM_BLACK_Cam_11c_NIGHT_v1"
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 793,
+  "generated_count": 804,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -54577,8 +55269,8 @@
         "GD043"
       ],
       "apartment": "A902",
-      "status": "A902_IN_PROGRESS_SINGLE_APARTMENT_SCOPE",
-      "images": 0
+      "status": "COMPLETE_SINGLE_APARTMENT_CONCEPT_OWNER_REVIEW_PENDING",
+      "images": 17
     }
   ],
   "legacy_initial_family_metadata": {
@@ -54604,59 +55296,222 @@
       {
         "style_id": "GD_F23_WARM_BLACK",
         "title": "Meleg konyak és fekete konyha",
-        "apartment": "A902"
+        "apartment": "A902",
+        "status": "COMPLETE_CONCEPT_OWNER_REVIEW_PENDING",
+        "source_family_id": "F23_WARM_BLACK"
       },
       {
         "style_id": "GD_F23_BRONZE_GALLERY",
         "title": "Bronz keretes lakógaléria",
-        "apartment": "A812"
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "F23_BRONZE_GALLERY"
       },
       {
         "style_id": "GD_F23_DUBAI",
         "title": "Dubai – bézs, arany és márvány",
-        "apartment": "A811"
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "F23_DUBAI"
       },
       {
         "style_id": "GD_F23_ROCK",
         "title": "Fekete szikla és dió",
-        "apartment": "A902"
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "F23_ROCK"
       },
       {
         "style_id": "GD_F25_PETROL",
         "title": "Dió és fehér kő – petrol hangsúly",
-        "apartment": "A812"
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "F25_PETROL"
       },
       {
         "style_id": "GD_F25_INDUSTRIAL",
         "title": "Ipari ház – rozsda, petrol és nyers kő",
-        "apartment": "A811"
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "F25_INDUSTRIAL"
       },
       {
         "style_id": "GD_F25_COMPACT",
         "title": "Kompakt dió–szürke lakás",
-        "apartment": "A902"
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "F25_COMPACT"
       },
       {
         "style_id": "GD_F25_MONUMENT",
         "title": "Monumentális dió–szürke nappali",
-        "apartment": "A812"
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "F25_MONUMENT"
       },
       {
         "style_id": "GD_F25_CLASSIC_LIGHT",
         "title": "Világos klasszikus-modern",
-        "apartment": "A811"
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "F25_CLASSIC_LIGHT"
       },
       {
         "style_id": "GD_F25_BOUTIQUE",
         "title": "Sötét butik lounge",
-        "apartment": "A902"
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "F25_BOUTIQUE"
       },
       {
         "style_id": "GD_F25_BURGUNDY",
         "title": "Borvörös és törtfehér otthon",
-        "apartment": "A812"
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "F25_BURGUNDY"
+      },
+      {
+        "style_id": "GD_GD24_F01",
+        "title": "50 m²-es társasházi lakás",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "GD24_F01"
+      },
+      {
+        "style_id": "GD_GD24_F02",
+        "title": "Calm / Marbella penthouse",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "GD24_F02"
+      },
+      {
+        "style_id": "GD_GD24_F03",
+        "title": "Slender",
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "GD24_F03"
+      },
+      {
+        "style_id": "GD_GD24_F04",
+        "title": "Proud",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "GD24_F04"
+      },
+      {
+        "style_id": "GD_GD24_F05",
+        "title": "Confident",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "GD24_F05"
+      },
+      {
+        "style_id": "GD_GD24_F06",
+        "title": "Handsome",
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "GD24_F06"
+      },
+      {
+        "style_id": "GD_GD24_F07",
+        "title": "2024. februári bemutatott lakóprojekt",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "GD24_F07"
+      },
+      {
+        "style_id": "GD_GD24_F09",
+        "title": "Világos nappali és étkező",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "GD24_F09"
+      },
+      {
+        "style_id": "GD_GD24_F12",
+        "title": "Taupe nappali",
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "GD24_F12"
+      },
+      {
+        "style_id": "GD_GD24_F20",
+        "title": "Grafit nappali és konyha",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "GD24_F20"
+      },
+      {
+        "style_id": "GD_GD24_F24",
+        "title": "Emeleti gyereknappali és teakonyha",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "GD24_F24"
+      },
+      {
+        "style_id": "GD_G26_01",
+        "title": "Dió és bézs kő, ívelt krémkanapé",
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "G26-01"
+      },
+      {
+        "style_id": "GD_G26_02",
+        "title": "Fekete–fehér kő és füstös bordó üveg",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "G26-02"
+      },
+      {
+        "style_id": "GD_G26_04",
+        "title": "Kortárs mediterrán, zöld spalettamotívum",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "G26-04"
+      },
+      {
+        "style_id": "GD_G26_06",
+        "title": "Petrol lounge és bordó részletek",
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "G26-06"
+      },
+      {
+        "style_id": "GD_G26_07",
+        "title": "Magas dió médiafal és olíva étkező",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "G26-07"
+      },
+      {
+        "style_id": "GD_G26_08",
+        "title": "Világos kő, bordó erezet és nyugodt textil",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "G26-08"
+      },
+      {
+        "style_id": "GD_G26_09",
+        "title": "Krém nappali, olíva puffok, konyak fotel",
+        "apartment": "A812",
+        "status": "PENDING",
+        "source_family_id": "G26-09"
+      },
+      {
+        "style_id": "GD_G26_10",
+        "title": "Drámai világos kő és sötét dió",
+        "apartment": "A811",
+        "status": "PENDING",
+        "source_family_id": "G26-10"
+      },
+      {
+        "style_id": "GD_G26_11",
+        "title": "Olíva kanapé és dió könyvespolcfal",
+        "apartment": "A902",
+        "status": "PENDING",
+        "source_family_id": "G26-11"
       }
     ],
-    "courtyard_status": "A902 és A812 teljes sor megmarad; A811 21 meglévő kép megmarad. További A811-kiegészítés az új gyorsítási kérés miatt nincs soron."
+    "courtyard_status": "A902 és A812 teljes sor megmarad; A811 21 meglévő kép megmarad. További A811-kiegészítés az új gyorsítási kérés miatt nincs soron.",
+    "assignment_note_hu": "A lista az új munkarend teljes 31 stílusos beosztása, a 2024-es és 2026-os családokkal együtt; a státusz jelzi a már elkészültet."
   }
 }
