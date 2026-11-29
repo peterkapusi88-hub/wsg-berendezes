@@ -43850,6 +43850,690 @@
         "GD040",
         "GD042"
       ]
+    },
+    {
+      "id": "A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_WINDOW",
+          "physical_camera": "LIVING_WINDOW",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "5d6cb602a09f03ede54d681e8d3f221a4c25dc678dbd69b25ac2b3db4793f9e4",
+          "failure": "A fordított nézeten a régi barna kő TV-fal és felső fénycsík maradt; az első nézet fa/kő/bronz kiosztását kell követnie."
+        }
+      ],
+      "sha256": "d53e4c35a7b3c3479740e092116da715f240b9227ee05edc99ea8a6e55a36fbb",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "5d6cb602a09f03ede54d681e8d3f221a4c25dc678dbd69b25ac2b3db4793f9e4"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png",
+          "sha256": "9dbdf1761a310fb051b87d9bbed627b40b43b1ab5444bc2f32858a1a84034ca4"
+        }
+      ],
+      "prompt_sha256": "bbb197f89f261cfb7b02651c4b9fbcf956e88fe5ec788f5f94f78a72ca61e36b",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v3",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "konyha–étkező",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v3.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A kárpit finom felületi mintája a konyha felőli nézeten még részben eltér a teljesen sima nappalinézettől; anyagválasztáskor a GD104 eredeti forrás az irányadó."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v3.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "konyha–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v1.png",
+          "sha256": "45e92d6dae0a64f9a99b66d128a745f313c127fd48066f12947647a86b3a63b2",
+          "failure": "A konyhanézet átvette a referencia eltérő alaprajzát és tükrözte a közlekedőt; újrakezdés az eredeti A811 kameraképből."
+        },
+        {
+          "id": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v2",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "konyha–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v2.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v2.png",
+          "sha256": "778870bc3c659d4c64ebe8ccc5e68fc2020933af1d558e0ce178cc68ede83b55",
+          "failure": "A függeszték és felső konyhafront eltért; a TV-fal kősávja tévesen a belső végére került, amit ebben a nézetben fára kell cserélni."
+        }
+      ],
+      "sha256": "e46dade8a286737642bf69b5fcdc4653115026d80d769e904764921be82bc4f3",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v2.png",
+          "sha256": "778870bc3c659d4c64ebe8ccc5e68fc2020933af1d558e0ce178cc68ede83b55"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v2.png",
+          "sha256": "d53e4c35a7b3c3479740e092116da715f240b9227ee05edc99ea8a6e55a36fbb"
+        }
+      ],
+      "prompt_sha256": "b9b126ab58c5d8775d746f062e15de80c12e997f30832815e87833f125794057",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_SCULPTURAL_LIVING_WINDOW_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_NIGHT_v1.png",
+      "sha256": "09366a106b59e40034d202ad1e20f65a0ffb5c71f3fd4e8d6a7fb1c3a0cb1081",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v2.png",
+          "sha256": "d53e4c35a7b3c3479740e092116da715f240b9227ee05edc99ea8a6e55a36fbb"
+        }
+      ],
+      "prompt_sha256": "ddd4d613f62f5a64a210da57d9abdec0adbd74a942e6dc8921ea931cde613caa",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v6",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v6.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v6.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v1.png",
+          "sha256": "97a27f0ddead39bf29dd8e59b8a9ca82679b0431a02530ef656f7c9a13cb14e0",
+          "failure": "A kanapé megőrizte a korábbi mintás kárpitot; a G.Design sima törtfehér szövetét kell követnie."
+        },
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png",
+          "sha256": "233b25360bd125cc8fe57f643433755f89e0f4b712ef4dc1bee7c4ebef19bdd0",
+          "failure": "Az előtéri kanapéháton és párnán még megmaradt az örökölt ornamentikus minta."
+        },
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v3",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v3.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v3.png",
+          "sha256": "c344cb5d3527e5f8b5045bdce0686f76f2e8180e5a089b8d8d355b767d359c96",
+          "failure": "A finom ornamentikus textúra az előtéri kárpiton a második javítás után is látszik; teljesen sima szövet szükséges."
+        },
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v4",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v4.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v4.png",
+          "sha256": "e1edda40df506121dc36a1987bf8fe67938c6481409088a2370a4ce5d003caf3",
+          "failure": "A korábbi textilminta tovább öröklődött; a teljes kanapé kárpitját egyszínű sima vászonként kell újrarajzolni."
+        },
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png",
+          "sha256": "9dbdf1761a310fb051b87d9bbed627b40b43b1ab5444bc2f32858a1a84034ca4",
+          "failure": "A több javítás után a daru helyére toronyszerű épület került a kilátásban; az eredeti helyszíni panoráma visszaállítása szükséges."
+        }
+      ],
+      "sha256": "722bd5b6fa749e038a0dafed997066ed0633a41195429d0b1cd83606cda43c99",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png",
+          "sha256": "9dbdf1761a310fb051b87d9bbed627b40b43b1ab5444bc2f32858a1a84034ca4"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "sha256": "5f704a695f15c22186b121611e14d1609b6cb4dea1b0b3bd4b2b5216c167e921"
+        }
+      ],
+      "prompt_sha256": "ff156b4efff08804227198a7933c38125552bd26dfc9bc9684a628489dd58574",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v2",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v1.png",
+          "sha256": "49358eca069c9da80fc1f595dd628144ec9fa105304a0c04e48500fb43adceb1",
+          "failure": "A nappali kilátás javítását az esti párban is át kell vezetni."
+        }
+      ],
+      "sha256": "0c8aa48d6a03a5318793cb75a6f5b7904df7a83858aa5e28f7368083f92112fb",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v6.png",
+          "sha256": "722bd5b6fa749e038a0dafed997066ed0633a41195429d0b1cd83606cda43c99"
+        }
+      ],
+      "prompt_sha256": "8847473c996b876c570161e700babac5ac8ec5e3831c47e5fe0648b6371d30dc",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v2",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "konyha–étkező",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A kárpit finom felületi mintája a konyha felőli nézeten még részben eltér a teljesen sima nappalinézettől; anyagválasztáskor a GD104 eredeti forrás az irányadó."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "konyha–étkező",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Törtfehér kárpit, páros kisasztal, szürke bőrszékek, fekete étkező és hullámlámpa. A közlekedő szövött vonalrajzú képe GD042 külön kreatív társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v5.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v1.png",
+          "sha256": "fdccf0457a7f783eac007a90bdbf97a43c17df2a0420e49e7f394f636f85cca7",
+          "failure": "Az esti kép új függőleges fénycsíkot tett a belső TV-fal végére, és a kárpit ornamentikája visszatért."
+        }
+      ],
+      "sha256": "d664224d70b3083ce52d637085cec41cd208e50330ca606ff8a6e1786c0fa37b",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v1.png",
+          "sha256": "fdccf0457a7f783eac007a90bdbf97a43c17df2a0420e49e7f394f636f85cca7"
+        }
+      ],
+      "prompt_sha256": "c2dd2f96ecc620bbd7dea917ddc056851172500bd7c2f3caf9b625bd1cf07378",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
     }
   ],
   "other_styles_status": "SIX_COMPLETE_SCULPTURAL_IN_PROGRESS_32_OTHERS_PENDING",
@@ -44616,10 +45300,25 @@
       "physical_camera": "BED2_MEDIA",
       "day": "A812_GD_F23_SCULPTURAL_ALT_MASTER_BED2_MEDIA_DAY_v1",
       "night": "A812_GD_F23_SCULPTURAL_ALT_MASTER_BED2_MEDIA_NIGHT_v1"
+    },
+    {
+      "physical_camera": "LIVING_HERO",
+      "day": "A811_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v6",
+      "night": "A811_GD_F23_SCULPTURAL_LIVING_HERO_NIGHT_v2"
+    },
+    {
+      "physical_camera": "LIVING_WINDOW",
+      "day": "A811_GD_F23_SCULPTURAL_LIVING_WINDOW_DAY_v2",
+      "night": "A811_GD_F23_SCULPTURAL_LIVING_WINDOW_NIGHT_v1"
+    },
+    {
+      "physical_camera": "KITCHEN_HERO",
+      "day": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_DAY_v3",
+      "night": "A811_GD_F23_SCULPTURAL_KITCHEN_HERO_NIGHT_v2"
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 666,
+  "generated_count": 672,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -44721,8 +45420,8 @@
         "GD040",
         "GD036"
       ],
-      "status": "A902_A812_COMPLETE_A811_PENDING",
-      "images": 66
+      "status": "A902_A812_COMPLETE_A811_IN_PROGRESS",
+      "images": 72
     }
   ],
   "legacy_initial_family_metadata": {
