@@ -39401,9 +39401,257 @@
       "source_album_ids": [
         "GD033"
       ]
+    },
+    {
+      "id": "A902_GD_F23_SCULPTURAL_Cam_02_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "Cam_02",
+      "physical_camera": "Cam_02",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_SCULPTURAL_Cam_02_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104: törtfehér moduláris kanapé, csíkozott szőnyeg, fehér kő és barna társasztal, középbarna fa. A hullámlámpa kompakt, egy meglévő kiállásra igazított változat; a forrás épülete és új mennyezeti sínrendszere nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "notes_hu": "Nappali–esti pár azonos berendezéssel. A háló hibás frontális első próbája félretéve; a javított nézet az eredeti ferde kamera és fehér pillér megtartásával készült, kitalált ablak nélkül. Geometria méretezett ellenőrzése és tulajdonosi jóváhagyás függőben."
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_02_DAY_v1.png",
+      "sha256": "0afc2953199c9c59eee5b2de27794125707d909c019f04968d22cba7836560db",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+          "sha256": "294a9a548483b7c181acd15e85579e66d75ce9143fdbcccacbd8a215ed1d9158"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+          "sha256": "f01464afb2a3fb7596dcdb0a731523d1494785791dec9e5e842b4d52f422171e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+          "sha256": "f94031f40859ac749179a14e33856e873f12ced7e17f4cd1918e58e46b4105f3"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+          "sha256": "a833e4a4c113b099c6cfcf409177b2b239f84f609de45bf915c0d58d0641119b"
+        }
+      ],
+      "prompt_sha256": "9bb463e129de61329ca111d8e427592086d52411002b0f6abc350dc529088eba",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "source_album_ids": [
+        "GD104"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_SCULPTURAL_Cam_04_DAY_v2",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_SAND_MASTER",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD042 külön hálóforrástárs: réteges elefántcsont fejvég, barna takaró, világos ásványi panel és taupe bordázat. A fejvég felső íve vékony díszfelület; a fal és mennyezet geometriája megmarad. A hengerlámpák az eredeti asztali lámpapontokra igazítva.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "notes_hu": "Nappali–esti pár azonos berendezéssel. A háló hibás frontális első próbája félretéve; a javított nézet az eredeti ferde kamera és fehér pillér megtartásával készült, kitalált ablak nélkül. Geometria méretezett ellenőrzése és tulajdonosi jóváhagyás függőben."
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A902_GD_F23_SCULPTURAL_Cam_04_DAY_v1",
+          "apartment": "A902",
+          "physical_room": "05.1",
+          "function": "fő háló",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": "M25_SAND_MASTER",
+          "camera_id": "Cam_04",
+          "physical_camera": "Cam_04",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD042 külön hálóforrástárs: réteges elefántcsont fejvég, barna takaró, világos ásványi panel és taupe bordázat. A fejvég felső íve vékony díszfelület; a fal és mennyezet geometriája megmarad. A hengerlámpák az eredeti asztali lámpapontokra igazítva.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v1.png",
+          "sha256": "9f5059cd0a264812280f737f5542b3d8b39ac684f88afe4e877274d6c3aa5055",
+          "failure": "A kamera frontálisra fordult, új látható teraszablak és kitalált parlamenti kilátás jelent meg."
+        }
+      ],
+      "sha256": "cc2e82a67f9ebdd24e23db71815d368ac9fcafaa2fe18abc0e38c62bd1474ac5",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+          "sha256": "5c1c2d182e378986508969a2d9b73cff49ed1de12ee30a6e36b08ee8318dda76"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v1.png",
+          "sha256": "9f5059cd0a264812280f737f5542b3d8b39ac684f88afe4e877274d6c3aa5055"
+        }
+      ],
+      "prompt_sha256": "e481d01f337b49aebdc2ff5de8e21023b8f470e06f510dd7804bebc3d9e78a46",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD042"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_SCULPTURAL_Cam_02_NIGHT_v1",
+      "apartment": "A902",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "Cam_02",
+      "physical_camera": "Cam_02",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_SCULPTURAL_Cam_02_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104: törtfehér moduláris kanapé, csíkozott szőnyeg, fehér kő és barna társasztal, középbarna fa. A hullámlámpa kompakt, egy meglévő kiállásra igazított változat; a forrás épülete és új mennyezeti sínrendszere nem kerül át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "notes_hu": "Nappali–esti pár azonos berendezéssel. A háló hibás frontális első próbája félretéve; a javított nézet az eredeti ferde kamera és fehér pillér megtartásával készült, kitalált ablak nélkül. Geometria méretezett ellenőrzése és tulajdonosi jóváhagyás függőben."
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_02_NIGHT_v1.png",
+      "sha256": "cd193fe394ace1257682e250b617740e08c360baf882f1a82d2ccacd1554cb62",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_02_DAY_v1.png",
+          "sha256": "0afc2953199c9c59eee5b2de27794125707d909c019f04968d22cba7836560db"
+        }
+      ],
+      "prompt_sha256": "4d7f278ad69d9aa11442568e76d710f83207a825ef407634294b5eaeb562feea",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "source_album_ids": [
+        "GD104"
+      ]
+    },
+    {
+      "id": "A902_GD_F23_SCULPTURAL_Cam_04_NIGHT_v2",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_SAND_MASTER",
+      "camera_id": "Cam_04",
+      "physical_camera": "Cam_04",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_SCULPTURAL_Cam_04_NIGHT_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD042 külön hálóforrástárs: réteges elefántcsont fejvég, barna takaró, világos ásványi panel és taupe bordázat. A fejvég felső íve vékony díszfelület; a fal és mennyezet geometriája megmarad. A hengerlámpák az eredeti asztali lámpapontokra igazítva.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "notes_hu": "Nappali–esti pár azonos berendezéssel. A háló hibás frontális első próbája félretéve; a javított nézet az eredeti ferde kamera és fehér pillér megtartásával készült, kitalált ablak nélkül. Geometria méretezett ellenőrzése és tulajdonosi jóváhagyás függőben."
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_04_NIGHT_v2.png",
+      "sha256": "39736b81ab7dc3d0e4476eade18a85c648f918a135099721bd6534bd1b2d4b90",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v2.png",
+          "sha256": "cc2e82a67f9ebdd24e23db71815d368ac9fcafaa2fe18abc0e38c62bd1474ac5"
+        }
+      ],
+      "prompt_sha256": "d565d302c386b283c9b3e44075521fd23b0a3a8da3ebc21c758842797e3ec9f8",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD042"
+      ]
     }
   ],
-  "other_styles_status": "SIX_COMPLETE_33_OTHERS_PENDING",
+  "other_styles_status": "SIX_COMPLETE_SCULPTURAL_IN_PROGRESS_32_OTHERS_PENDING",
   "other_apartments_status": "A902_A812_A811_BASELINE_GENERATED_OWNER_REVIEW_PENDING",
   "room_role_decision": "Owner requested all feasible room-function alternatives in all apartments, including bedroom/child/study/dressing-room. Physical rooms and cameras remain fixed; alternatives mutually exclusive. Prior count provisional.",
   "checkpoint_gate": "Wait for GDESIGN_CP4_HANDOFF_20261128.json before remote writes",
@@ -40097,10 +40345,20 @@
       "physical_camera": "BED1_MEDIA",
       "day": "A811_GD_F23_WALNUT_DINING_ALT_MASTER_BED1_MEDIA_DAY_v1",
       "night": "A811_GD_F23_WALNUT_DINING_ALT_MASTER_BED1_MEDIA_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_02",
+      "day": "A902_GD_F23_SCULPTURAL_Cam_02_DAY_v1",
+      "night": "A902_GD_F23_SCULPTURAL_Cam_02_NIGHT_v1"
+    },
+    {
+      "physical_camera": "Cam_04",
+      "day": "A902_GD_F23_SCULPTURAL_Cam_04_DAY_v2",
+      "night": "A902_GD_F23_SCULPTURAL_Cam_04_NIGHT_v2"
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 600,
+  "generated_count": 604,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -40187,6 +40445,23 @@
       ],
       "status": "COMPLETE_CONCEPT_OWNER_REVIEW_PENDING",
       "images": 100
+    },
+    {
+      "style_id": "GD_F23_SCULPTURAL",
+      "label": "Törtfehér szoborszerű nappali",
+      "source_album_ids": [
+        "GD104"
+      ],
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "original_identity_verified": false,
+      "creative_companions": [
+        "GD042",
+        "GD038",
+        "GD040",
+        "GD036"
+      ],
+      "status": "A902_IN_PROGRESS",
+      "images": 4
     }
   ],
   "legacy_initial_family_metadata": {
