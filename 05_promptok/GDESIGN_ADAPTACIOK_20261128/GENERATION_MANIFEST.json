@@ -23138,6 +23138,413 @@
       "source_album_ids": [
         "GD2023_05"
       ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_ENTRY_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "entry",
+      "function": "előszoba",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "ENTRY_HERO",
+      "physical_camera": "ENTRY_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/05_709418864517375.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ENTRY_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A Konyak és grafit forráscsoport előtér- és fürdőanyagai az eredeti A812 geometriában. Meglévő burkolat, gépészet, közlekedés és fénykiállások maradnak; a forrás lépcsője és új falilámpái nem kerülnek át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ENTRY_HERO_NIGHT_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/05_709418864517375.jpg"
+      ],
+      "sha256": "ad2334e934d8e607073636705238a8c702e274f96afdc4fc227bed0d554aa816",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+          "sha256": "dd68f13563f0a15eedfeb1f9d40d0d72324a161fd8c3c3156823a5a614140dfb"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+          "sha256": "dcbebf212caf0579dd5ca0f03a65c2c1e5f63e08dc39b120114145a3dc204b31"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/05_709418864517375.jpg",
+          "sha256": "698d9f6e84f29a6d297a9a14b015b276c041a771761493c6695b0c1b475c35eb"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_LIVING_HERO_DAY_v1.png",
+          "sha256": "aba90d0d5502c5268e8be4a47d54fd3be4b3bbb4c412a1016c8078dc0d99948e"
+        }
+      ],
+      "prompt_sha256": "3e50c29c2bc15a3b8dcba93a5e0071189f20151c6b6947f25869a2596282c6f5",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/05_709418864517375.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_06"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_HALL_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "07",
+      "function": "közlekedő",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "HALL_HERO",
+      "physical_camera": "HALL_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/05_709418864517375.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_HALL_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A Konyak és grafit forráscsoport előtér- és fürdőanyagai az eredeti A812 geometriában. Meglévő burkolat, gépészet, közlekedés és fénykiállások maradnak; a forrás lépcsője és új falilámpái nem kerülnek át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "connected_glimpse_check": "BATH2_VANITY_FINISH_MATCHED",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_HALL_HERO_NIGHT_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "sha256": "ff0387486297b281dcf8a8e42d08781d85940b5ca29ec588d53b7776280698cf",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+          "sha256": "2ae4c2a99f0bd3cb5c342206d4d1edda5fe9544c7b41fc11ce47b700ec85153f"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ENTRY_HERO_NIGHT_v1.png",
+          "sha256": "ad2334e934d8e607073636705238a8c702e274f96afdc4fc227bed0d554aa816"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "b9d1642577760c292ddd29458cd85a8049491569fa3ce498b5aecff004f1a6c0"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+          "sha256": "dcbebf212caf0579dd5ca0f03a65c2c1e5f63e08dc39b120114145a3dc204b31"
+        }
+      ],
+      "prompt_sha256": "069d17118ac8d5bcad4d96cfa3446640518a30148b62509cf36ba7b47dade556",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/05_709418864517375.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_06"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_BATH2_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "BATH2_HERO",
+      "physical_camera": "BATH2_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_BATH2_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A Konyak és grafit forráscsoport előtér- és fürdőanyagai az eredeti A812 geometriában. Meglévő burkolat, gépészet, közlekedés és fénykiállások maradnak; a forrás lépcsője és új falilámpái nem kerülnek át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH2_HERO_NIGHT_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "sha256": "d73576553c577358191c214d5d942fb848c2d956e91ddf8b2b5fa4e93c870793",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+          "sha256": "8976d47a020b08c7870ef6611951da4d9f31798a6b2acfea7731096450441677"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg",
+          "sha256": "1dda0dd0b65a269e98aed504b69344eecfab7646ecdbe4aa6ae1d973b6d73e56"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "b9d1642577760c292ddd29458cd85a8049491569fa3ce498b5aecff004f1a6c0"
+        }
+      ],
+      "prompt_sha256": "0a8403f79ec918f4a72019100f522d3f75e4f62c2fc8d04c1d10c01caab4e10e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_05"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_BATH2_SHOWER_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő – zuhany",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "BATH2_SHOWER",
+      "physical_camera": "BATH2_SHOWER",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_BATH2_SHOWER_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A Konyak és grafit forráscsoport előtér- és fürdőanyagai az eredeti A812 geometriában. Meglévő burkolat, gépészet, közlekedés és fénykiállások maradnak; a forrás lépcsője és új falilámpái nem kerülnek át.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "connected_glimpse_check": "GARD3_BASELINE_MATCHED",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH2_SHOWER_NIGHT_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_GARD3_HERO_NIGHT_v2.png"
+      ],
+      "sha256": "bd7e9b98ade6dd3b31c67a494cc60d5ae57dd2e809221821619072482d109230",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+          "sha256": "90525728b0deb9ef521b2ff69327301f64575dab91ac155a4701e72cf6e9b8cf"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH2_HERO_NIGHT_v1.png",
+          "sha256": "d73576553c577358191c214d5d942fb848c2d956e91ddf8b2b5fa4e93c870793"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_GARD3_HERO_NIGHT_v2.png",
+          "sha256": "3251f579aac8ebd8c24099c0c0310c476cd193cbd3020fe024eeffb024a83619"
+        }
+      ],
+      "prompt_sha256": "0a16c288fcc149f3698262bf0643a2c91a6a68696b59b2fbb02adcf6883dbb94",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+      ],
+      "source_album_ids": [
+        "GD2023_05"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_ALT_CHILD_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_CHILD_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosóhelyiség változatlan; csak az ajtónyílásban látható 05.2 szobarész követi a kiválasztott funkciót.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "CHILD",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_UTILITY_HERO_DAY_v1.png",
+      "sha256": "a92f34f05f542ba4dc6be7cd8d3b6b5263c2261f47d07015a89569333f22539d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1.png",
+          "sha256": "6acfc16b225d4ed117d226f508fb2ed72989e7419253a67b644760e3d4779efe"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_BED2_HERO_DAY_v1.png",
+          "sha256": "2b688e06095be36f083b3d43a313ada50482dd4ae725b17861e0c2ffeb63aae6"
+        }
+      ],
+      "prompt_sha256": "8812d950a94babd94f4e9e04c58b5ed35ae9e4b6cefd403d8556eb5395ff06f1",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+      ],
+      "source_album_ids": [
+        "GD119"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_ALT_STUDY_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_STUDY_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosóhelyiség változatlan; csak az ajtónyílásban látható 05.2 szobarész követi a kiválasztott funkciót.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "STUDY",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_STUDY_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_STUDY_UTILITY_HERO_DAY_v1.png",
+      "sha256": "56fc372dd8a78362f54e777fafbd9a2712fc8fb9f0aa40cce556ed74fe6c7360",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1.png",
+          "sha256": "6acfc16b225d4ed117d226f508fb2ed72989e7419253a67b644760e3d4779efe"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_STUDY_BED2_HERO_DAY_v1.png",
+          "sha256": "f11c6e2fb8d5b4c671e9b2ffa03caf6291e693ec5368819a1768e9a56d93d201"
+        }
+      ],
+      "prompt_sha256": "a17482761fdffe315891c38a75373f3c35e416bc6675a01a426e0a9c73c4a0be",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+      ],
+      "source_album_ids": [
+        "GD119"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COGNAC_ALT_DRESSING_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_DRESSING_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosóhelyiség változatlan; csak az ajtónyílásban látható 05.2 szobarész követi a kiválasztott funkciót.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+          "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+          "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "DRESSING",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_DRESSING_UTILITY_HERO_DAY_v1.png",
+      "sha256": "3858ef4a23972fb16ef2e0135c4a3fd334799d43ef23d7594f64281668fc4b8d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1.png",
+          "sha256": "6acfc16b225d4ed117d226f508fb2ed72989e7419253a67b644760e3d4779efe"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+          "sha256": "a50f75124e8438c630cdcb78da3cccb6c791a1fa89c07fb2ad3b34e4dbbbbf7c"
+        }
+      ],
+      "prompt_sha256": "b38d755e984434ed1a12d6b062dc88e351c6da445b2303d31186b0df201d4cc9",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+      ],
+      "source_album_ids": [
+        "GD119"
+      ]
     }
   ],
   "other_styles_status": "THREE_COMPLETE_COGNAC_IN_PROGRESS_35_OTHERS_PENDING",
@@ -23565,7 +23972,7 @@
     }
   ],
   "rejected_attempts": 71,
-  "generated_count": 359,
+  "generated_count": 366,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -23618,8 +24025,8 @@
       "creative_companions": [
         "GD105"
       ],
-      "status": "A902_COMPLETE_A812_ROOMS_IN_PROGRESS",
-      "images": 59
+      "status": "A902_A812_COMPLETE_A811_PENDING",
+      "images": 66
     }
   ],
   "legacy_initial_family_metadata": {

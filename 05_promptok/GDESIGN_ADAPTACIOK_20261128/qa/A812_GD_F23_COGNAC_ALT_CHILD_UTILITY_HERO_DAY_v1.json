@@ -1,0 +1,55 @@
+{
+  "id": "A812_GD_F23_COGNAC_ALT_CHILD_UTILITY_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "06.1",
+  "function": "háztartási helyiség",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_CHILD_UTILITY_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A mosóhelyiség változatlan; csak az ajtónyílásban látható 05.2 szobarész követi a kiválasztott funkciót.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Előtér, folyosó és zuhanyzós fürdő két kamerája ellenőrizve; a folyosói tükör és a belátszó gardróbpuff anyagai egyeztetve.",
+      "Eredeti burkolat, gépészet, zuhanyüveg, ajtók és közlekedés megőrzésére épül. A mosóhelyiség három funkcióváltozatán csak az ajtóban látható szobarész változik.",
+      "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_role": "CHILD",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_BED2_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_UTILITY_HERO_DAY_v1.png",
+  "sha256": "a92f34f05f542ba4dc6be7cd8d3b6b5263c2261f47d07015a89569333f22539d",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_UTILITY_HERO_DAY_v1.png",
+      "sha256": "6acfc16b225d4ed117d226f508fb2ed72989e7419253a67b644760e3d4779efe"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_CHILD_BED2_HERO_DAY_v1.png",
+      "sha256": "2b688e06095be36f083b3d43a313ada50482dd4ae725b17861e0c2ffeb63aae6"
+    }
+  ],
+  "prompt_sha256": "8812d950a94babd94f4e9e04c58b5ed35ae9e4b6cefd403d8556eb5395ff06f1",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+  ],
+  "source_album_ids": [
+    "GD119"
+  ]
+}
