@@ -1,0 +1,65 @@
+{
+  "id": "A902_GD_F23_GRAPHITE_ALT_STUDY_Cam_04_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "dolgozó",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": "M25_BLUE_MASTER",
+  "camera_id": "Cam_04",
+  "physical_camera": "Cam_04",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_GRAPHITE_ALT_STUDY_Cam_04_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Az A902 egyetlen száraz szobájának választható funkciója. Külön eredetű GD051 gyerekszoba vagy GD032 dolgozó/gardrób forrástárs, kreatív adaptációként jelölve.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 sorozat vizuálisan átnézve; a meglévő kamerák, nyílászárók, padló, fehér mennyezet és szobaszám követése.",
+      "A gyerek-, dolgozó- és gardróbváltozat ugyanazon 05.1 szoba külön választható funkciója; külön eredetű GD032/GD051 forrástársak kreatív adaptációja.",
+      "A gyerekszoba szekrénye a meglévő horizontális osztást tartja a referencia függőleges színmezői helyett; mindkét nézet az adaptált kiosztást követi.",
+      "Generált koncepció: pontos geometria, méretek, bútorilleszkedés, termékek, elektromos kialakítás és költség nem igazolt. Finom textúra- és perspektívaeltérések lehetségesek."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_Cam_04_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_ALT_STUDY_Cam_04_DAY_v1.png",
+  "function_alternative_group": "A902_05.1",
+  "sha256": "99a82f2f15d4803773bf37e083e7bf9d2e091dc5dcf37bd51f07564f12d0d336",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_Cam_04_DAY_v1.png",
+      "sha256": "7f226eb477e5923cc883b6d9b5f1eb11f8780a622f4e2069bcafd0c07298d4aa"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+      "sha256": "e10f2f96dfc6db799601d3b58c322d3200030e974cd47276bfd5841825241fd5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+      "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+    }
+  ],
+  "prompt_sha256": "05f74817d843c9c0bea8bb02394a518cfe981a8a715cdc444e2dfa424ed3d01a",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "source_album_ids": [
+    "GD032"
+  ]
+}
