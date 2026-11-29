@@ -1,0 +1,60 @@
+{
+  "id": "A811_GD_F23_GRAPHITE_UTILITY_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "09",
+  "function": "háztartási helyiség",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": null,
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/01_879099054216021.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/02_879099050882688.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/03_879099047549355.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/04_879099170882676.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/05_879099167549343.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_GRAPHITE_UTILITY_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD102 taupe/grafit anyagai az eloterben es mosoterben, GD041 kulon furdoforrastars. Eredeti burkolatok es gepeszeti helyek; integraltszintu mosdo, meglevo fenyhelyek. A811 gepek egymas felett.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A811 entry/hall/stacked utility/WC/bath/shower reviewed. Entry sun patches removed; shower towel reflection corrected and tile grout restored. Original room and fixture boundaries followed.",
+      "Concept only: exact measured geometry, tile joint coordinates, furniture fit, products, electrics and costs not validated. Fine texture/reflection/perspective differences may remain."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_UTILITY_HERO_NIGHT_v1.png",
+  "sha256": "dfc31a4c2ded5766137aa85bd764a78c581e960c73c8cae75305453491b91e82",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "sha256": "0c5bd4a5e0b4cf3cd5a75b249b58c9a870ccf3de3d21d0dc5d01c086966ff3b1"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/04_879099170882676.jpg",
+      "sha256": "5bfb9d0b16809d82436a491dcbbd70c11168868694f4bcc3c249500bbb6b35db"
+    }
+  ],
+  "prompt_sha256": "cfa64765fc6504a53b110c786aa1317f234da3e4cc9cbca93f23d69ce5c8a70a",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/01_879099054216021.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/02_879099050882688.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/03_879099047549355.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/04_879099170882676.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/05_879099167549343.jpg"
+  ],
+  "source_album_ids": [
+    "GD102"
+  ]
+}
