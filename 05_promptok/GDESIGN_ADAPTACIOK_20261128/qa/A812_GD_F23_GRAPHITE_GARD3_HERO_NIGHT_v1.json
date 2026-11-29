@@ -1,0 +1,72 @@
+{
+  "id": "A812_GD_F23_GRAPHITE_GARD3_HERO_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "10.3",
+  "function": "gardrób",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": "M25_BLUE_MASTER",
+  "camera_id": "GARD3_HERO",
+  "physical_camera": "GARD3_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_GARD3_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_GARD3_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD032 külön hálóforrástárs az A812 eredeti fő hálójába és gardróbjába adaptálva. Kékesszürke panel, perforáció, kék bordás éjjeli, világos kárpitos ágy; a képek palettához illesztett új absztrakt művek. A forrás külön projekt, kreatív párosítás.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A812 fo halo es kapcsolodo gardrob teljes nezetcsoportja atnezve; nappali-esti parok es harom valaszthato funkcio ellenkepei, ajtonyilasban lathato reszletei osszehangolva.",
+      "A kulon gardrob kisebb hurkos puffja es az alternativ gardrobszoba nagy mintas puffja kulon targy; az ajtoban lathato minta javitva.",
+      "Generalt koncepcio: pontos geometria, meretek, butorilleszkedes, termekek, elektromos kialakitas es koltseg nem igazolt; finom textura- es perspektivaelteresek lehetsegesek."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_HERO_DAY_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_GARD3_HERO_NIGHT_v1.png",
+  "sha256": "e616ca7202ec7b0c745281e6f460309d5a01e0d75c64c6beb3503952ed562580",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_GARD3_HERO_v1.png",
+      "sha256": "988f307a3f40035eb7257233bf42597b35be28c7e0e2c1cae5ec8f7be32fe702"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_HERO_DAY_v1.png",
+      "sha256": "bd56e8af56677ed2bdd2f30d8b0f8057e0246479c3d75db44df9251919d45a1c"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "2edc9b959092ec741dd2809f9ba3d764317004fe9ff86e6539ec1669c264b98a"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+      "sha256": "43fbeb0d5c60a35890b18debea8a4a558b6b454ed334facd803205aec49a9149"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+      "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+    }
+  ],
+  "prompt_sha256": "77efa9cd2bca945e2a2b2f4436a0d54472f2f746950022ebe1a790e17a334685",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "source_album_ids": [
+    "GD032"
+  ]
+}
