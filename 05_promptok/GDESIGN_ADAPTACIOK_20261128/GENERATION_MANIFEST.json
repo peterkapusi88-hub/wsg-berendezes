@@ -43151,6 +43151,705 @@
         "GD036",
         "GD040"
       ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "08/09",
+      "function": "fürdő – kád",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "BATH08_HERO",
+      "physical_camera": "BATH08_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD040 külön fürdőforrástárs: barna fa, sötét szemcsés kőből integrált mosdó és bronzkeretes tükör. A sarokkád, meglévő burkolat, gépészet és ajtónyílás megmarad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_10_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1.png",
+      "sha256": "872f22506ecdb235a13f88dfc3f9b9d5e2afd3156f1e81a5301777149df1bb5a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+          "sha256": "55533018c39dabc4b7f560bec4755cd64048dda82069163ea70be67f1e921493"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+          "sha256": "609ae733c55c0d131d23c72c55994d42a2bfac274f2f945a75749ac78f80ca45"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_10_NIGHT_v1.png",
+          "sha256": "77008e21ee5d8044793746056df1a7f82f274fa11d4edac4b93a06a12e2593a9"
+        }
+      ],
+      "prompt_sha256": "89a36a35823961a8b1adf7db976fc519914e461596495b6d4cac42fec2540db8",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg"
+      ],
+      "source_album_ids": [
+        "GD040"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD040 külön fürdőforrástárs anyagai a mosótérben; a két gép egymás mellett marad. A belátszó 05.2 háló és a GD042 reliefkép egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "MASTER",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_MASTER_BED2_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_MASTER_BED2_MEDIA_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_UTILITY_HERO_DAY_v1.png",
+      "sha256": "b9d707c349b5d765cb31b66e74fcb6aa27699b7938fbf61dbdb4f590368b88d0",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+          "sha256": "37e3052a921d1bfeb95fb24310d3dee0ba897af83e9c3ae735c2dc74a2eeba8c"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_MASTER_BED2_HERO_DAY_v1.png",
+          "sha256": "bd52413b69b17058069f6ab2c0c366c7a67788f84bc994c59652ff1ef889ec3a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_MASTER_BED2_MEDIA_DAY_v1.png",
+          "sha256": "fc0cac57fc4aa58050b7333b2ef21837d79e737d128fc9b42d065f856d42d42d"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+          "sha256": "609ae733c55c0d131d23c72c55994d42a2bfac274f2f945a75749ac78f80ca45"
+        }
+      ],
+      "prompt_sha256": "7826bf13f8b23a0c66f98a4005586ca5ddbb63154a8438565031d69758edd770",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD040",
+        "GD042"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "entry",
+      "function": "előszoba",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "ENTRY_HERO",
+      "physical_camera": "ENTRY_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint kreatív forrástárs; fürdők GD040 külön forrástárssal. Eredeti burkolatok, nyílások, gépészet és fényhelyek; egymásba látó részletek egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png",
+      "sha256": "371471c0b5504f0c5184658976925031e5eaca431f8d40291afad22b3aff5a52",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+          "sha256": "dd68f13563f0a15eedfeb1f9d40d0d72324a161fd8c3c3156823a5a614140dfb"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+          "sha256": "f01464afb2a3fb7596dcdb0a731523d1494785791dec9e5e842b4d52f422171e"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_LIVING_HERO_DAY_v2.png",
+          "sha256": "ed83b4ed93b74002f63eb0a08747d6bbb5aae8f3a5a9e4088e889c13521327e4"
+        }
+      ],
+      "prompt_sha256": "e8e1312fc0936d2e6b1ca7ea6d42bc5b8c6d25687a82f925d2c2b1dad16b0a0d",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "source_album_ids": [
+        "GD104"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_HALL_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "07",
+      "function": "közlekedő",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "HALL_HERO",
+      "physical_camera": "HALL_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_HALL_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint kreatív forrástárs; fürdők GD040 külön forrástárssal. Eredeti burkolatok, nyílások, gépészet és fényhelyek; egymásba látó részletek egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "connected_glimpse_check": "BATH2_VANITY_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_HALL_HERO_NIGHT_v1.png",
+      "sha256": "b2a0b99c5b5bef9706e4291442b354ea3c27fd48edfb156e545b59dd1569a9e1",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+          "sha256": "2ae4c2a99f0bd3cb5c342206d4d1edda5fe9544c7b41fc11ce47b700ec85153f"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png",
+          "sha256": "371471c0b5504f0c5184658976925031e5eaca431f8d40291afad22b3aff5a52"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "872f22506ecdb235a13f88dfc3f9b9d5e2afd3156f1e81a5301777149df1bb5a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+          "sha256": "463ba51a2dcc3b331599543db79ab41dbb2d69cb864c8f5d91cd90fa6932d3fb"
+        }
+      ],
+      "prompt_sha256": "05adaece114d4ddef2ee52ab46a79e79fe2b1bfcaa2d8ff9bdf8b692eb545707",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD042",
+        "GD104"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_BATH2_SHOWER_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő – zuhany",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "BATH2_SHOWER",
+      "physical_camera": "BATH2_SHOWER",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_BATH2_SHOWER_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint kreatív forrástárs; fürdők GD040 külön forrástárssal. Eredeti burkolatok, nyílások, gépészet és fényhelyek; egymásba látó részletek egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "connected_glimpse_check": "GARD3_BASELINE_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_GARD3_HERO_NIGHT_v4.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH2_SHOWER_NIGHT_v1.png",
+      "sha256": "32b7ac2dc8a8a91e09d30631aa06aeae3b298846050fa24c63edb4668363216c",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+          "sha256": "90525728b0deb9ef521b2ff69327301f64575dab91ac155a4701e72cf6e9b8cf"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v1.png",
+          "sha256": "6412b1f2b333ce63f843302a4752b75bf579589e9d8a47e9ccaef9bde787284b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_GARD3_HERO_NIGHT_v4.png",
+          "sha256": "b0eb26c5de5fc5a0e6c2153722af293e18f2d6b9308192c7aca3cce9140bc4a2"
+        }
+      ],
+      "prompt_sha256": "e3e7a741f95be8d53a44429ba19fcda551fcab53718e0ee95f23ea7a85c21419",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg"
+      ],
+      "source_album_ids": [
+        "GD040"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_ALT_CHILD_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_ALT_CHILD_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosótér változatlan; a belátszó 05.2 szobarészlet a választott funkciót követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "CHILD",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_CHILD_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_CHILD_UTILITY_HERO_DAY_v1.png",
+      "sha256": "3cc338c65e23e3795b3ac797cec581a51499cd0ba2fc5b9b1e15115c06b74dd4",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_UTILITY_HERO_DAY_v1.png",
+          "sha256": "b9d707c349b5d765cb31b66e74fcb6aa27699b7938fbf61dbdb4f590368b88d0"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_CHILD_BED2_HERO_DAY_v1.png",
+          "sha256": "6fdccf1e11c3c62df984798c6298bc415efb8f5ef9d06533763c523837cb540e"
+        }
+      ],
+      "prompt_sha256": "57a29e92ebd39cdc7c88fc1685d0992e90ef8a608524a7e5dc4b3381027cb4f0",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD040",
+        "GD042"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_ALT_STUDY_UTILITY_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_ALT_STUDY_UTILITY_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosótér változatlan; a belátszó 05.2 szobarészlet a választott funkciót követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "STUDY",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_STUDY_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_STUDY_UTILITY_HERO_DAY_v1.png",
+      "sha256": "a9f67972e2b375ddefeabcc932133795f2c4df3b8b124a547bd07034f5826aeb",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_UTILITY_HERO_DAY_v1.png",
+          "sha256": "b9d707c349b5d765cb31b66e74fcb6aa27699b7938fbf61dbdb4f590368b88d0"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_STUDY_BED2_HERO_DAY_v1.png",
+          "sha256": "400a5eb828ae4c05b63ac87620e6dfc9f24cdb40d6d4b0381fb09ac203597fde"
+        }
+      ],
+      "prompt_sha256": "57438e7e627d3d060f6943061998bea73384d93ca9092fc6f7fa672b1459204c",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD040",
+        "GD042"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "BATH2_HERO",
+      "physical_camera": "BATH2_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint kreatív forrástárs; fürdők GD040 külön forrástárssal. Eredeti burkolatok, nyílások, gépészet és fényhelyek; egymásba látó részletek egyeztetve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v1",
+          "apartment": "A812",
+          "physical_room": "06.2",
+          "function": "fürdő",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": "M25_BRONZE_BATH",
+          "camera_id": "BATH2_HERO",
+          "physical_camera": "BATH2_HERO",
+          "lighting": "NIGHT",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint kreatív forrástárs; fürdők GD040 külön forrástárssal. Eredeti burkolatok, nyílások, gépészet és fényhelyek; egymásba látó részletek egyeztetve.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH08_HERO_NIGHT_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v1.png",
+          "sha256": "6412b1f2b333ce63f843302a4752b75bf579589e9d8a47e9ccaef9bde787284b",
+          "failure": "A radiátoron fehér törölköző maradt, a fürdő nézetsorának szürke textileihez igazítandó."
+        }
+      ],
+      "sha256": "54cb69129d32f868335318765c7018be6ac798e7ab0da598fdc1907be611d07e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_BATH2_HERO_NIGHT_v1.png",
+          "sha256": "6412b1f2b333ce63f843302a4752b75bf579589e9d8a47e9ccaef9bde787284b"
+        }
+      ],
+      "prompt_sha256": "44408efe6a612f5674b06db33173a48481d4ef0272bd95e6b49ba244a1fa7f5d",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD040",
+        "GD042"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_SCULPTURAL_ALT_DRESSING_UTILITY_HERO_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "06.1",
+      "function": "háztartási helyiség",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": "M25_BRONZE_BATH",
+      "camera_id": "UTILITY_HERO",
+      "physical_camera": "UTILITY_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_ALT_DRESSING_UTILITY_HERO_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A mosótér változatlan; a belátszó 05.2 szobarészlet a választott funkciót követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT"
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_role": "DRESSING",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_DRESSING_UTILITY_HERO_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_SCULPTURAL_ALT_DRESSING_UTILITY_HERO_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "06.1",
+          "function": "háztartási helyiség",
+          "style_id": "GD_F23_SCULPTURAL",
+          "style_label": "Törtfehér szoborszerű nappali",
+          "module_id": "M25_BRONZE_BATH",
+          "camera_id": "UTILITY_HERO",
+          "physical_camera": "UTILITY_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_SCULPTURAL_ALT_DRESSING_UTILITY_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "A mosótér változatlan; a belátszó 05.2 szobarészlet a választott funkciót követi.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A812_05.2",
+          "connected_role": "DRESSING",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ALT_DRESSING_UTILITY_HERO_DAY_v1.png",
+          "sha256": "d56d9c8ad8369243b49c9ba222437af2a2ceb6ee632a7091db9c9111ca630345",
+          "failure": "A mosótér képkivágása és bútorarányai elmozdultak; vissza az eredeti képhez, kizárólag a bal ajtónyílás részletének cseréjével."
+        }
+      ],
+      "sha256": "6173660695048fea6c8241583c8089858586da4e6fbb255c086ec35b94e97f54",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_UTILITY_HERO_DAY_v1.png",
+          "sha256": "b9d707c349b5d765cb31b66e74fcb6aa27699b7938fbf61dbdb4f590368b88d0"
+        }
+      ],
+      "prompt_sha256": "10991cd77f01c48bf91c86f5f297ea82ed0899c502f9870367d56a802b49c721",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/01_1384183670374221.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/02_1384183687040886.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/03_1384183683707553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/04_1384183677040887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/05_1384183673707554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD040/06_1384183680374220.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+      ],
+      "source_album_ids": [
+        "GD040",
+        "GD042"
+      ]
     }
   ],
   "other_styles_status": "SIX_COMPLETE_SCULPTURAL_IN_PROGRESS_32_OTHERS_PENDING",
@@ -43920,7 +44619,7 @@
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 657,
+  "generated_count": 666,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -44022,8 +44721,8 @@
         "GD040",
         "GD036"
       ],
-      "status": "A902_COMPLETE_A812_IN_PROGRESS",
-      "images": 57
+      "status": "A902_A812_COMPLETE_A811_PENDING",
+      "images": 66
     }
   ],
   "legacy_initial_family_metadata": {
