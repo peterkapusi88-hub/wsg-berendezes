@@ -33786,6 +33786,405 @@
       "source_album_ids": [
         "GD2023_01"
       ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 nappali–étkező–konyha három nappali és három esti nézete vizuálisan átnézve. A kanapé fő háta a TV-fallal párhuzamos, az étkezői nyúlvány alacsony, az ablaknál nincs második nyúlvány.",
+          "A konyha felőli nézeten a régi gyöngylámpát, barna TV-falat és kerek asztalt javítottuk. Négy szék, azonos koronglámpa, kőtömb asztal és dió–greige anyagok.",
+          "Generált koncepció: pontos méretek, közlekedőszélesség, termékek, elektromos kialakítás és költség nem igazolt. Finom anyagminták és perspektíva eltérhetnek."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_02_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png",
+      "sha256": "67778d83702b9ef793db0bde90615fe87cbbe1007aabcebf94bb7729fcdc1a71",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "sha256": "4c2fe9815b86b2640fd5e85986a99aadafd6b96ebec843c5b8eec187c20cddb9"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+          "sha256": "242897b7223d54684e53411284fd9007084b68f22177fdd523440d5b83e952a8"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+          "sha256": "5beb3e7ef942a58211c9bd9efc5f4f2a4a0e886e95683ef5073d8422e718c9ba"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_02_DAY_v1.png",
+          "sha256": "6a8b46eaf7422a5612263b712a060b09cf04f1370b33446072ce522979c28553"
+        }
+      ],
+      "prompt_sha256": "b574a6f518ca1c083f1b188caaea0245cc50d39e291ec42fc8395a34a3dcea9c",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 nappali–étkező–konyha három nappali és három esti nézete vizuálisan átnézve. A kanapé fő háta a TV-fallal párhuzamos, az étkezői nyúlvány alacsony, az ablaknál nincs második nyúlvány.",
+          "A konyha felőli nézeten a régi gyöngylámpát, barna TV-falat és kerek asztalt javítottuk. Négy szék, azonos koronglámpa, kőtömb asztal és dió–greige anyagok.",
+          "Generált koncepció: pontos méretek, közlekedőszélesség, termékek, elektromos kialakítás és költség nem igazolt. Finom anyagminták és perspektíva eltérhetnek."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_DAY_v1.png",
+      "sha256": "6c667e330f36bbdacfbf784425898a20093db4aef001c8c5c8f90d5482fa8df8",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "7c0a63c20bd15793982527ee7a4822ab5b6be7b93b15c63e13824b0eba9a8301"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png",
+          "sha256": "67778d83702b9ef793db0bde90615fe87cbbe1007aabcebf94bb7729fcdc1a71"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+          "sha256": "242897b7223d54684e53411284fd9007084b68f22177fdd523440d5b83e952a8"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+          "sha256": "5beb3e7ef942a58211c9bd9efc5f4f2a4a0e886e95683ef5073d8422e718c9ba"
+        }
+      ],
+      "prompt_sha256": "a169e4f359d71af371725b578ba2275106a9076c5ffc7144106630dcaac530e6",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 nappali–étkező–konyha három nappali és három esti nézete vizuálisan átnézve. A kanapé fő háta a TV-fallal párhuzamos, az étkezői nyúlvány alacsony, az ablaknál nincs második nyúlvány.",
+          "A konyha felőli nézeten a régi gyöngylámpát, barna TV-falat és kerek asztalt javítottuk. Négy szék, azonos koronglámpa, kőtömb asztal és dió–greige anyagok.",
+          "Generált koncepció: pontos méretek, közlekedőszélesség, termékek, elektromos kialakítás és költség nem igazolt. Finom anyagminták és perspektíva eltérhetnek."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "living_kitchen_dining",
+          "function": "konyha / étkező",
+          "style_id": "GD_F23_WALNUT_DINING",
+          "style_label": "Dió és fekete korongok",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v1.png",
+          "sha256": "d9f3ce297216bdd30f56dd3a8c9934b0a80396cca72db3737779564410121584",
+          "failure": "A konyha felőli képben régi gyöngylámpa, kerek asztal és barna TV-fal maradt; a diós sorozat rögzített berendezésének egységesítése."
+        }
+      ],
+      "sha256": "17b0d63b095354869e838ac320251070b50b15136eb1afc8ab2665cf45e8d5a2",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v1.png",
+          "sha256": "d9f3ce297216bdd30f56dd3a8c9934b0a80396cca72db3737779564410121584"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png",
+          "sha256": "67778d83702b9ef793db0bde90615fe87cbbe1007aabcebf94bb7729fcdc1a71"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "6c667e330f36bbdacfbf784425898a20093db4aef001c8c5c8f90d5482fa8df8"
+        }
+      ],
+      "prompt_sha256": "9adc4a89748aad83d1b7a92430aaf617ee0de942268b60285b119022d0dd9862",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_LIVING_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_LIVING_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 nappali–étkező–konyha három nappali és három esti nézete vizuálisan átnézve. A kanapé fő háta a TV-fallal párhuzamos, az étkezői nyúlvány alacsony, az ablaknál nincs második nyúlvány.",
+          "A konyha felőli nézeten a régi gyöngylámpát, barna TV-falat és kerek asztalt javítottuk. Négy szék, azonos koronglámpa, kőtömb asztal és dió–greige anyagok.",
+          "Generált koncepció: pontos méretek, közlekedőszélesség, termékek, elektromos kialakítás és költség nem igazolt. Finom anyagminták és perspektíva eltérhetnek."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_02_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_NIGHT_v1.png",
+      "sha256": "b7de5837fa0a4362f38f2a1f833a3249556ae91f1c21f519915fbd879439c1d2",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png",
+          "sha256": "67778d83702b9ef793db0bde90615fe87cbbe1007aabcebf94bb7729fcdc1a71"
+        }
+      ],
+      "prompt_sha256": "73086a6e0117363ada422739133b8d4c31a84a5a67c5c9cf548711dcfcfb2252",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "nappali / étkező",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 nappali–étkező–konyha három nappali és három esti nézete vizuálisan átnézve. A kanapé fő háta a TV-fallal párhuzamos, az étkezői nyúlvány alacsony, az ablaknál nincs második nyúlvány.",
+          "A konyha felőli nézeten a régi gyöngylámpát, barna TV-falat és kerek asztalt javítottuk. Négy szék, azonos koronglámpa, kőtömb asztal és dió–greige anyagok.",
+          "Generált koncepció: pontos méretek, közlekedőszélesség, termékek, elektromos kialakítás és költség nem igazolt. Finom anyagminták és perspektíva eltérhetnek."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_NIGHT_v1.png",
+      "sha256": "41c8c8c018c743265d0dd80c853128cd0f70b8b2c79df850ec9b560ef08c3969",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "6c667e330f36bbdacfbf784425898a20093db4aef001c8c5c8f90d5482fa8df8"
+        }
+      ],
+      "prompt_sha256": "73086a6e0117363ada422739133b8d4c31a84a5a67c5c9cf548711dcfcfb2252",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_NIGHT_v2",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_F23_WALNUT_DINING",
+      "style_label": "Dió és fekete korongok",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_NIGHT_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD103 önálló nappaliforrás az A812 javított kanapéhelyével. Négy fekete steppelt szék, fehér kőtömb asztal, dió és greige frontok; a koronglámpa a meglévő étkezői kiállásra kerül. A közlekedő absztrakt képe saját társítás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 nappali–étkező–konyha három nappali és három esti nézete vizuálisan átnézve. A kanapé fő háta a TV-fallal párhuzamos, az étkezői nyúlvány alacsony, az ablaknál nincs második nyúlvány.",
+          "A konyha felőli nézeten a régi gyöngylámpát, barna TV-falat és kerek asztalt javítottuk. Négy szék, azonos koronglámpa, kőtömb asztal és dió–greige anyagok.",
+          "Generált koncepció: pontos méretek, közlekedőszélesség, termékek, elektromos kialakítás és költség nem igazolt. Finom anyagminták és perspektíva eltérhetnek."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_NIGHT_v2.png",
+      "sha256": "5b84c65807caeb5d44a27b7eeeb728cfe56051e7a560890f61623603f2b1782c",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v2.png",
+          "sha256": "17b0d63b095354869e838ac320251070b50b15136eb1afc8ab2665cf45e8d5a2"
+        }
+      ],
+      "prompt_sha256": "f57eb5063c96012de288136bd8887c8a85d1c074d535794b7a504e1c9ad64fe4",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+      ],
+      "source_album_ids": [
+        "GD103"
+      ]
     }
   ],
   "other_styles_status": "FIVE_COMPLETE_WALNUT_DINING_IN_PROGRESS_33_OTHERS_PENDING",
@@ -34391,10 +34790,25 @@
       "physical_camera": "Cam_03",
       "day": "A902_GD_F23_WALNUT_DINING_Cam_03_DAY_v1",
       "night": "A902_GD_F23_WALNUT_DINING_Cam_03_NIGHT_v1"
+    },
+    {
+      "physical_camera": "LIVING_HERO",
+      "day": "A812_GD_F23_WALNUT_DINING_LIVING_HERO_DAY_v1",
+      "night": "A812_GD_F23_WALNUT_DINING_LIVING_HERO_NIGHT_v1"
+    },
+    {
+      "physical_camera": "LIVING_WINDOW",
+      "day": "A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_DAY_v1",
+      "night": "A812_GD_F23_WALNUT_DINING_LIVING_WINDOW_NIGHT_v1"
+    },
+    {
+      "physical_camera": "KITCHEN_HERO",
+      "day": "A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_DAY_v2",
+      "night": "A812_GD_F23_WALNUT_DINING_KITCHEN_HERO_NIGHT_v2"
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 517,
+  "generated_count": 523,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -34479,8 +34893,8 @@
         "GD033",
         "GD036"
       ],
-      "status": "A902_COMPLETE_A812_NEXT",
-      "images": 17
+      "status": "A902_COMPLETE_A812_LIVING_COMPLETE_ROOMS_NEXT",
+      "images": 23
     }
   ],
   "legacy_initial_family_metadata": {
