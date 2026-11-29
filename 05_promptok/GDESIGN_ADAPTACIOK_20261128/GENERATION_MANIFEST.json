@@ -49722,6 +49722,436 @@
         "GD106",
         "GD2025_01"
       ]
+    },
+    {
+      "id": "A812_GD_F23_COURTYARD_ALT_CHILD_BED1_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": "M25_CHILD_POWDER",
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_CHILD_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_CHILD_MASTER_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_CHILD_BED1_HERO_DAY_v1.png",
+      "sha256": "a4cb9bf83247fa971b0113da9e425ec6a23b653f419b91686ecd405174e5c09f",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "715593c45d32379b67501ebea255eee4305607f0851e92154ea098286b4bcd15"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+          "sha256": "c63ba725f8ac2c6719cc593c30f8001b1749dff045c7590b6b2f231eaa82a82e"
+        }
+      ],
+      "prompt_sha256": "1d461ff88f4add0406655c3ab020689fb9d2f45fc19d91272e47184819f7748b",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+      ],
+      "source_album_ids": [
+        "GD051"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COURTYARD_ALT_STUDY_BED1_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": "M25_STUDY",
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_STUDY_BED1_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_STUDY_MASTER_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_STUDY_BED1_HERO_DAY_v1.png",
+      "sha256": "22a1590af9281a58597a208eb999a691adea5263aa6b2eca784ecde523495703",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "715593c45d32379b67501ebea255eee4305607f0851e92154ea098286b4bcd15"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+          "sha256": "ec2041603d3d457b3b2575789a18944be99125b6e3d77541dafe8d884a579ab0"
+        }
+      ],
+      "prompt_sha256": "2991fb955d04a2ac48f8cd6ba8491ec0df419007421354eb1fd8b076e55a82c1",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "source_album_ids": [
+        "GD036"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COURTYARD_ALT_CHILD_BED2_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": "M25_CHILD_POWDER",
+      "camera_id": "BED2_HERO",
+      "physical_camera": "BED2_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_CHILD_BED2_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_CHILD_MASTER_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_CHILD_BED2_HERO_DAY_v1.png",
+      "sha256": "a24ca3c237107372d16275cfa65c6e6ccf221aab600a278b1976c966b92a0bb3",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_MASTER_BED2_HERO_DAY_v1.png",
+          "sha256": "4e454d41f94f809c9bcd04c5353e9492b7a5e1b5c6556b7d6244508a6d15cbaa"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+          "sha256": "c63ba725f8ac2c6719cc593c30f8001b1749dff045c7590b6b2f231eaa82a82e"
+        }
+      ],
+      "prompt_sha256": "8755b8d24118479e1d44cf869781a6306cc4359093d2ae038d1c30798e62d66b",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+      ],
+      "source_album_ids": [
+        "GD051"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COURTYARD_ALT_STUDY_BED2_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "dolgozó",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": "M25_STUDY",
+      "camera_id": "BED2_HERO",
+      "physical_camera": "BED2_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_STUDY_BED2_HERO_DAY_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_STUDY_MASTER_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_STUDY_BED2_HERO_DAY_v1.png",
+      "sha256": "dd78efad8d4ba403de5d108bc83a8eb85aa4a993be44e2c0b013b9f7be628fca",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_MASTER_BED2_HERO_DAY_v1.png",
+          "sha256": "4e454d41f94f809c9bcd04c5353e9492b7a5e1b5c6556b7d6244508a6d15cbaa"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+          "sha256": "ec2041603d3d457b3b2575789a18944be99125b6e3d77541dafe8d884a579ab0"
+        }
+      ],
+      "prompt_sha256": "2991fb955d04a2ac48f8cd6ba8491ec0df419007421354eb1fd8b076e55a82c1",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+      ],
+      "source_album_ids": [
+        "GD036"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": "M25_BRONZE_WARDROBE",
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "05.1",
+          "function": "gardróbszoba",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": "M25_BRONZE_WARDROBE",
+          "camera_id": "BED1_HERO",
+          "physical_camera": "BED1_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A812_05.1",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+          "sha256": "072fa3a88b36c4af033381652e2fa448fd3384ad393012ab3ab8269d4288c7cb",
+          "failure": "A bal oldali tároló megtartotta az előző háló üvegfrontjait; a GD043 gardrób egységes taupe tömör frontjai szükségesek."
+        }
+      ],
+      "sha256": "4a1611637d7a1a1bca36de511d8e3be750e520745d2f64f6eeff2d4d54eb8d34",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+          "sha256": "072fa3a88b36c4af033381652e2fa448fd3384ad393012ab3ab8269d4288c7cb"
+        }
+      ],
+      "prompt_sha256": "2432b2fb41d3a99e4bc6624a0e721e1e96fc2fd05398c04ad5d6985b9ba6b75f",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "source_album_ids": [
+        "GD043"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": "M25_BRONZE_WARDROBE",
+      "camera_id": "BED2_HERO",
+      "physical_camera": "BED2_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "05.2",
+          "function": "gardróbszoba",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": "M25_BRONZE_WARDROBE",
+          "camera_id": "BED2_HERO",
+          "physical_camera": "BED2_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "A kisebb szoba választható funkciója az eredeti geometriában: GD051 púder gyerekszoba, GD036 dolgozó és GD043 gardrób külön forrástársakkal. A gyermek tanulóhelye az ellenoldali médiabútor helyén jelenik meg.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A812_05.2",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+          "sha256": "a786f93fd8d145d535046d8f0385f675adaca8b3ad9dc995e9c9eb6c6cb73670",
+          "failure": "A bal oldali tároló megtartotta az előző háló üvegfrontjait; a GD043 gardrób egységes taupe tömör frontjai szükségesek."
+        }
+      ],
+      "sha256": "22eb6fe7d8b13cd11e6c64e468e9f25b06d618d7135017a05a5456f41f91f1c4",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+          "sha256": "a786f93fd8d145d535046d8f0385f675adaca8b3ad9dc995e9c9eb6c6cb73670"
+        }
+      ],
+      "prompt_sha256": "2432b2fb41d3a99e4bc6624a0e721e1e96fc2fd05398c04ad5d6985b9ba6b75f",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+      ],
+      "source_album_ids": [
+        "GD043"
+      ]
     }
   ],
   "other_styles_status": "SEVEN_COMPLETE_COURTYARD_IN_PROGRESS_31_OTHERS_PENDING",
@@ -50596,7 +51026,7 @@
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 745,
+  "generated_count": 751,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -50717,7 +51147,7 @@
         "GD043"
       ],
       "status": "A902_COMPLETE_A812_IN_PROGRESS",
-      "images": 45
+      "images": 51
     }
   ],
   "legacy_initial_family_metadata": {
