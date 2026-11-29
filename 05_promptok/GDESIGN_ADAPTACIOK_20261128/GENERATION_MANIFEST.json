@@ -51330,6 +51330,553 @@
         "GD106",
         "GD2025_01"
       ]
+    },
+    {
+      "id": "A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v1.png",
+          "sha256": "36cdfa16cc9ab5fb5b494dca75cdd9677713be031d9a3ecc4d2f21cff4288103",
+          "failure": "A TV-panelen ismétlődő ornamentika jelent meg; a két fekete dísztárgy a rossz asztalon volt."
+        },
+        {
+          "id": "A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v2",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": null,
+          "camera_id": "LIVING_HERO",
+          "physical_camera": "LIVING_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png",
+          "sha256": "311147a4def05e700d3621adb6dd1950e33e3c7a2f879cb09e6f9f3f83b0c7be",
+          "failure": "A javítás a fekete díszeket tévesen a TV-szekrényre tette a nappali asztala helyett."
+        }
+      ],
+      "sha256": "8e9bdf018f9b763a89c5c77eac285c8358fd5707d184dde5201fa94dc9e34c71",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png",
+          "sha256": "311147a4def05e700d3621adb6dd1950e33e3c7a2f879cb09e6f9f3f83b0c7be"
+        }
+      ],
+      "prompt_sha256": "328cd4789a3fe728c169e26eddc493e003c145783f5625f47cba7ff9289e7ee3",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "source_album_ids": [
+        "GD106"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v2",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v2.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "nappali–étkező",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": null,
+          "camera_id": "LIVING_WINDOW",
+          "physical_camera": "LIVING_WINDOW",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "ab45a1cda8d6d287acb9ad238f8f1ca0d9c348c1bf8fc7849d3f4270607e3914",
+          "failure": "Az ablak előtti alacsony pihenőrész helyett magas háttámlás ülősort rajzolt."
+        }
+      ],
+      "sha256": "22507f3d4740c2cb37e061f9da0fbd8c9a47b8a0c36340487ce5b9944a380340",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v1.png",
+          "sha256": "ab45a1cda8d6d287acb9ad238f8f1ca0d9c348c1bf8fc7849d3f4270607e3914"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png",
+          "sha256": "8e9bdf018f9b763a89c5c77eac285c8358fd5707d184dde5201fa94dc9e34c71"
+        }
+      ],
+      "prompt_sha256": "9c5b8b3f7798279319aa565a93aa5a3c6ad9edaf4fa73757cd7008c18ddc7159",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "source_album_ids": [
+        "GD106"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v3",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "konyha–étkező",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v3.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v3.png",
+      "attempts": [
+        {
+          "id": "A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v1",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "konyha–étkező",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v1.png",
+          "sha256": "f05e18cc8827697b02d7b6ef481657701cbdec4ab34b6da6f4bd57ee3957eb33",
+          "failure": "A generálás átvette a másik lakás konyhai alaprajzát: megfordította a közlekedőt és sütőblokkot, új ablakot tett balra."
+        },
+        {
+          "id": "A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v2",
+          "apartment": "A811",
+          "physical_room": "03-04",
+          "function": "konyha–étkező",
+          "style_id": "GD_F23_COURTYARD",
+          "style_label": "Belső udvar – beton és világos fa",
+          "module_id": null,
+          "camera_id": "KITCHEN_HERO",
+          "physical_camera": "KITCHEN_HERO",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v2.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+          "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+          "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v2.png",
+          "sha256": "f28cbe6a21a8eff9ba94c7c29b733f9efd241e424d6beb92a3f24cd8bb629d2b",
+          "failure": "A kanapé mögötti tároló tévesen tölgyfrontot kapott a rögzített világosszürke helyett."
+        }
+      ],
+      "sha256": "817f34b88fac596d082d12a5c865fa52a7b263b8858c2c0a54165715204275b0",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v2.png",
+          "sha256": "f28cbe6a21a8eff9ba94c7c29b733f9efd241e424d6beb92a3f24cd8bb629d2b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v2.png",
+          "sha256": "22507f3d4740c2cb37e061f9da0fbd8c9a47b8a0c36340487ce5b9944a380340"
+        }
+      ],
+      "prompt_sha256": "68c4bc0244ebd83b1221e2fef0f7cff50eeee08e4bfaade997aa82057b7401a4",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "source_album_ids": [
+        "GD106"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_COURTYARD_LIVING_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_LIVING_HERO_DAY_v2.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_NIGHT_v1.png",
+      "sha256": "ce160aa69daa00e7cd772eddc5d739eb15e072910ba730635138195d9d59c6d7",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png",
+          "sha256": "8e9bdf018f9b763a89c5c77eac285c8358fd5707d184dde5201fa94dc9e34c71"
+        }
+      ],
+      "prompt_sha256": "fa77a3456bbd6f1b4ea62480c23847a63265a16ae0339cd89fa3926f65cacd5a",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "source_album_ids": [
+        "GD106"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_COURTYARD_LIVING_WINDOW_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_LIVING_WINDOW_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_WINDOW_NIGHT_v1.png",
+      "sha256": "062863c4d2fc79c4fb05626b0040aa376b8e464320d92a74aaa1fbc8796b691e",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v2.png",
+          "sha256": "22507f3d4740c2cb37e061f9da0fbd8c9a47b8a0c36340487ce5b9944a380340"
+        }
+      ],
+      "prompt_sha256": "fa77a3456bbd6f1b4ea62480c23847a63265a16ae0339cd89fa3926f65cacd5a",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "source_album_ids": [
+        "GD106"
+      ]
+    },
+    {
+      "id": "A811_GD_F23_COURTYARD_KITCHEN_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "konyha–étkező",
+      "style_id": "GD_F23_COURTYARD",
+      "style_label": "Belső udvar – beton és világos fa",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COURTYARD_KITCHEN_HERO_NIGHT_v1.txt",
+      "status": "GENERATED_REVIEWED",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD106 önálló nappali/konyhaforrás az A811 eredeti U-kanapéjával és javított helyével. Szürke kő, tölgy, világosszürke frontok, taupe kárpit, két fekete kisasztal és egyenes étkezői fényrúd. Az eredeti nyílások és közlekedők megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "REVIEWED_CONCEPT",
+        "limitations_hu": [
+          "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+          "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+        ]
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_KITCHEN_HERO_NIGHT_v1.png",
+      "sha256": "34f42610d85cc01fca6ea4be71c00f93646db826fdb794162ce7a909cf57185d",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v3.png",
+          "sha256": "817f34b88fac596d082d12a5c865fa52a7b263b8858c2c0a54165715204275b0"
+        }
+      ],
+      "prompt_sha256": "9c32eeaa1c81278f914a0ff6f84977b609fc7c1766d7a42ec3ff5fc1710e6982",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/01_836463131812947.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/02_836463141812946.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/03_836463158479611.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/04_836463301812930.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/05_836463351812925.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD106/06_836463125146281.jpg"
+      ],
+      "source_album_ids": [
+        "GD106"
+      ]
     }
   ],
   "other_styles_status": "SEVEN_COMPLETE_COURTYARD_IN_PROGRESS_31_OTHERS_PENDING",
@@ -52201,10 +52748,25 @@
       "physical_camera": "BED2_MEDIA",
       "day": "A812_GD_F23_COURTYARD_ALT_MASTER_BED2_MEDIA_DAY_v2",
       "night": "A812_GD_F23_COURTYARD_ALT_MASTER_BED2_MEDIA_NIGHT_v2"
+    },
+    {
+      "physical_camera": "LIVING_HERO",
+      "day": "A811_GD_F23_COURTYARD_LIVING_HERO_DAY_v3",
+      "night": "A811_GD_F23_COURTYARD_LIVING_HERO_NIGHT_v1"
+    },
+    {
+      "physical_camera": "LIVING_WINDOW",
+      "day": "A811_GD_F23_COURTYARD_LIVING_WINDOW_DAY_v2",
+      "night": "A811_GD_F23_COURTYARD_LIVING_WINDOW_NIGHT_v1"
+    },
+    {
+      "physical_camera": "KITCHEN_HERO",
+      "day": "A811_GD_F23_COURTYARD_KITCHEN_HERO_DAY_v3",
+      "night": "A811_GD_F23_COURTYARD_KITCHEN_HERO_NIGHT_v1"
     }
   ],
   "rejected_attempts": 97,
-  "generated_count": 766,
+  "generated_count": 772,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -52324,8 +52886,8 @@
         "GD036",
         "GD043"
       ],
-      "status": "A902_A812_COMPLETE_A811_PENDING",
-      "images": 66
+      "status": "A902_A812_COMPLETE_A811_IN_PROGRESS",
+      "images": 72
     }
   ],
   "legacy_initial_family_metadata": {
