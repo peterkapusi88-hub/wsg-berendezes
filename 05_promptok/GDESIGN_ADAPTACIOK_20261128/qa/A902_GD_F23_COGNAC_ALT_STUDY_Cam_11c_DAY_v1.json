@@ -1,0 +1,59 @@
+{
+  "id": "A902_GD_F23_COGNAC_ALT_STUDY_Cam_11c_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "dolgozó",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/03_709418791184049.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/04_715337960592132.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_COGNAC_ALT_STUDY_Cam_11c_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Ugyanazon A902 05.1 szoba funkcióváltozatának ellenirányú nézete, a rögzített ablakokkal és városi kilátással. Kreatív funkcióadaptáció.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 eredeti kamerák, ablakosztás, padló és fehér mennyezet szemrevételezéssel megőrzött.",
+      "Öt nappali–esti pár összevetve; gyerek/dolgozó/gardrób az egyetlen 05.1 szoba egymást helyettesítő változatai.",
+      "A gyerekszoba fordított ágyiránya és korábbi stílusból átvett dekoráció javítva.",
+      "GD119 + GD2023_06 + GD2023_05 összetartozása javasolt albumfolytatás, nem igazolt projektazonosság; GD105 opcionális forrástárs megőrizve.",
+      "Generatív textil-, bőr- és kőmintarészletek, tükröződések és kilátás finom részletei eltérhetnek; méretek, termékek, villamos megoldások és árak nem igazoltak."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_ALT_STUDY_Cam_04_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_ALT_STUDY_Cam_11c_DAY_v1.png",
+  "function_alternative_group": "A902_05.1",
+  "sha256": "cf0746b1014cdc710b16c6a8ee9dd510c36a5715238562dcdbed173314f1fa85",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_11c_DAY_v1.png",
+      "sha256": "be9c27586eb4299d880c7cba674dbf5b3e76e364aa0349f241dd957b2741bbea"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_ALT_STUDY_Cam_04_DAY_v1.png",
+      "sha256": "85ce97c0f26ed3c372ec6031f75e68ed08e8fea04fdc5fb6cb5a838d4702cd98"
+    }
+  ],
+  "prompt_sha256": "55c58b21a54a9c992c2a0c2a75fb8bcab66a6005c65ec1f983936b587235d52f",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/03_709418791184049.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/04_715337960592132.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05",
+    "GD2023_06"
+  ]
+}
