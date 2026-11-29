@@ -1,0 +1,87 @@
+{
+  "id": "A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v2",
+  "apartment": "A811",
+  "physical_room": "06.1",
+  "function": "fürdő",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "BATH1_HERO",
+  "physical_camera": "BATH1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH1_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A Konyak és grafit saját előtér-, konyha- és fürdőforrásainak adaptációja az A811 meglévő helyiségeibe; forráskapcsolat javasolt, az eredeti alaprajz és burkolat megőrzésével.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A811 kiszolgáló helyiségek összevetve: eredeti tároló- és gépelrendezés, szaniterek, burkolatok, zuhanyüveg és ajtónyílások megtartva a koncepcióban.",
+      "Kádas fürdő felső szekrényének anyaga javítva; az ajtóban belátszó étkező és mosógéptorony a teljes sorral összehangolva.",
+      "Generált koncepció: pontos méretek, termékek, költség és elektromos kialakítás nem igazolt; finom textúra- és tükrözési eltérések lehetségesek."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "06.1",
+      "function": "fürdő",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "BATH1_HERO",
+      "physical_camera": "BATH1_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A Konyak és grafit saját előtér-, konyha- és fürdőforrásainak adaptációja az A811 meglévő helyiségeibe; forráskapcsolat javasolt, az eredeti alaprajz és burkolat megőrzésével.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A811_05.2–3",
+      "shared_across_room_roles": true,
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "sha256": "245a6e01202bba3146f45e329b29019c3d1b1101b4ff337b641ebb6596dfa465",
+      "failure": "Upper bathroom cabinet retained stale beige finish; match dark brown vanity and grey towels."
+    }
+  ],
+  "sha256": "2a43a3997356497e28f44c2d35949d17e8c011e0c4ca93019ebb18651889bd09",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_BATH1_HERO_NIGHT_v1.png",
+      "sha256": "245a6e01202bba3146f45e329b29019c3d1b1101b4ff337b641ebb6596dfa465"
+    }
+  ],
+  "prompt_sha256": "cd01f1e73249c79ef30b99a6ac809b7e7c2e46006da8da5412721320f7d6f5de",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}
