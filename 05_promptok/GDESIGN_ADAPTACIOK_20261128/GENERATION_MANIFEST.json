@@ -29456,6 +29456,786 @@
       "source_album_ids": [
         "GD102"
       ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "fő háló – egyszemélyes",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+      "sha256": "33eeefb1e795561714525d71af7a9f255a2b9853e1182d09ce4c31f55d8b3eea",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_HERO_DAY_v1.png",
+          "sha256": "502123fffdbcf9710a4b0ca2142231615d321d8185f353a302069b593b66af2c"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "f3fe1877ac9ff10932bb04b23084b0c6c6230ff4c5af36a214a1f37cb22d1104"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "2edc9b959092ec741dd2809f9ba3d764317004fe9ff86e6539ec1669c264b98a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+          "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+        }
+      ],
+      "prompt_sha256": "2bf68bd38448eee3c793da3ff9b5b755b08651374b7feaca047727af3238957f",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_STUDY_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "dolgozó",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_STUDY_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED1_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED1_MEDIA_DAY_v1.png",
+      "sha256": "443187769a6c57e63969f389e556a0c1fc53e94f94ce59bd93d80dfe3be0a66b",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED1_HERO_DAY_v1.png",
+          "sha256": "f6309ff4c75eeafa599cddf66dbc3cd3cf75b51a946c5a75e38babea576eaaab"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "f3fe1877ac9ff10932bb04b23084b0c6c6230ff4c5af36a214a1f37cb22d1104"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "2edc9b959092ec741dd2809f9ba3d764317004fe9ff86e6539ec1669c264b98a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+          "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+        }
+      ],
+      "prompt_sha256": "df6c7b9eb138cdcda4f191a3a2434ad0ac1ac5f838687173cfebf1fe28dcb007",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_DRESSING_BED1_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED1_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED1_MEDIA_DAY_v1.png",
+      "sha256": "483a6c60626b0f896b81b86b9c3cbdde3b6d83d2efa3e91a7dcc74f228e4fc55",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "sha256": "723ea95b548bf5dc185ab3bbac5eec3b59919910fdbc308a6efecf53b233ab10"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+          "sha256": "8ce456630c2739f41ffabc14177dfb7a2f168cd21f1800d5def931207508cca3"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png",
+          "sha256": "f3fe1877ac9ff10932bb04b23084b0c6c6230ff4c5af36a214a1f37cb22d1104"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "2edc9b959092ec741dd2809f9ba3d764317004fe9ff86e6539ec1669c264b98a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+          "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+        }
+      ],
+      "prompt_sha256": "29115302806940e4ce0123cd920000af2cf52419a29a4ff0943a915c339c197e",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "fő háló",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_DAY_v1.png",
+      "sha256": "f263b0848ee4dbf771055e07b3dc72897180a2c4c0be723e515daeb6bb9bda13",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+          "sha256": "1e3e7fb694e43dd5171d4b038d9dc84b7fa6958cf1b1740326820baba67d0bd5"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_HERO_DAY_v1.png",
+          "sha256": "321c06ec342933085eca539a534b07f010af49386aba7957b8ff890af3daab2b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png",
+          "sha256": "d096c4e67663f6eb9c29ef46ce84c74eef1868bcbcdba7e77f5faf66ee12dc23"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "2edc9b959092ec741dd2809f9ba3d764317004fe9ff86e6539ec1669c264b98a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+          "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+        }
+      ],
+      "prompt_sha256": "443b05999c3e73d5fc980389e9d54c135594c4d5f1f36293fd63703bd43a34ef",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_DRESSING_BED2_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED2_MEDIA_DAY_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED2_MEDIA_DAY_v1.png",
+      "sha256": "39b8776d9759e2588883addbbb7af58d67d7cf417d43fc4c8b93a5a1458a4595",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+          "sha256": "1e3e7fb694e43dd5171d4b038d9dc84b7fa6958cf1b1740326820baba67d0bd5"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+          "sha256": "968791c15fcc8641c625281bf5395bb0ff4d40c2b625cccc583488c127b45491"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png",
+          "sha256": "d096c4e67663f6eb9c29ef46ce84c74eef1868bcbcdba7e77f5faf66ee12dc23"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_MASTER_MEDIA_DAY_v1.png",
+          "sha256": "2edc9b959092ec741dd2809f9ba3d764317004fe9ff86e6539ec1669c264b98a"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg",
+          "sha256": "20af67f5514ca7f856b796b02e4c477eafd3566cc7f0b1531d2683ffe44eaeba"
+        }
+      ],
+      "prompt_sha256": "756b0ca05dd59b30625e4a29dc72e209404bcc44c685b8389f706297bf9e7d52",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_CHILD_GRAPHITE",
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "05.1",
+          "function": "gyerekszoba",
+          "style_id": "GD_F23_GRAPHITE",
+          "style_label": "Grafit és konyak",
+          "module_id": "M25_CHILD_GRAPHITE",
+          "camera_id": "BED1_MEDIA",
+          "physical_camera": "BED1_MEDIA",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A812_05.1",
+          "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_HERO_DAY_v1.png",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v1.png",
+          "sha256": "08f0c553b388d0b8b8ce0736841201c707b98ea6e061f77866a1c8a029366c85",
+          "failure": "Child reverse view retained old pale plush rug instead of the black/offwhite pinstripe rug in the same room hero."
+        }
+      ],
+      "sha256": "b9309f9e44fdf6b3eb6c92582dc96af19a29d68a6e5b0d116570337c337ebc5a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_MEDIA_DAY_v1.png",
+          "sha256": "08f0c553b388d0b8b8ce0736841201c707b98ea6e061f77866a1c8a029366c85"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED1_HERO_DAY_v1.png",
+          "sha256": "f4cc1a21907de5bdcd3dc4a9b2a8543ef8d1d0a1da62cc69fc661c0da960480a"
+        }
+      ],
+      "prompt_sha256": "053a378bca2bc3addedfc974e4a28606f3f583f43252921103d77ccdd02c29bb",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "source_album_ids": [
+        "GD051"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_CHILD_GRAPHITE",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "05.2",
+          "function": "gyerekszoba",
+          "style_id": "GD_F23_GRAPHITE",
+          "style_label": "Grafit és konyak",
+          "module_id": "M25_CHILD_GRAPHITE",
+          "camera_id": "BED2_MEDIA",
+          "physical_camera": "BED2_MEDIA",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A812_05.2",
+          "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_HERO_DAY_v1.png",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v1.png",
+          "sha256": "5ce6874f7fa6c3920103ce276f5ea1bd8963dafbd8c56a4ab224a7f4cb1e462b",
+          "failure": "Child reverse view retained old pale plush rug instead of the black/offwhite pinstripe rug in the same room hero."
+        }
+      ],
+      "sha256": "6d20ced4ad08bbff4df798394dc1aa39ee38981d4b831861e57c486e60ab10b7",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_MEDIA_DAY_v1.png",
+          "sha256": "5ce6874f7fa6c3920103ce276f5ea1bd8963dafbd8c56a4ab224a7f4cb1e462b"
+        },
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_CHILD_BED2_HERO_DAY_v1.png",
+          "sha256": "1ebfb091ab80779c0bcfe8685602b198c30ac8febfdc50b641483e0c9e301f2c"
+        }
+      ],
+      "prompt_sha256": "053a378bca2bc3addedfc974e4a28606f3f583f43252921103d77ccdd02c29bb",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "source_album_ids": [
+        "GD051"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "dolgozó",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v2.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_HERO_DAY_v1.png",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v2.png",
+      "attempts": [
+        {
+          "id": "A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v1",
+          "apartment": "A812",
+          "physical_room": "05.2",
+          "function": "dolgozó",
+          "style_id": "GD_F23_GRAPHITE",
+          "style_label": "Grafit és konyak",
+          "module_id": "M25_BLUE_MASTER",
+          "camera_id": "BED2_MEDIA",
+          "physical_camera": "BED2_MEDIA",
+          "lighting": "DAY",
+          "source_images": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+          ],
+          "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+          "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v1.txt",
+          "status": "REJECTED_VISUAL",
+          "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+          "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+          "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+          "validation": {
+            "geometry": "CONCEPT_NOT_VALIDATED",
+            "owner_approved": false,
+            "visual": "PENDING"
+          },
+          "function_alternative_group": "A812_05.2",
+          "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+          "continuity_inputs": [
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_HERO_DAY_v1.png",
+            "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_UTILITY_HERO_DAY_v1.png"
+          ],
+          "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v1.png",
+          "sha256": "90b5ae9ca74f1bd3c1b793ebae5e5b8cd82882731b4c5b7d0e7efe057fdf2305",
+          "failure": "Perforated bedside-family strips incorrectly retained in study storage view."
+        }
+      ],
+      "sha256": "7f8fb84d0a854ece1cc37afbf96f4a64d646a0e53caa94b927754834835e8873",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_STUDY_BED2_MEDIA_DAY_v1.png",
+          "sha256": "90b5ae9ca74f1bd3c1b793ebae5e5b8cd82882731b4c5b7d0e7efe057fdf2305"
+        }
+      ],
+      "prompt_sha256": "afe9ebeeddb71b9d29d064707a7e5dedfae42c7817f3ddb2fca0eb991179a37d",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "function": "fő háló – egyszemélyes",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED1_MEDIA",
+      "physical_camera": "BED1_MEDIA",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.1",
+      "connected_glimpse_check": "BATH08_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_NIGHT_v1.png",
+      "sha256": "1980a9dd8377076c26963c68a23d6b73dc6cb739a1b13ed1a3002371ef3344fe",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_DAY_v1.png",
+          "sha256": "33eeefb1e795561714525d71af7a9f255a2b9853e1182d09ce4c31f55d8b3eea"
+        }
+      ],
+      "prompt_sha256": "16d4e70d5e08535500ebff02695e734897687d3d59e70379e09c3108d99403f2",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
+    },
+    {
+      "id": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "fő háló",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_BLUE_MASTER",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_NIGHT_v1.txt",
+      "status": "GENERATED_VISUALLY_REVIEWED",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "Kisebb szoba ellenkepe azonos funkcioval; a belatszo furdo vagy mosoter stilusban egyeztetve. Gyerek tanulohely a regi mediabutor helyen, a terkepek uj adaptalt grafikak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PASS_WITH_LIMITATIONS",
+        "notes": [
+          "A812 smaller-room reverse views checked for all four alternative functions; visible adjoining bathroom and utility finishes coordinated.",
+          "Child striped rug corrected; study BED2 perforated strips removed. Master DAY/NIGHT pairs preserve furniture and camera. Minor texture, knob and perspective variations remain possible.",
+          "Generated concept only: exact geometry, dimensions, furniture fit, products, electrical installation and cost not validated."
+        ]
+      },
+      "function_alternative_group": "A812_05.2",
+      "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_NIGHT_v1.png",
+      "sha256": "b830bda0be1994d648709e9fd0b2db045c82456168e3cf580b554f9c7bb9df7a",
+      "input_integrity": [
+        {
+          "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_DAY_v1.png",
+          "sha256": "f263b0848ee4dbf771055e07b3dc72897180a2c4c0be723e515daeb6bb9bda13"
+        }
+      ],
+      "prompt_sha256": "16d4e70d5e08535500ebff02695e734897687d3d59e70379e09c3108d99403f2",
+      "original_source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+      ],
+      "source_album_ids": [
+        "GD032"
+      ]
     }
   ],
   "other_styles_status": "FOUR_COMPLETE_GRAPHITE_IN_PROGRESS_34_OTHERS_PENDING",
@@ -29982,10 +30762,22 @@
       "physical_camera": "BED2_HERO",
       "day": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_HERO_DAY_v1",
       "night": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_HERO_NIGHT_v1"
+    },
+    {
+      "apartment": "A812",
+      "physical_camera": "BED1_MEDIA",
+      "day": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_DAY_v1",
+      "night": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED1_MEDIA_NIGHT_v1"
+    },
+    {
+      "apartment": "A812",
+      "physical_camera": "BED2_MEDIA",
+      "day": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_DAY_v1",
+      "night": "A812_GD_F23_GRAPHITE_ALT_MASTER_BED2_MEDIA_NIGHT_v1"
     }
   ],
-  "rejected_attempts": 84,
-  "generated_count": 456,
+  "rejected_attempts": 87,
+  "generated_count": 466,
   "styles": [
     {
       "style_id": "GD_F23_ZOD",
@@ -30054,8 +30846,8 @@
         "GD041",
         "GD051"
       ],
-      "status": "A902_COMPLETE_A812_SUPPORT_COMPLETE_SMALL_ROOM_REVERSES_PENDING",
-      "images": 56
+      "status": "A902_A812_COMPLETE_A811_PENDING",
+      "images": 66
     }
   ],
   "legacy_initial_family_metadata": {
