@@ -1,0 +1,87 @@
+{
+  "id": "A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v2",
+  "apartment": "A811",
+  "physical_room": "03-04",
+  "function": "nappali–étkező",
+  "style_id": "GD_GD24_F04",
+  "style_label": "Proud",
+  "module_id": null,
+  "camera_id": "LIVING_WINDOW",
+  "physical_camera": "LIVING_WINDOW",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_02.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_04.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Proud a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A Proud öt alapnézete nappali és esti fényben, egyeztetett ágytakaróval."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_LIVING_WINDOW_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_GD24_F04",
+      "style_label": "Proud",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_01.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_02.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_04.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Proud a meglévő helyiség és kamera megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_LIVING_WINDOW_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v1.png",
+      "sha256": "94ebe110c32184f4d1666d2bc77743cf6f86e5f8c1de5b44a2e95c08f9f4ac71",
+      "failure": "Az esti szekrényfronton csak a belső világítás látszik."
+    }
+  ],
+  "sha256": "89e7c0317887a8a4b5f0aed7d6ca6c4d671a641847ff52f0a412a3153c6371a3",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_LIVING_WINDOW_NIGHT_v1.png",
+      "sha256": "94ebe110c32184f4d1666d2bc77743cf6f86e5f8c1de5b44a2e95c08f9f4ac71"
+    }
+  ],
+  "prompt_sha256": "332ecb8933a02cc2ca4cf50c88feea36c8e2ee3abbbd00b29d92d2c220216af5",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_02.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD075/GD075_04.jpg"
+  ],
+  "source_album_ids": [
+    "GD075"
+  ]
+}

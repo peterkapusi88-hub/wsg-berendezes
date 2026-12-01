@@ -1,0 +1,49 @@
+{
+  "id": "A811_GD_GD24_F01_LIVING_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "03-04",
+  "function": "nappali–étkező",
+  "style_id": "GD_GD24_F01",
+  "style_label": "50 m²-es társasházi lakás",
+  "module_id": null,
+  "camera_id": "LIVING_HERO",
+  "physical_camera": "LIVING_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_03.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_02.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_LIVING_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Az 50 m²-es forráscsaládból készült A811 öt nappali–esti párja. A háló textilje és sötét hátfala a folytatásalbum alapján."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_LIVING_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_LIVING_HERO_NIGHT_v1.png",
+  "sha256": "c2c0d8bc95373e58cdcf1a48731046bd37f0174edd3503dacd92aa24cf0b4f83",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_LIVING_HERO_DAY_v1.png",
+      "sha256": "f0bc2b8790ab874fa72fed3f22ead447c55cf3505d772581269b49f86c496dfd"
+    }
+  ],
+  "prompt_sha256": "dd09f86ed2677752fb91291889a074ef328e821f6ae9b84250e157edb6cfe84b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_03.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_02.jpg"
+  ],
+  "source_album_ids": [
+    "GD059"
+  ]
+}

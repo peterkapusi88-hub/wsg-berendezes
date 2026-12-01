@@ -1,0 +1,57 @@
+{
+  "id": "A812_GD_F23_ZOD_ALT_DRESSING_BED2_UTILITY_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "06.1",
+  "function": "háztartási helyiség",
+  "style_id": "GD_F23_ZOD",
+  "module_id": null,
+  "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD",
+  "functional_pairing": "CREATIVE_ADAPTATION_WITH_EXISTING_FIXTURES",
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/04_801219858670608.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_UTILITY_HERO_NIGHT_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_ZOD_ALT_DRESSING_BED2_UTILITY_NIGHT_v1.txt",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_UTILITY_NIGHT_v1.png",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original camera and room shell visually compared. Same-room opposite views and main-bedroom day/night continuity reviewed.",
+      "Doorway glimpse updated for each adjacent room alternative where visible. Exact clearances, reflections and fine material pattern remain conceptual."
+    ]
+  },
+  "checkpoint": null,
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/04_801219858670608.jpg"
+  ],
+  "source_album_ids": [
+    "GD110",
+    "GD111"
+  ],
+  "dependent_function_alternative_group": "A812_05.2",
+  "related_room_function": "gardróbszoba",
+  "sha256": "dc39929d45363d03411e530ade2c8fa444a462032179fc455da21025d0d60eb2",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_UTILITY_HERO_NIGHT_v1.png",
+      "sha256": "8ae1dd2a900727576dc76d160d32af5eb3c66c12f88b39e0d6fd5473db1b3854"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+      "sha256": "2d0c981eb8e808ba7c334d2e99267faabea427557ba54a8db0c320ccb7e112be"
+    }
+  ],
+  "prompt_sha256": "d7beeb95852fab8325f37e377151d2c309aa3210b9f52048dc71efa1765b6b7b"
+}

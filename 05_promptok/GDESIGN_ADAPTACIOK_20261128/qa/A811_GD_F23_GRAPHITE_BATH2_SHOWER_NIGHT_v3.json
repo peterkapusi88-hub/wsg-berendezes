@@ -1,0 +1,130 @@
+{
+  "id": "A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v3",
+  "apartment": "A811",
+  "physical_room": "06.2",
+  "function": "fürdő – zuhany",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": "M25_GRAPHITE_BATH",
+  "camera_id": "BATH2_SHOWER",
+  "physical_camera": "BATH2_SHOWER",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v3.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD102 taupe/grafit anyagai az eloterben es mosoterben, GD041 kulon furdoforrastars. Eredeti burkolatok es gepeszeti helyek; integraltszintu mosdo, meglevo fenyhelyek. A811 gepek egymas felett.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A811 entry/hall/stacked utility/WC/bath/shower reviewed. Entry sun patches removed; shower towel reflection corrected and tile grout restored. Original room and fixture boundaries followed.",
+      "Concept only: exact measured geometry, tile joint coordinates, furniture fit, products, electrics and costs not validated. Fine texture/reflection/perspective differences may remain."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v3.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "06.2",
+      "function": "fürdő – zuhany",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_GRAPHITE_BATH",
+      "camera_id": "BATH2_SHOWER",
+      "physical_camera": "BATH2_SHOWER",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD102 taupe/grafit anyagai az eloterben es mosoterben, GD041 kulon furdoforrastars. Eredeti burkolatok es gepeszeti helyek; integraltszintu mosdo, meglevo fenyhelyek. A811 gepek egymas felett.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A811_05.2–3",
+      "shared_across_room_roles": true,
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v1.png",
+      "sha256": "c3886683659478dc5609eab25096c0ad36587771f843a05ebadddda26718df77",
+      "failure": "Glass reflected old ivory towels instead of grey towels on hooks."
+    },
+    {
+      "id": "A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v2",
+      "apartment": "A811",
+      "physical_room": "06.2",
+      "function": "fürdő – zuhany",
+      "style_id": "GD_F23_GRAPHITE",
+      "style_label": "Grafit és konyak",
+      "module_id": "M25_GRAPHITE_BATH",
+      "camera_id": "BATH2_SHOWER",
+      "physical_camera": "BATH2_SHOWER",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v2.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD102 taupe/grafit anyagai az eloterben es mosoterben, GD041 kulon furdoforrastars. Eredeti burkolatok es gepeszeti helyek; integraltszintu mosdo, meglevo fenyhelyek. A811 gepek egymas felett.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A811_05.2–3",
+      "shared_across_room_roles": true,
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v2.png",
+      "sha256": "6a0ad91e6cc7d0439acf35ddce7cc5787d4cd5def48c6f888e579d7afc8a42ca",
+      "failure": "Reflection correction erased original tile grout lines; restore grid from prior view."
+    }
+  ],
+  "sha256": "eb9760bdd9444bba149e016983e98a61a0d4ef4dcf5ba4d24f30f28bd8c48ead",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v2.png",
+      "sha256": "6a0ad91e6cc7d0439acf35ddce7cc5787d4cd5def48c6f888e579d7afc8a42ca"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_BATH2_SHOWER_NIGHT_v1.png",
+      "sha256": "c3886683659478dc5609eab25096c0ad36587771f843a05ebadddda26718df77"
+    }
+  ],
+  "prompt_sha256": "ef6712a9376b04d82ca74f5545f5ae43cb1ce073d91a1ecc7f305c492d9fe0be",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "source_album_ids": [
+    "GD041"
+  ]
+}

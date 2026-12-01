@@ -1,0 +1,86 @@
+{
+  "id": "A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v2",
+  "apartment": "A811",
+  "physical_room": "06.1",
+  "function": "fürdő",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": "M25_LIGHT_SPA",
+  "camera_id": "BATH1_HERO",
+  "physical_camera": "BATH1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH1_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_NOT_SAME_PROJECT",
+  "functional_pairing": "GD048_SPA_WITH_DUNAKANYAR_OAK",
+  "adaptation_notes_hu": "Az eredeti helyiség és berendezési helyek megőrzésével. A GD048 külön projektből származó fürdő-forrástárs, a Dunakanyar világos fájával kreatívan párosítva.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Az eredeti kamera, falak, ajtók, burkolat és kötött berendezési helyek szemrevételezéssel megmaradtak.",
+      "A fürdők GD048 kreatív forrástársat használnak, nem ugyanazon eredeti projekt részei.",
+      "A folyosó végén látható géptorony és a háztartási nézet anyagai összevetve.",
+      "Méretek, üveghossz, szerelhetőség, termékárak és végleges költségkeret nem igazolt. A finom textilmintázat generatív eltérés lehet."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "06.1",
+      "function": "fürdő",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": "M25_LIGHT_SPA",
+      "camera_id": "BATH1_HERO",
+      "physical_camera": "BATH1_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "CREATIVE_COMPANION_NOT_SAME_PROJECT",
+      "functional_pairing": "GD048_SPA_WITH_DUNAKANYAR_OAK",
+      "adaptation_notes_hu": "Az eredeti helyiség és berendezési helyek megőrzésével. A GD048 külön projektből származó fürdő-forrástárs, a Dunakanyar világos fájával kreatívan párosítva.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A811_05.2–3",
+      "shared_across_room_roles": true,
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v1.png",
+      "sha256": "6087aba7b89b87b389d2a276108af4cdb009d2cf97b6b5a901cb42293fb946fa",
+      "failure": "Az első kép megtartotta a korábbi aszimmetrikus tükröt a kért téglalap helyett."
+    }
+  ],
+  "sha256": "60e244ec38d63fbaca807415c303bda3418c05e3f24c52ec0831095a79a3582a",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_BATH1_HERO_NIGHT_v1.png",
+      "sha256": "6087aba7b89b87b389d2a276108af4cdb009d2cf97b6b5a901cb42293fb946fa"
+    }
+  ],
+  "prompt_sha256": "eca2c314fd7a8df5ae0a83607998955cc8cb4e4a1399ed2d6ee5f3e63f77efc5",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "source_album_ids": [
+    "GD048",
+    "GD107"
+  ]
+}

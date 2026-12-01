@@ -1,0 +1,53 @@
+{
+  "id": "A812_GD_F25_PETROL_MASTER_MEDIA_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "05.3",
+  "function": "fő háló",
+  "style_id": "GD_F25_PETROL",
+  "style_label": "Dió és fehér kő – petrol hangsúly",
+  "module_id": "M25_BLUE_MASTER",
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F25_PETROL_MASTER_MEDIA_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Dió és fehér kő – petrol hangsúly a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A fő háló és a két kisebb szoba hálós funkciójának összes esti nézete a nappalival összevetve. A burkolatok és az ágyak helye azonosítható."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_PETROL_MASTER_MEDIA_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_PETROL_MASTER_MEDIA_NIGHT_v1.png",
+  "sha256": "885eeea2f342e98c1225a9bc1ac40ee1dc0a9f721d343f34e2a806bd6692b18f",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_PETROL_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "3914b84ab68ef72d00c8875a8ee251c41345826e2f7189456fd0065143e467e8"
+    }
+  ],
+  "prompt_sha256": "3ac779aa3fd4336ebd82ef1540acfe2af9bf8a3f3d54675d48131bad7cec9052",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "source_album_ids": [
+    "GD032"
+  ]
+}

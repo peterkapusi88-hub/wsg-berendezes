@@ -1,0 +1,88 @@
+{
+  "id": "A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v2",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "gyerekszoba",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "A811 05.1: azonos fizikai szoba és kamera négy választható funkcióval, a Konyak és grafit forrásanyagaira építve.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A 05.1 fizikai szoba négy funkciója két kamerából; a háló mindkét nézete nappal és este.",
+      "A gyerekágy szélessége egyszemélyesre javítva; a gardrób téves tükörhátlapja és polcrészének tükröződése javítva.",
+      "Generált koncepció: pontos méret, termék, költség és villamos kialakítás nem igazolt; finom dekoráció- és tükrözési eltérések lehetségesek."
+    ]
+  },
+  "function_alternative_group": "A811_05.1",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_ALT_CHILD_MASTER_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_COGNAC",
+      "style_label": "Konyak és grafit",
+      "module_id": null,
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+      "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+      "adaptation_notes_hu": "A811 05.1: azonos fizikai szoba és kamera négy választható funkcióval, a Konyak és grafit forrásanyagaira építve.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A811_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_ALT_CHILD_MASTER_HERO_DAY_v1.png"
+      ],
+      "sha256": "b36120f10a11a039e39dbbb0fe07f73275ac5809f1c4a77f6790dc8fbe175ce7",
+      "failure": "Child bed remained double width; narrow to single and update reflection."
+    }
+  ],
+  "sha256": "67b59ea1bcfc13add742a03223e0ab08c7641a36e0141d8d9cc4ac1e00b8a48e",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_ALT_CHILD_BED1_HERO_DAY_v1.png",
+      "sha256": "b36120f10a11a039e39dbbb0fe07f73275ac5809f1c4a77f6790dc8fbe175ce7"
+    }
+  ],
+  "prompt_sha256": "954092c0aeffe10305c3d197b80c6dc1fba4c1495835ef889019141543428bb6",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}

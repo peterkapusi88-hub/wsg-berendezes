@@ -1,0 +1,87 @@
+{
+  "id": "A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v2",
+  "apartment": "A812",
+  "physical_room": "05.3",
+  "function": "fő háló",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A GD115 igazolt hálófolytatás: konyak fejvég, grafit textil, taupe fa és világos rusztikus kő. Eredeti szobaméret, nyílások és gömblámpák; a gardróbnyílásban ugyanaz a berendezés látszik.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Physical05.3 four mutually exclusive roles covered in HERO/MEDIA; master has DAY/NIGHT both cameras.",
+      "Separate10.3gardrobe kept with function-dependent doorway glimpses; invented ceiling disc removed and bedding/emptyfloor/bench synchronized.",
+      "Source-linked concept. Fine generated textile/stone pattern differences remain; geometry/furniture/cost not dimension/product validated."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "05.3",
+      "function": "fő háló",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "MASTER_MEDIA",
+      "physical_camera": "MASTER_MEDIA",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A GD115 igazolt hálófolytatás: konyak fejvég, grafit textil, taupe fa és világos rusztikus kő. Eredeti szobaméret, nyílások és gömblámpák; a gardróbnyílásban ugyanaz a berendezés látszik.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v1.png",
+      "sha256": "12b60fac999cf82ad37283f2424a6155e5a3f9ac0a166d7cd849767f7c4195fb",
+      "failure": "Night invented exposed window divisions and high-rise skyline/TVreflection absent DAYtarget."
+    }
+  ],
+  "sha256": "65d7fd9cfc4ad7888cd740fcc6b7a53035c0827303ceaa9f5bd816c0de324fd6",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_MASTER_MEDIA_NIGHT_v1.png",
+      "sha256": "12b60fac999cf82ad37283f2424a6155e5a3f9ac0a166d7cd849767f7c4195fb"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "7a821aad6110a40fd4a7313de32aa117c07decee3987dd44a73b599f5124b2f3"
+    }
+  ],
+  "prompt_sha256": "0aad4bde4a4b5417013257ffb24e618a07dc323721f66cd36ba241ff1dd2b8a7",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "source_album_ids": [
+    "GD115"
+  ]
+}

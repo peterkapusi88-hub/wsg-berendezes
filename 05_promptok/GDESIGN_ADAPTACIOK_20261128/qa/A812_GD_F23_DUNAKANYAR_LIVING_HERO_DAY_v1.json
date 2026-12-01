@@ -1,0 +1,62 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_LIVING_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "living_kitchen_dining",
+  "function": "nappali / étkező",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "LIVING_HERO",
+  "physical_camera": "LIVING_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/01_823019136490680.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_LIVING_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A Dunakanyar anyagai a javított A812 kanapéhelyhez igazodnak: TV-vel párhuzamos háttámla, az étkező felől alacsony sarokrész. Az étkező négy székkel, a meglévő mennyezeti ponton marad.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original camera/shell and corrected TV-facing sofa with low dining-side chaise retained visually.",
+      "Four dining chairs, matching pale oak/black ribbing/grey bolsters across views; night HERO skyline corrected against day reference.",
+      "Nominal850mm rear clearance, actual joinery/product measurements and cost not metrically validated; small grain/decor differences need final harmonization."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_LIVING_HERO_DAY_v1.png",
+  "sha256": "2beabc8443c531ef6f319ba61787fd797384c76975cf82b7fc1abe0cb29fecec",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "sha256": "4c2fe9815b86b2640fd5e85986a99aadafd6b96ebec843c5b8eec187c20cddb9"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+      "sha256": "7a2cb1c87548e629b6ddd312fc2b20fd1d559f275f9cb073b0eb5ce413d8e110"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+      "sha256": "5a084605d11a289d6da638f47ee97e9720687a533744605e88a831a3058295d9"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_Cam_02_DAY_v2.png",
+      "sha256": "e949e9c314b77b58f1cde5ee0bf36c468cf430087a0871e9a6d8fbbf12090792"
+    }
+  ],
+  "prompt_sha256": "57239957d7ccd9380c8feda5a521b4e0bc5a0056014433bcdec3006761facb27",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/01_823019136490680.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_02"
+  ]
+}

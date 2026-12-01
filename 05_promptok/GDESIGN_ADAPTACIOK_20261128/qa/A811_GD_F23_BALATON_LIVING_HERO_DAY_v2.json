@@ -1,0 +1,87 @@
+{
+  "id": "A811_GD_F23_BALATON_LIVING_HERO_DAY_v2",
+  "apartment": "A811",
+  "physical_room": "03-04",
+  "function": "nappali–étkező",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "LIVING_HERO",
+  "physical_camera": "LIVING_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_LIVING_HERO_DAY_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A GD116 Balaton-tervének szürke köve, taupe fája, konyak székei és réz lámpája az A811 meglévő geometriáján. A kanapé korábbi 350 mm-es korrekcióját nem ismételjük meg.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell, corrected sofa position, window divisions and main skyline visually retained; no repeat 350mm move.",
+      "Consistent grey stone, taupe fluted media, rectangular stone coffee table and four cognac chairs across three cameras.",
+      "Three lighting pairs checked. Kitchen unintended wall picturelight removed.",
+      "Residual fine ornamental sofa texture remains despite correction; exact source textile NOT achieved. Exact dimensions, product match and cost not validated."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_LIVING_HERO_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_BALATON_LIVING_HERO_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_BALATON",
+      "style_label": "Balaton-parti kislakás",
+      "module_id": null,
+      "camera_id": "LIVING_HERO",
+      "physical_camera": "LIVING_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_LIVING_HERO_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A GD116 Balaton-tervének szürke köve, taupe fája, konyak székei és réz lámpája az A811 meglévő geometriáján. A kanapé korábbi 350 mm-es korrekcióját nem ismételjük meg.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+      "sha256": "a27bc69180c458a234b960898cc9b933fb3fb96c10fd543e1174875cccf342b7",
+      "failure": "Inherited embossed ornate sofa fabric violates plain grey source textile; kitchen also has unintended farhall wall picturelight."
+    }
+  ],
+  "sha256": "3af3e8804827d04ac1be2b00a196575b3b5815876a8d72f0f4f7a01d971f13f6",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_LIVING_HERO_DAY_v1.png",
+      "sha256": "a27bc69180c458a234b960898cc9b933fb3fb96c10fd543e1174875cccf342b7"
+    }
+  ],
+  "prompt_sha256": "5d62e5523e4f84202fc1ec69270ab0f85228b86c28832a3e4864240c95e85778",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/03_766887725437155.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/04_766887802103814.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/01_766887722103822.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD116/02_766887775437150.jpg"
+  ],
+  "source_album_ids": [
+    "GD116"
+  ]
+}

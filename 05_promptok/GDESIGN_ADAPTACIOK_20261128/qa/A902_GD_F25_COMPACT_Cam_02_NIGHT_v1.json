@@ -1,0 +1,55 @@
+{
+  "id": "A902_GD_F25_COMPACT_Cam_02_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "living_kitchen_dining",
+  "function": "nappali",
+  "style_id": "GD_F25_COMPACT",
+  "style_label": "Kompakt dió–szürke lakás",
+  "module_id": null,
+  "camera_id": "Cam_02",
+  "physical_camera": "Cam_02",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/01_1388599816599273.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/02_1388599819932606.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/03_1388599823265939.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/04_1388599826599272.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/05_1388599813265940.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F25_COMPACT_Cam_02_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Kompakt dió–szürke lakás a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A902 dió–szürke konyha, étkező és nappali három nappali–esti párja, valamint a fő háló mindkét nappali kamerája elkészült. A Cam_12 a tömör képfalra néz."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_Cam_02_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_Cam_02_NIGHT_v1.png",
+  "sha256": "f3abe34a8e480e7a161b8d14eef9cada3ef46d5536e9ef589d5025755e142fa2",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_Cam_02_DAY_v1.png",
+      "sha256": "e6cf136e20a49b772cf88634fffd10b70cb7696bc161727a543c273485bc46b6"
+    }
+  ],
+  "prompt_sha256": "6817ae09b79d474b2ec5444b6ea242edf47798752229ea10b4ab141c7f2b3cc6",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/01_1388599816599273.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/02_1388599819932606.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/03_1388599823265939.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/04_1388599826599272.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD039/05_1388599813265940.jpg"
+  ],
+  "source_album_ids": [
+    "GD039"
+  ]
+}

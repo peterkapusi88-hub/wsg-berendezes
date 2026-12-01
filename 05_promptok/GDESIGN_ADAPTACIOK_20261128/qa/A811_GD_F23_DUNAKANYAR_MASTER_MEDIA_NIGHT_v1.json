@@ -1,0 +1,54 @@
+{
+  "id": "A811_GD_F23_DUNAKANYAR_MASTER_MEDIA_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "fő háló",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/02_831574275635166.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUNAKANYAR_MASTER_MEDIA_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Az A811 05.2–3 szobájának alternatívája a meglévő külön gardróbtér megtartásával. A Dunakanyar eredeti bútorformái és anyagai a saját szobamérethez igazítva.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell/camera/openings and wardrobe footprints visually retained.",
+      "Four mutually exclusive roles, two main-bedroom DAY/NIGHT pairs, shared existing wardrobe aisle with no bedroom glimpse.",
+      "Study uses source black-leather/wood recliner and desk; child uses one single bed and one desk on headwall.",
+      "Fine textile/wood/art motifs, reflected details and exact cabinet/door clearances remain conceptual.",
+      "No measured geometry, fixture specification or budget validation."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_MASTER_MEDIA_NIGHT_v1.png",
+  "sha256": "35f593356a424209cc75aa877ca15bdbffc3c2e803d580244e66e77b7b46c43f",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "f9e88552aa5c72f6dc92450c1d9150a24c10eddab70096da74373a2ad4e3f2a6"
+    }
+  ],
+  "prompt_sha256": "52b5a622ed10f367f136d6568f4cc35a349c995016037aad87eef54595d3466d",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/02_831574275635166.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "source_album_ids": [
+    "GD107",
+    "GD2023_02"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v2",
+  "apartment": "A811",
+  "physical_room": "entry",
+  "function": "előszoba",
+  "style_id": "GD_F23_SCULPTURAL",
+  "style_label": "Törtfehér szoborszerű nappali",
+  "module_id": null,
+  "camera_id": "ENTRY_HERO",
+  "physical_camera": "ENTRY_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint külön kreatív forrástárs; GD040 külön fürdőforrástárs a mosótérben is. Eredeti burkolatok és gépészeti helyek, integrált mosdó; az A811 gépei egymás felett maradnak.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT"
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "entry",
+      "function": "előszoba",
+      "style_id": "GD_F23_SCULPTURAL",
+      "style_label": "Törtfehér szoborszerű nappali",
+      "module_id": null,
+      "camera_id": "ENTRY_HERO",
+      "physical_camera": "ENTRY_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "GD104 előtéri anyagadaptáció, GD042 reliefkép mint külön kreatív forrástárs; GD040 külön fürdőforrástárs a mosótérben is. Eredeti burkolatok és gépészeti helyek, integrált mosdó; az A811 gépei egymás felett maradnak.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "function_alternative_group": "A811_05.2–3",
+      "shared_across_room_roles": true,
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png",
+      "sha256": "2579a9074cce1fc1f49f3cc2132ced67d45e59e2ccbced5b54063eb706b909d3",
+      "failure": "Nem kért magas ajtóportál-fény; eltávolítandó."
+    }
+  ],
+  "sha256": "1bd707e6a5c009a91980e3ff1e0fe3b2e05c862a31cbc45722cf45043e70b17d",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_SCULPTURAL_ENTRY_HERO_NIGHT_v1.png",
+      "sha256": "2579a9074cce1fc1f49f3cc2132ced67d45e59e2ccbced5b54063eb706b909d3"
+    }
+  ],
+  "prompt_sha256": "0ad991a69d378a39cacc99a858ecebb811ae385208f487240c401e1a3ba9769a",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/01_845937444198849.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/02_845937424198851.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD104/03_845937430865517.jpg"
+  ],
+  "source_album_ids": [
+    "GD104"
+  ]
+}

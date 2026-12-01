@@ -1,0 +1,55 @@
+{
+  "id": "A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "dolgozó",
+  "style_id": "GD_F23_ZOD",
+  "module_id": "GD110_CREATIVE_STUDY",
+  "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION_SAME_PROJECT_MATERIALS",
+  "function_alternative_group": "A811_05.2–3",
+  "camera_id": "MASTER_HERO",
+  "physical_camera": "MASTER_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_HERO_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png"
+  ],
+  "shared_unchanged_views": [
+    "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.txt",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+      "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+    ]
+  },
+  "checkpoint": null,
+  "sha256": "ea27975758aac18374552eb985e144e2b955c42f0ec59b99a918e1fc5ddd936a",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_HERO_DAY_v1.png",
+      "sha256": "ebe10639850d25789dffb5d68f1ac24d56f36caa88db3e723913d8f1007c63ce"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg",
+      "sha256": "f30e26870e0922dbc0dc337ae4970efe64a99bf0a0e562cedb16b02e78c75099"
+    }
+  ],
+  "prompt_sha256": "4f927684dfb8563228b273a1960bc45e9a061cd35fa0f28ab60118d957f18530",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+  ],
+  "source_album_ids": [
+    "GD110"
+  ]
+}

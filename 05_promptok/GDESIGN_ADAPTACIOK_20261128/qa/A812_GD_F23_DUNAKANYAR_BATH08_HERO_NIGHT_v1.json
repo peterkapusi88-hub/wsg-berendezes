@@ -1,0 +1,62 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_BATH08_HERO_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "08/09",
+  "function": "fürdő – kád",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": "M25_LIGHT_SPA",
+  "camera_id": "BATH08_HERO",
+  "physical_camera": "BATH08_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_BATH08_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_NOT_SAME_PROJECT",
+  "functional_pairing": "GD048_SPA_WITH_DUNAKANYAR_OAK",
+  "adaptation_notes_hu": "A GD048 külön projektből választott forrástárs: integrált kőmosdó és sötét bordázott bútor. A Dunakanyar világos fájával párosítva, az eredeti csempe és szaniterek mellett.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original camera/shell, doors and fixed fixtures visually preserved.",
+      "Final bathroom vanity finish propagated into BED1 and far HALL glimpses; entrance material reflection corrected.",
+      "Bathrooms retain original tile/grout and fixtures; integrated basin and dry-side vanity retained.",
+      "Bath source GD048 is a creative companion, not the original Dunakanyar project.",
+      "Fine decor/reflections, exact cabinet clearances, shower-glass measurement, electrical/product specification and budget remain unvalidated."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_BATH08_HERO_NIGHT_v1.png",
+  "sha256": "c84f8d9589d2dd060f1623c184d386307bc50a1693d2ff63b9ed1818570f1987",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH08_HERO_v1.png",
+      "sha256": "55533018c39dabc4b7f560bec4755cd64048dda82069163ea70be67f1e921493"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+      "sha256": "24a8af6d871edaca62688dfd202fd7122cefe1267597146ac1977d544bbe0cd7"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+      "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+    }
+  ],
+  "prompt_sha256": "1e06fa58e17e5d082b8c8933ed3a08d90742f2ea640696e00ebf821032b2f70b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "source_album_ids": [
+    "GD048",
+    "GD107",
+    "GD2023_02"
+  ]
+}

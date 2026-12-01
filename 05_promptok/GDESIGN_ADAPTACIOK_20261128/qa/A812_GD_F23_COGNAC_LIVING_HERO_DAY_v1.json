@@ -1,0 +1,67 @@
+{
+  "id": "A812_GD_F23_COGNAC_LIVING_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "living_kitchen_dining",
+  "function": "nappali / étkező",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "LIVING_HERO",
+  "physical_camera": "LIVING_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/03_709418791184049.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_LIVING_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A Konyak és grafit forráscsoport az A812 eredeti geometriájában, a kötelező javított kanapéhellyel. Négy étkezőszék, fekete keretlámpa, sötét fa médiafal és világos breccsa bútor. A források kapcsolata javasolt albumfolytatás.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Három élettérkamera nappali–esti párja összevetve. A812 hosszú kanapéhát TV-vel párhuzamos; csak rövid, alacsony étkezőoldali nyúlvány.",
+      "Négy étkezőszék; meglévő lámpapontok, mennyezet, nyílászárók, eredeti padló és konyhaelrendezés megőrzésére épül.",
+      "Megkettőzött lámpatakarást javítottuk. Az esti konyha idegen magasépületes kilátását eredeti függönytakarásra javítottuk.",
+      "Kő-, bőr- és textilmikrominták, dekorációk és részletperspektívák generatív eltérése lehetséges. Méretek, termékek, villamos megoldások és költségek nem igazoltak."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_LIVING_HERO_DAY_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_02_DAY_v2.png"
+  ],
+  "sha256": "aba90d0d5502c5268e8be4a47d54fd3be4b3bbb4c412a1016c8078dc0d99948e",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_LIVING_HERO_v1.png",
+      "sha256": "4c2fe9815b86b2640fd5e85986a99aadafd6b96ebec843c5b8eec187c20cddb9"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/03_709418791184049.jpg",
+      "sha256": "44aed102925b6461a93fcffc00c16a2dfb6fb5482ef22936d2bf25bcdd2d969d"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg",
+      "sha256": "f6087dde01ac1b3788ee4b296f9887584e53c9383d63206208187e54a9700756"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_02_DAY_v2.png",
+      "sha256": "b54a3378821f2c0c3f41557148f72b45a63f2610016f77b37c2ca959a223747e"
+    }
+  ],
+  "prompt_sha256": "91f929c707a8aa0f6eb644fc3d93229957eb9bf3a72c1dcc1a1bfdff6b044a0e",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/03_709418791184049.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg"
+  ],
+  "source_album_ids": [
+    "GD119",
+    "GD2023_06"
+  ]
+}

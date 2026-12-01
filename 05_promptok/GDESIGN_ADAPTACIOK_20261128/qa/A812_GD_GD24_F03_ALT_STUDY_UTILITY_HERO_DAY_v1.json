@@ -1,0 +1,60 @@
+{
+  "id": "A812_GD_GD24_F03_ALT_STUDY_UTILITY_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "06.1",
+  "function": "háztartási helyiség",
+  "style_id": "GD_GD24_F03",
+  "style_label": "Slender",
+  "module_id": "M25_STUDY",
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_ALT_STUDY_UTILITY_HERO_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Slender a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Slender teljes az A812-ben. 49 aktuális kép és kilenc nappali–esti pár."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_role": "STUDY",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_UTILITY_HERO_DAY_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_STUDY_BED2_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_STUDY_UTILITY_HERO_DAY_v1.png",
+  "sha256": "43df3350e4d19bd85408a48330ba4c402b841cf2d541697dcb1a04487e0b0022",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_UTILITY_HERO_DAY_v1.png",
+      "sha256": "bb84e413a5672656de217949669f37c10929eec005336b1c54c07b9d75ad5319"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_STUDY_BED2_HERO_DAY_v1.png",
+      "sha256": "a8ab2d46be50e54cec4ab5b2f1cffbbdd96fb19135f60cf6cc4d81e4d20f6a98"
+    }
+  ],
+  "prompt_sha256": "59f8508bd0d08da701a27853c8425e942a8b1dfc511041808dbb80d2ff649f7d",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+  ],
+  "source_album_ids": [
+    "GD036"
+  ]
+}

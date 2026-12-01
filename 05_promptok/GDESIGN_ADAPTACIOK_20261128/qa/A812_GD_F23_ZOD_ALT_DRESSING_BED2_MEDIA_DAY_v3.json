@@ -1,0 +1,118 @@
+{
+  "id": "A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v3",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "gardróbszoba",
+  "style_id": "GD_F23_ZOD",
+  "module_id": "GD111_BEDROOM_WARDROBE",
+  "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+  "functional_pairing": "SAME_PROJECT_WARDROBE_MODULE",
+  "function_alternative_group": "A812_05.2",
+  "camera_id": "BED2_MEDIA",
+  "physical_camera": "BED2_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v3.txt",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v3.png",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original camera and room shell visually compared. Same-room opposite views and main-bedroom day/night continuity reviewed.",
+      "Doorway glimpse updated for each adjacent room alternative where visible. Exact clearances, reflections and fine material pattern remain conceptual."
+    ]
+  },
+  "checkpoint": null,
+  "attempts": [
+    {
+      "id": "A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD111_BEDROOM_WARDROBE",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "SAME_PROJECT_WARDROBE_MODULE",
+      "function_alternative_group": "A812_05.2",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v1.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v1.png",
+      "status": "REJECTED_REQUIRES_CORRECTION",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "FAIL_LEGACY_DIAGONALS_AND_RUG",
+        "notes": [
+          "Leftwardrobe retaineddiagonalfronts; ruglarger/texturedunlikeacceptedhero."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "909196baed31f8c1cb71d18a7e5c326041d9d32b777d886919a943c2b8fc0327"
+    },
+    {
+      "id": "A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v2",
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "function": "gardróbszoba",
+      "style_id": "GD_F23_ZOD",
+      "module_id": "GD111_BEDROOM_WARDROBE",
+      "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+      "functional_pairing": "SAME_PROJECT_WARDROBE_MODULE",
+      "function_alternative_group": "A812_05.2",
+      "camera_id": "BED2_MEDIA",
+      "physical_camera": "BED2_MEDIA",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_HERO_DAY_v1.png"
+      ],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v2.txt",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v2.png",
+      "status": "REJECTED_REQUIRES_CORRECTION",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "FAIL_CAMERA_ZOOM_DRIFT",
+        "notes": [
+          "Correction zoomedout andmovedwallboundaries/door/crop. Returntov1 cameraframe."
+        ]
+      },
+      "checkpoint": null,
+      "sha256": "018adef8987314bf796eac444cbf49a40446fb3bd795337fd2cae69be4b2c6ee"
+    }
+  ],
+  "sha256": "721a8e29a0154a1cfcd6ca576e7c8ed9ce159174c980cb07e008525bb5150152",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_ZOD_ALT_DRESSING_BED2_MEDIA_DAY_v1.png",
+      "sha256": "909196baed31f8c1cb71d18a7e5c326041d9d32b777d886919a943c2b8fc0327"
+    }
+  ],
+  "prompt_sha256": "2e05f6a96adb3c9898b3d8acfb48757bf97a45be3ef5a67a4b10373118e85c46",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/06_801219852003942.jpg"
+  ],
+  "source_album_ids": [
+    "GD111"
+  ]
+}

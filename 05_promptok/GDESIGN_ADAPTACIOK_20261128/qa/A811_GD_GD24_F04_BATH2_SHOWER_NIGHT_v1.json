@@ -1,0 +1,49 @@
+{
+  "id": "A811_GD_GD24_F04_BATH2_SHOWER_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "06.2",
+  "function": "fürdő – zuhany",
+  "style_id": "GD_GD24_F04",
+  "module_id": null,
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "camera_id": "BATH2_SHOWER",
+  "physical_camera": "BATH2_SHOWER",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD081/GD081_03.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+  "continuity_inputs": [],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F04_BATH2_SHOWER_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A Proud A811 teljes. 34 kép, hét nappali–esti pár, minden kijelölt szobafunkció és a két eredeti fürdő külön forrása."
+    ]
+  },
+  "style_label": "Proud",
+  "adaptation_notes_hu": "Proud a meglévő helyiség és kamera megtartásával.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_BATH2_SHOWER_NIGHT_v1.png",
+  "sha256": "300db29e838409b2a7d71cfb02f4ec4bb5ca3d4de58b0bac86125bfbafdb610e",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "sha256": "9d575f1e3b9c8057ffe53ebf8656e44505e3d7b2520449f2213084ac33fd7c2a"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD081/GD081_03.jpg",
+      "sha256": "3b4bd7f0d5ee7bf7f93aa5edafa6d5045b9ee63efadc1e11e6e20493bd35b8c9"
+    }
+  ],
+  "prompt_sha256": "a832df2c4bd7f0095594d02fb5ef02e0f4bfa835081a8dd4c0f89c474e2e5f6b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD081/GD081_03.jpg"
+  ],
+  "source_album_ids": [
+    "GD081"
+  ]
+}

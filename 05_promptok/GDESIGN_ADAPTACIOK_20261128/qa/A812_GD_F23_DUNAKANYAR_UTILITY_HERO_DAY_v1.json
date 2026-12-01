@@ -1,0 +1,60 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_UTILITY_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "06.1",
+  "function": "háztartási helyiség",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "UTILITY_HERO",
+  "physical_camera": "UTILITY_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_UTILITY_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_UTILITY_ADAPTATION_WITH_FIXED_FIXTURES",
+  "adaptation_notes_hu": "A háztartási helyiség gépei és szaniterei maradnak. A Dunakanyar konyhai anyagai kreatív társításként jelennek meg; az ajtón át látható szobarész a 05.2 hálóváltozatát követi.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original shell/camera, glazing and door footprints visually retained.",
+      "Four mutually exclusive room functions, both main-bedroom DAY/NIGHT pairs, four utility connected-role views.",
+      "Utility preserves two side-by-side machines and original white fixtures; slat-wall leakage corrected in child/dressing glimpses.",
+      "Fine decor, machine-control details, reflections and wood grain vary across viewpoints.",
+      "Bed/desk/wardrobe clearances, exact furniture dimensions, real skyline micro-details and budget require measured validation."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_UTILITY_HERO_DAY_v1.png",
+  "connected_role": "MASTER",
+  "sha256": "c643b495fd4f75fe82d8c48aa389090a490e121fb9c0727261e5707c75c67e45",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_UTILITY_HERO_v1.png",
+      "sha256": "37e3052a921d1bfeb95fb24310d3dee0ba897af83e9c3ae735c2dc74a2eeba8c"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+      "sha256": "5a084605d11a289d6da638f47ee97e9720687a533744605e88a831a3058295d9"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ALT_MASTER_BED2_HERO_DAY_v1.png",
+      "sha256": "4d2356e5516707291c3bf5dae8a6c578dad2b24c14b6915889ba397c7c07a0d2"
+    }
+  ],
+  "prompt_sha256": "fbe9fd663482eb6821a3d0677a04658c0ea488a0b08e44029fd58ed73ee9f001",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_02"
+  ]
+}

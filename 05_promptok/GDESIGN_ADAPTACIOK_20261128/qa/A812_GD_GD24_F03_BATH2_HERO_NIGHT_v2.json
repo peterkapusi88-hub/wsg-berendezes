@@ -1,0 +1,80 @@
+{
+  "id": "A812_GD_GD24_F03_BATH2_HERO_NIGHT_v2",
+  "apartment": "A812",
+  "physical_room": "06.2",
+  "function": "fürdő",
+  "style_id": "GD_GD24_F03",
+  "style_label": "Slender",
+  "module_id": null,
+  "camera_id": "BATH2_HERO",
+  "physical_camera": "BATH2_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_04.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_05.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_BATH2_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Slender a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Fürdők, előszoba, közlekedő és mosóhelyiség. Egyező zuhanyfej a két kamerából."
+    ]
+  },
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_BATH2_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_GD24_F03_BATH2_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_GD24_F03",
+      "style_label": "Slender",
+      "module_id": null,
+      "camera_id": "BATH2_HERO",
+      "physical_camera": "BATH2_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_04.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_05.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_BATH2_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Slender a meglévő helyiség és kamera megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "55c6be8c1ef7ee20971c690d60f40a42812c2ceaffb2fa6318146fa56677f2ec",
+      "failure": "A zuhanyfej mindkét fürdőszobai nézetben azonos, négyzetes."
+    }
+  ],
+  "sha256": "23e16f653f6c450eb3734987382c38e1a2e5ded22c234bec68e08c13ee888a15",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "55c6be8c1ef7ee20971c690d60f40a42812c2ceaffb2fa6318146fa56677f2ec"
+    }
+  ],
+  "prompt_sha256": "fb85dabe9019270a6396e8cbbc6117cb3ff2342130e4ea5fa173971dbab1b10f",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_04.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_05.jpg"
+  ],
+  "source_album_ids": [
+    "GD062"
+  ]
+}

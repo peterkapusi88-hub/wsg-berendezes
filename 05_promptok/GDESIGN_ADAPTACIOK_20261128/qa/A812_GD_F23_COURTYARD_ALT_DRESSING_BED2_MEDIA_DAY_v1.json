@@ -1,0 +1,73 @@
+{
+  "id": "A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_MEDIA_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "gardróbszoba",
+  "style_id": "GD_F23_COURTYARD",
+  "style_label": "Belső udvar – beton és világos fa",
+  "module_id": "M25_BRONZE_WARDROBE",
+  "camera_id": "BED2_MEDIA",
+  "physical_camera": "BED2_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_MEDIA_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Kisebb szoba funkcióhoz igazított ellenképe. Gyermek tanulóhely a korábbi médiabútor helyén; dolgozó tárolópolcokkal, gardrób a szemközti berendezést tükröző konzollal. A belátszó fürdő/mosótér GD048 anyagai változatlanok.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A finom textil- és kőrajzolat részben eltér a forrás simább felületeitől; az eredeti forrásanyag irányadó.",
+      "A geometria látvány alapján ellenőrzött koncepció, méretezett műszaki hitelesítés nélkül."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "connected_glimpse_check": "UTILITY_FIXED_FINISH_MATCHED",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v2.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_MASTER_BED2_MEDIA_DAY_v2.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_MASTER_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_MEDIA_DAY_v1.png",
+  "sha256": "70935e9b4640ea0ed364eec473482eb8b17f0bf214af22d380091100a5a3a00d",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_MASTER_BED2_MEDIA_DAY_v2.png",
+      "sha256": "b82a1764fd5b9c768e35cd2e85788f74b5fe3167b9a58d5742a28d4dba1634d2"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_BED2_HERO_DAY_v2.png",
+      "sha256": "22eb6fe7d8b13cd11e6c64e468e9f25b06d618d7135017a05a5456f41f91f1c4"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COURTYARD_ALT_DRESSING_MASTER_HERO_DAY_v1.png",
+      "sha256": "2c9225c6d783a7621c03ff00fe590f36a780ece7dea5ad64f62df9caf2686249"
+    }
+  ],
+  "prompt_sha256": "31b2353d3b4afd339994a8de92f6c1a0a6677cbfc326379c0da60c20478804a8",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+  ],
+  "source_album_ids": [
+    "GD043",
+    "GD048"
+  ]
+}

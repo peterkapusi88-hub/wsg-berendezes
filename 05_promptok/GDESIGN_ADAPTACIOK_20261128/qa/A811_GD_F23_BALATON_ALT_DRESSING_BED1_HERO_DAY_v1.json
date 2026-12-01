@@ -1,0 +1,59 @@
+{
+  "id": "A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "gardróbszoba",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Az A811 05.1 fizikai szobája: fő háló, gyerekszoba, dolgozó vagy gardróbszoba. Azonos nyílások és méret, a forrás anyagai és bútorformái a meglévő szobába illesztve.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original oblique BED1_HERO camera restored after initial centered views rejected; all openings, floor and ceiling visually retained.",
+      "Four mutually exclusive functions with two cameras each; two mainbed day/night pairs. Childdesk on opposite TVwall only. Study old stone and extra wardrobe openbay in dressing corrected.",
+      "Night exterior buildings restored from day image. Fine texture/skyline microdetails, exact furniture dimensions and cost not validated."
+    ]
+  },
+  "function_alternative_group": "A811_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_BED1_HERO_DAY_v1.png",
+  "sha256": "ea695b8639ffcacb9f40e5fdb04d83818d148846560434a4e82e508186bea9e5",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "sha256": "9876319c22685923f325331fb9787cdbb4c6b3f6032df3fb17385fc6bbe8c983"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_ALT_DRESSING_MASTER_HERO_DAY_v1.png",
+      "sha256": "5118ccf9ba2e61b1a0066ce913a71b6e6689e7cb31c0dedca96d2c608eb9b8f7"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+      "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+    }
+  ],
+  "prompt_sha256": "ce94cea598c8acc73423e37e49a842bd2c8796e6a64326677190a4811634e427",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "source_album_ids": [
+    "GD115"
+  ]
+}

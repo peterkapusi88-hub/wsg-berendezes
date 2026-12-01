@@ -1,0 +1,62 @@
+{
+  "id": "A902_GD_F23_COURTYARD_ALT_DRESSING_Cam_11c_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "gardróbszoba",
+  "style_id": "GD_F23_COURTYARD",
+  "style_label": "Belső udvar – beton és világos fa",
+  "module_id": "M25_BRONZE_WARDROBE",
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_COURTYARD_ALT_DRESSING_Cam_11c_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Ugyanazon A902 05.1 funkcióváltozat ellenirányú nézete. Az íróasztal, sminkasztal és faldekor a kamera mögött marad; az ablak elé nem kerül új bútor. A nyílászáró és kilátás az eredeti geometriai bemenetből.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A finom textilmintázat eltérhet az eredeti referenciától; a forrásképek anyagvilága az irányadó."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COURTYARD_ALT_DRESSING_Cam_04_DAY_v2.png"
+  ],
+  "function_alternative_group": "A902_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COURTYARD_ALT_DRESSING_Cam_11c_DAY_v1.png",
+  "sha256": "50d0e9b2beadf1199b1bc24383e99fe05415195c159dce08b3c9f8854843b069",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "sha256": "04e626cef893663e7d0fa1fa4ec892fa0f2ee62c3e697531d26b917e577f9d8d"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COURTYARD_ALT_DRESSING_Cam_04_DAY_v2.png",
+      "sha256": "fd01ad21a95481091599819910a601829752026fe5b1cf9d5d76d2686603cfd5"
+    }
+  ],
+  "prompt_sha256": "049154e19a28569d9546b4ac8f5bb9ddb1316cd930f249bc59c2e2b8cc6f5129",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/01_1356078659851389.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/02_1356078663184722.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/03_1356078649851390.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/04_1356078656518056.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/05_1356078646518057.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD043/06_1356078653184723.jpg"
+  ],
+  "source_album_ids": [
+    "GD043"
+  ]
+}

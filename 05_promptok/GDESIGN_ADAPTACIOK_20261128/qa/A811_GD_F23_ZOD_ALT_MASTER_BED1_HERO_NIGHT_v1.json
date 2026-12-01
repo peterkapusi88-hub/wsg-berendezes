@@ -1,0 +1,48 @@
+{
+  "id": "A811_GD_F23_ZOD_ALT_MASTER_BED1_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "fő háló",
+  "style_id": "GD_F23_ZOD",
+  "module_id": "GD111_BEDROOM_WARDROBE",
+  "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+  "functional_pairing": "SAME_PROJECT_BEDROOM_MODULE",
+  "function_alternative_group": "A811_05.1",
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/01_801219992003928.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_MASTER_BED1_HERO_DAY_v1.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_MASTER_BED1_HERO_NIGHT_v1.txt",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_MASTER_BED1_HERO_NIGHT_v1.png",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Same physical room/cameras/window view compared to original. Adult double bed keeps original footprint. Day/night pairs and opposite views checked.",
+      "Dressing reverse old bedside obstruction removed. Entry/hall views inspected: no visible changed room furniture requires a dependent view. Exact clearance, tiny patterns and reflections remain conceptual."
+    ]
+  },
+  "checkpoint": null,
+  "sha256": "0b4362f8567d06d08ac543171d4d9d0d2e262162de3642e8e45265ed6b4a9fd9",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_MASTER_BED1_HERO_DAY_v1.png",
+      "sha256": "0ab6048dab204be655d519273d76e40e29ddb286ff06b793e5d18e0cab8dfdde"
+    }
+  ],
+  "prompt_sha256": "9d3eb2b47cc00493de9b274d1e6661dd3d26270e9de9483344a6b7b5a1543706",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD111/01_801219992003928.jpg"
+  ],
+  "source_album_ids": [
+    "GD111"
+  ]
+}

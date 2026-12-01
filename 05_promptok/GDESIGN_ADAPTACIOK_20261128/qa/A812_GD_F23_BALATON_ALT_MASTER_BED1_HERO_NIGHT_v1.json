@@ -1,0 +1,51 @@
+{
+  "id": "A812_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "05.1",
+  "function": "fő háló – egyszemélyes",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Választható fő háló funkció az eredeti kisebb szobában: 05.1-ben az eredeti egyszemélyes ágy, 05.2-ben az eredeti kétszemélyes ágy helye marad. GD115 konyak–grafit–taupe anyagvilág.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Both smaller rooms covered in four functions HERO/MEDIA; mainbed option DAY/NIGHT both cameras, original single/double footprint retained.",
+      "Bathroom08 sourcecompanion linked; side-by-side utility appliances retained; function-dependent doorway peeks updated without importing headwall.",
+      "Wardrobe diagonals and rug shape/color drift corrected; fine stone/fabric patterns and minor reflected/decor differences remain. Geometry/cost not metrically validated."
+    ]
+  },
+  "function_alternative_group": "A812_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_ALT_MASTER_BED1_HERO_NIGHT_v1.png",
+  "sha256": "7b60ac33c9eee170f73f2e87be047f79d3b489bd0e2d5434b764f9a7c2cd83a7",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BALATON_ALT_MASTER_BED1_HERO_DAY_v1.png",
+      "sha256": "f214ec65fc01b1763bef12177968ba8f9d193be29836592ed26c277d92356ec8"
+    }
+  ],
+  "prompt_sha256": "cbdcb14612a0550798b9934debc3572568619ed3e391154c0e57e5fa46519cf9",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/01_777029527756308.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/03_777029464422981.jpg"
+  ],
+  "source_album_ids": [
+    "GD115"
+  ]
+}

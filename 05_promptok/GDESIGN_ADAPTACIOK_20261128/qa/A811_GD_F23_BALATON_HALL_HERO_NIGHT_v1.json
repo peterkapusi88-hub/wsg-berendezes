@@ -1,0 +1,56 @@
+{
+  "id": "A811_GD_F23_BALATON_HALL_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "07",
+  "function": "közlekedő",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": null,
+  "camera_id": "HALL_HERO",
+  "physical_camera": "HALL_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_HALL_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_BALATON_HALL_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_WITH_EXISTING_FIXTURES",
+  "adaptation_notes_hu": "A Balaton-alapkoncepcióhoz illesztett kiszolgáló helyiség. A GD105 fürdő és GD037 előszoba külön forrástárs, kreatív párosítással; az eredeti burkolat, szaniter, üveg és helyiséggeometria megtartva.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original A811 camera/shell, tile/grout, white sanitaryware, fixed shower glass and fixture points visually retained. Integrated basins, rectangular mirrors, taupe flat drawers.",
+      "Entry rock panel is independent GD037 creative companion; bathroom finishes independent GD105 companion. Utility stacked appliance glimpse matched in hall. Bath2 doorway pendant corrected to shared copper fixture.",
+      "Exact dimensions, source texture microdetails, fixture specifications and cost not validated."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_HALL_HERO_NIGHT_v1.png",
+  "sha256": "6fab043672fc2898dd2d40b492d1f53ad7cccaeb655bdb150e942877f47b9569",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_HALL_HERO_v1.png",
+      "sha256": "1873f58e39c90eda683d537119e8b0cd15916f28c2f4e68dd0a217fcffc8b1ec"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_BALATON_UTILITY_HERO_NIGHT_v1.png",
+      "sha256": "feb0085bef0477784f8f9ccb74b99564ff87b021b2627b8325fc98db6c422874"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+      "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+    }
+  ],
+  "prompt_sha256": "7b00c630c0d57c2211011646154087a9e84ceb6eac79039c19dc2e5a4ed08fa0",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+  ],
+  "source_album_ids": [
+    "GD115"
+  ]
+}

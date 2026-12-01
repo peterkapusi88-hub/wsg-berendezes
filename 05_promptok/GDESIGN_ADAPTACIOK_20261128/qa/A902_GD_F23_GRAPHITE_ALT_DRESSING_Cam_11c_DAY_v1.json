@@ -1,0 +1,61 @@
+{
+  "id": "A902_GD_F23_GRAPHITE_ALT_DRESSING_Cam_11c_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "gardróbszoba",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": "M25_BLUE_MASTER",
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_GRAPHITE_ALT_DRESSING_Cam_11c_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Ugyanazon A902 05.1 szobafunkció ablak felőli ellenképe. A bútorzat a főnézethez kapcsolódik; a kamera mögötti berendezés nem kerül át az ablak elé.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 sorozat vizuálisan átnézve; a meglévő kamerák, nyílászárók, padló, fehér mennyezet és szobaszám követése.",
+      "A gyerek-, dolgozó- és gardróbváltozat ugyanazon 05.1 szoba külön választható funkciója; külön eredetű GD032/GD051 forrástársak kreatív adaptációja.",
+      "A gyerekszoba szekrénye a meglévő horizontális osztást tartja a referencia függőleges színmezői helyett; mindkét nézet az adaptált kiosztást követi.",
+      "Generált koncepció: pontos geometria, méretek, bútorilleszkedés, termékek, elektromos kialakítás és költség nem igazolt. Finom textúra- és perspektívaeltérések lehetségesek."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_ALT_DRESSING_Cam_04_DAY_v1.png"
+  ],
+  "function_alternative_group": "A902_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_ALT_DRESSING_Cam_11c_DAY_v1.png",
+  "sha256": "dca6737b98caa7409442fd0328506bae091de30c8129fc6d7aafebed541ac34c",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_Cam_11c_DAY_v2.png",
+      "sha256": "5723a0a566280c5b61a580ea68be59cc38f18f67978f04543d9ce7dbbf9e8af0"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_ALT_DRESSING_Cam_04_DAY_v1.png",
+      "sha256": "a37219d67cd00b0fc26bb559021769b86c714ab474dae56948892ca3c6bcf811"
+    }
+  ],
+  "prompt_sha256": "ce0aca0c57234947590f389344a51ccaa23d8c8f66da9b6c266ba6aa6a654744",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/01_1466890595436861.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/02_1466890602103527.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/03_1466890598770194.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD032/04_1466890605436860.jpg"
+  ],
+  "source_album_ids": [
+    "GD032"
+  ]
+}

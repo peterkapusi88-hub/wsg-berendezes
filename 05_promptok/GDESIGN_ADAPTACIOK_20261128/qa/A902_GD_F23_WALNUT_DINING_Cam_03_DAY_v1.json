@@ -1,0 +1,64 @@
+{
+  "id": "A902_GD_F23_WALNUT_DINING_Cam_03_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "living_kitchen_dining",
+  "function": "konyha",
+  "style_id": "GD_F23_WALNUT_DINING",
+  "style_label": "Dió és fekete korongok",
+  "module_id": null,
+  "camera_id": "Cam_03",
+  "physical_camera": "Cam_03",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_03_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WALNUT_DINING_Cam_03_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD103 konyhaanyagai a meglévő két párhuzamos konyhasorban; az étkező berendezése és a falikép a nappali nézetével egyezik.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 diós sorozat vizuálisan átnézve, a meglévő kamerák, nyílászárók, padló, fehér mennyezet és egyetlen száraz szoba követésével.",
+      "A fő háló és a három alternatív funkció ugyanazon 05.1 szobát használja; GD2023_01, GD033 és GD036 külön projektek, kreatív forrástársak. A gyerekfunkció saját adaptáció a háló és dolgozó mintáiból.",
+      "A Cam_11c ágytengelyét és a Cam_02 esti kilátását javítottuk. A textilek redőiben és finom anyagmintákban nézetek közti eltérés lehetséges.",
+      "Generált koncepció: pontos méretek, bútorilleszkedés, kivitelezés, termékek, elektromos megoldások és költség még nem igazolt."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_12_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_03_DAY_v1.png",
+  "sha256": "d1cb3180560738f1d44245b583dd32496eea53e29e8e7de5a9665c075c64316f",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_03_v1.png",
+      "sha256": "1a32b8028488754e43cf8734d8994858127bdff9863a5dec89b359af6871556a"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_12_DAY_v1.png",
+      "sha256": "7ba6d0235ea37b47b14eab587f81c93d58bfeec653316f6835a9fb045aefcdea"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+      "sha256": "5beb3e7ef942a58211c9bd9efc5f4f2a4a0e886e95683ef5073d8422e718c9ba"
+    }
+  ],
+  "prompt_sha256": "167a3e0530cf9b85ff01d98f77df309b342f958463f7fb4fa17201b89af44101",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+  ],
+  "source_album_ids": [
+    "GD103"
+  ]
+}

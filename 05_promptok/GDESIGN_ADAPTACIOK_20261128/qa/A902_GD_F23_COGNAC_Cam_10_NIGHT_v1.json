@@ -1,0 +1,53 @@
+{
+  "id": "A902_GD_F23_COGNAC_Cam_10_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "06.2",
+  "function": "fürdő",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "Cam_10",
+  "physical_camera": "Cam_10",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_COGNAC_Cam_10_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A családba javasolt GD2023_05 saját fürdőjéből sötét fa és világos breccsa pult. Az eredeti burkolat és zuhanyüveg marad, a mosdó integrált és teljesen a száraz oldalon.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 eredeti kamerák, ablakosztás, padló és fehér mennyezet szemrevételezéssel megőrzött.",
+      "Öt nappali–esti pár összevetve; gyerek/dolgozó/gardrób az egyetlen 05.1 szoba egymást helyettesítő változatai.",
+      "A gyerekszoba fordított ágyiránya és korábbi stílusból átvett dekoráció javítva.",
+      "GD119 + GD2023_06 + GD2023_05 összetartozása javasolt albumfolytatás, nem igazolt projektazonosság; GD105 opcionális forrástárs megőrizve.",
+      "Generatív textil-, bőr- és kőmintarészletek, tükröződések és kilátás finom részletei eltérhetnek; méretek, termékek, villamos megoldások és árak nem igazoltak."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_10_NIGHT_v1.png",
+  "continuity_inputs": [],
+  "sha256": "1a33d25eccf40f46c9bc4c0ea96ebeef6c23f5f1c7468f1583b8aa7637991e19",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+      "sha256": "6cd5a90b3a90d2b1a1998e65c29c2212ebb7a88c53e87885ad6e65836d7830ab"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg",
+      "sha256": "1dda0dd0b65a269e98aed504b69344eecfab7646ecdbe4aa6ae1d973b6d73e56"
+    }
+  ],
+  "prompt_sha256": "3e33774da88bb58e4197fe4fa35de66e3a42212610a686ae4e25ea37d204a5a1",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/03_715338033925458.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "A812_GD_F23_COGNAC_ALT_MASTER_BED2_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "fő háló",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "BED2_HERO",
+  "physical_camera": "BED2_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_COGNAC_ALT_MASTER_BED2_HERO_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION",
+  "adaptation_notes_hu": "Kisebb szoba választható fő háló funkcióval: 05.1 eredeti egyszemélyes, 05.2 eredeti kétszemélyes ágyhely. Konyak bőr, grafit textil, világosszürke vakolat és tükrös bútor a GD2023_05 mintái alapján.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Két kisebb fizikai szoba négy választható funkciója két kamerával; a hálófunkciók mindkét kamerájának nappali–esti párja ellenőrizve.",
+      "05.1 egyszemélyes ágyának eredeti iránya, 05.2 kétszemélyes ágyhelye és jobb oldali ablak megőrizve. Gyerekfunkciónál a médiabútor helyén tanulóasztal.",
+      "Belátszó sarokkádas fürdő és mosóhelyiség anyagai egyeztetve. Hibás dolgozó-kamera és hiányzó gyerekszobai dekoráció javítva.",
+      "Generált koncepció: pontos méret, termék, villamos kialakítás és költség nem igazolt. Mikrotextúrák, dekorációrészletek és tükrözési perspektívák eltérhetnek."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_ALT_MASTER_BED2_HERO_DAY_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_MASTER_HERO_DAY_v1.png"
+  ],
+  "sha256": "e7b4cf85eb44b1e8e4d9e2c1afe9da0949eaaa2e172a0fedab08fad72843cd5e",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+      "sha256": "5b30e8993dd69de22eae913b5fc295e1f1b21144e80c9c4c9c884cda081247d7"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+      "sha256": "fb7d9a4b7e3966bcfca1b5507f41c5c71465c81d724ab12c995b623462a521c2"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg",
+      "sha256": "508aa43ed9d2aced29f7a773b1f59b08c47e523f806750a8d3b7b50f5db2c383"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_COGNAC_MASTER_HERO_DAY_v1.png",
+      "sha256": "780573ed2d31e90a762acabd70323a7da7e4ea396e1e2dd0d3be5189ab6ac7cd"
+    }
+  ],
+  "prompt_sha256": "682fe3a880f0d9fba67fda98e3fef69e9c37c8169efc90fc21874bfa0ac5d92c",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/01_715337963925465.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}

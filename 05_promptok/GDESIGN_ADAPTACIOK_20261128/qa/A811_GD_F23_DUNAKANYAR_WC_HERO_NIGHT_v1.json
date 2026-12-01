@@ -1,0 +1,64 @@
+{
+  "id": "A811_GD_F23_DUNAKANYAR_WC_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "08",
+  "function": "külön WC",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": "M25_LIGHT_SPA",
+  "camera_id": "WC_HERO",
+  "physical_camera": "WC_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_WC_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUNAKANYAR_WC_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_NOT_SAME_PROJECT",
+  "functional_pairing": "GD048_SPA_WITH_DUNAKANYAR_OAK",
+  "adaptation_notes_hu": "Az eredeti helyiség és berendezési helyek megőrzésével. A GD048 külön projektből származó fürdő-forrástárs, a Dunakanyar világos fájával kreatívan párosítva.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Az eredeti kamera, falak, ajtók, burkolat és kötött berendezési helyek szemrevételezéssel megmaradtak.",
+      "A fürdők GD048 kreatív forrástársat használnak, nem ugyanazon eredeti projekt részei.",
+      "A folyosó végén látható géptorony és a háztartási nézet anyagai összevetve.",
+      "Méretek, üveghossz, szerelhetőség, termékárak és végleges költségkeret nem igazolt. A finom textilmintázat generatív eltérés lehet."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_WC_HERO_NIGHT_v1.png",
+  "sha256": "55b98e34a0c3b70f02a503561b2824504408448de490738381e4f8f2b0f68e9a",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_WC_HERO_v1.png",
+      "sha256": "f53b02e2030297fa11e1a4bba486a22f7573ff6d430c89b6c281ee15ea62fe60"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "c31599b853fe107a38077fccae0115f693de61a085a35f6e22529190db069306"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+      "sha256": "24a8af6d871edaca62688dfd202fd7122cefe1267597146ac1977d544bbe0cd7"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+      "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+    }
+  ],
+  "prompt_sha256": "f018f0c8002ccd8a85227e3d6cd31d1ac638c7ed7886e73b00f480b4432252be",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "source_album_ids": [
+    "GD048",
+    "GD107"
+  ]
+}

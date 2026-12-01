@@ -1,0 +1,62 @@
+{
+  "id": "A902_GD_F23_DUNAKANYAR_Cam_04_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "fő háló",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "Cam_04",
+  "physical_camera": "Cam_04",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/02_831574275635166.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/03_831574278968499.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_DUNAKANYAR_Cam_04_DAY_v1.txt",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_DUNAKANYAR_Cam_04_DAY_v1.png",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A forrás világos fa platformágya, szürke textilje és fekete lamellás hátfala a meglévő háló méretéhez igazodik. Az eredeti mennyezet és a tároló helye megmarad.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Camera, original shell and major furnishing footprints visually retained.",
+      "Original window divisions and view retained where visible; exact dimensions and skyline microdetail not validated.",
+      "Matching pale oak, grey linens and black slats across bedroom views; night versions preserve layout."
+    ]
+  },
+  "sha256": "aa0b7ce947f66404c8f4a9593516384f9e3481b6a32822602cc16a45fcade4a8",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+      "sha256": "5c1c2d182e378986508969a2d9b73cff49ed1de12ee30a6e36b08ee8318dda76"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/02_831574275635166.jpg",
+      "sha256": "d1c1f596fc56f687f6a1818dff015a138ce93e54d973e63e62e3f28d86f38f40"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/03_831574278968499.jpg",
+      "sha256": "16ec89c4fe94261352c3b4a3c5c5bc705f54a6ac2a56715442462aa30a5e2ba2"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+      "sha256": "88aa2d08e87720c8e342bbee5a9d7b0390a56754be79d569022830c2acaa21bb"
+    }
+  ],
+  "prompt_sha256": "084e7d0cbb77fe2ca19cc2d7e82242039496feb0ecaaf2e6c88c2fc69c6a46ab",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/02_831574275635166.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/03_831574278968499.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg"
+  ],
+  "source_album_ids": [
+    "GD107"
+  ]
+}

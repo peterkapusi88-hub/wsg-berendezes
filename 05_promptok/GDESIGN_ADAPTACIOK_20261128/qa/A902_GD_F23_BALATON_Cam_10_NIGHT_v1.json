@@ -1,0 +1,59 @@
+{
+  "id": "A902_GD_F23_BALATON_Cam_10_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "06.2",
+  "function": "fürdő",
+  "style_id": "GD_F23_BALATON",
+  "style_label": "Balaton-parti kislakás",
+  "module_id": "M23_ROCK_MASTER",
+  "camera_id": "Cam_10",
+  "physical_camera": "Cam_10",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_BALATON_Cam_10_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_NOT_SAME_PROJECT",
+  "functional_pairing": "GD105_BATH_WITH_BALATON_TAUPE",
+  "adaptation_notes_hu": "A GD105 kőfürdő külön forrástárs. A Balaton taupe fájával és a kötelező integrált mosdóval párosítva; eredeti csempe, zuhany és üveg megmarad.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A kamerák, nyílászárók és alapvető bútorhelyek szemrevételezéssel megmaradtak.",
+      "Az élettér három, a fő háló két nappali–esti párja összevetve.",
+      "A szoba három alternatív funkciója ugyanazon fizikai 05.1 szobában, két nézetből.",
+      "Az A902 fürdő GD105 külön projektből kreatív forrástárs; integrált mosdó a száraz oldalon.",
+      "Finom kárpit- és szőnyegminták, apró dekorációk és kilátásrészletek generatív eltérése lehetséges. Méretek, villamos megvalósíthatóság és költségkeret nem igazolt."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_BALATON_Cam_10_NIGHT_v1.png",
+  "sha256": "049afb4146c0325ed3131bf7e50035699e96f8ae69255968f56b9f26bbb3c292",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+      "sha256": "6cd5a90b3a90d2b1a1998e65c29c2212ebb7a88c53e87885ad6e65836d7830ab"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg",
+      "sha256": "49abcef06086130dc07a8f35fd97776757805b241aea1d0a1fd6d9526265be43"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg",
+      "sha256": "2d9edc0d8bac4a4c73ea5713a20ec41380f2e52c7e3da3b5151070e40610a233"
+    }
+  ],
+  "prompt_sha256": "572c2c788176c55e6b18758f2beabe41c36ba308338da4774b85f31000f57976",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD115/02_777029467756314.jpg"
+  ],
+  "source_album_ids": [
+    "GD105",
+    "GD115"
+  ]
+}

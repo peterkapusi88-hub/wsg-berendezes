@@ -1,0 +1,57 @@
+{
+  "id": "A811_GD_GD24_F01_ALT_STUDY_MASTER_MEDIA_DAY_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "dolgozó",
+  "style_id": "GD_GD24_F01",
+  "module_id": null,
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "function_alternative_group": "A811_05.2–3",
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_02.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_03.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_ALT_STUDY_MASTER_HERO_DAY_v1.png"
+  ],
+  "shared_unchanged_views": [
+    "A811_GD_GD24_F01_MASTER_GARD_HERO_NIGHT_v1"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_ALT_STUDY_MASTER_MEDIA_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A fő háló helyén gyerekszoba, dolgozó vagy gardrób, mindháromhoz két nézet."
+    ]
+  },
+  "style_label": "50 m²-es társasházi lakás",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő A811 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_ALT_STUDY_MASTER_MEDIA_DAY_v1.png",
+  "sha256": "9dd1ec873f777e2c039bb5686a78064f03872a1c0dedbd25f5686347c3c800a0",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_ALT_STUDY_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "dfbfb025cac4ffa51cee3f4080a1e99b2ac2a917ea89c31f6fc067e74e7f05d4"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+      "sha256": "269757aa51a85ac6ba77366ebd03678b641f43dc36de17cf133061c814cd2ad9"
+    }
+  ],
+  "prompt_sha256": "a05f09caf15fe59affcdf2683b1686a203c49b9cd3acc36d2f1f1f714d0bbcba",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_02.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_03.jpg"
+  ],
+  "source_album_ids": [
+    "GD2024_03"
+  ]
+}

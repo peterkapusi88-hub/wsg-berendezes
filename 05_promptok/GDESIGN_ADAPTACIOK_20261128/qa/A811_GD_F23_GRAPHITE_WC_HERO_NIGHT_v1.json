@@ -1,0 +1,64 @@
+{
+  "id": "A811_GD_F23_GRAPHITE_WC_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "08",
+  "function": "külön WC",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": "M25_GRAPHITE_BATH",
+  "camera_id": "WC_HERO",
+  "physical_camera": "WC_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_WC_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_GRAPHITE_WC_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD102 taupe/grafit anyagai az eloterben es mosoterben, GD041 kulon furdoforrastars. Eredeti burkolatok es gepeszeti helyek; integraltszintu mosdo, meglevo fenyhelyek. A811 gepek egymas felett.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A811 entry/hall/stacked utility/WC/bath/shower reviewed. Entry sun patches removed; shower towel reflection corrected and tile grout restored. Original room and fixture boundaries followed.",
+      "Concept only: exact measured geometry, tile joint coordinates, furniture fit, products, electrics and costs not validated. Fine texture/reflection/perspective differences may remain."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_GRAPHITE_WC_HERO_NIGHT_v1.png",
+  "sha256": "b422d123cbb34ba73854cc2c65b764a5e2d12ac60f8425a925607e1e5a4a6df5",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_WC_HERO_v1.png",
+      "sha256": "f53b02e2030297fa11e1a4bba486a22f7573ff6d430c89b6c281ee15ea62fe60"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+      "sha256": "d04d77472229a5a202f84bc903a7282c997363e8307961faa2d82537ff8a7eb5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_GRAPHITE_BATH08_HERO_NIGHT_v1.png",
+      "sha256": "f3fe1877ac9ff10932bb04b23084b0c6c6230ff4c5af36a214a1f37cb22d1104"
+    }
+  ],
+  "prompt_sha256": "791de55b1a9264e8542bc5402f58939c656874e5d386e5cdf2b1313df59cb177",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "source_album_ids": [
+    "GD041"
+  ]
+}

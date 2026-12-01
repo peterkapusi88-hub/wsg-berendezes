@@ -1,0 +1,57 @@
+{
+  "style_id": "GD_F23_WARM_BLACK",
+  "label": "Meleg konyak és fekete konyha",
+  "apartment": "A902",
+  "production_scope": "ONE_APARTMENT_PER_STYLE",
+  "source_album_ids": [
+    "GD112"
+  ],
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "original_identity_verified": false,
+  "creative_companions": [
+    {
+      "module_id": "M23_WALNUT_MASTER",
+      "album_id": "GD2023_01",
+      "same_project": false,
+      "use": "mainbed"
+    },
+    {
+      "module_id": "M25_CHILD_GRAPHITE",
+      "album_id": "GD051",
+      "image_indices": [
+        1,
+        2,
+        3
+      ],
+      "same_project": false,
+      "use": "childroom"
+    },
+    {
+      "module_id": "M25_BRONZE_BATH",
+      "album_id": "GD040",
+      "same_project": false,
+      "use": "bath"
+    },
+    {
+      "module_id": "M25_STUDY",
+      "album_id": "GD036",
+      "same_project": false,
+      "use": "study"
+    },
+    {
+      "module_id": "M25_BRONZE_WARDROBE",
+      "album_id": "GD043",
+      "same_project": false,
+      "use": "dressing"
+    }
+  ],
+  "appearance_hu": [
+    "Szürke szövött kanapé vékony fekete lábbal, két taupe kerek asztal, konyakbőr székek.",
+    "Fekete konyha, sötét foltos kő, taupe fa tárolók és bronzos részletek.",
+    "Fekete csöves és vékony vonalfények a meglévő kiállásokra adaptálva."
+  ],
+  "creative_extension_hu": "A TV-fal nincs egyértelműen bemutatva a forrásban: a GD112 előtéri taupe fa, finom vízszintes bordázat és bronzkonzol felületeinek kreatív továbbtervezése.",
+  "geometry_rule": "ExactA902shell/cameras/WOODfloor/WHITE2.9mceiling/realview. No sourcestaircase/newisland/trees/fireplace/windows/track/cylindersatnewpoints. OriginalU-sofabothreturns.",
+  "lighting": "Living and mainbed allcamerasDAYNIGHT; existingpoints/furnitureLED2200–2700K only.",
+  "budget": "A90218M+2Mreserve;notcostvalidated."
+}

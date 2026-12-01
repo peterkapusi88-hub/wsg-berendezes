@@ -1,0 +1,49 @@
+{
+  "id": "A811_GD_GD24_F01_MASTER_MEDIA_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "fő háló",
+  "style_id": "GD_GD24_F01",
+  "module_id": null,
+  "camera_id": "MASTER_MEDIA_DAY",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_06.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_MASTER_MEDIA_DAY_v2.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_MASTER_MEDIA_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Az 50 m²-es forráscsaládból készült A811 öt nappali–esti párja. A háló textilje és sötét hátfala a folytatásalbum alapján."
+    ]
+  },
+  "style_label": "50 m²-es társasházi lakás",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő helyiség és kamera megtartásával.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_MASTER_MEDIA_NIGHT_v1.png",
+  "sha256": "131743b442b710423daa2735bf77ed9bbd0885c6d56f37169bd3ae3553f34922",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_MASTER_MEDIA_DAY_v2.png",
+      "sha256": "6b433615e3848be7b8b2b84589af867577bfdef3073d83ce3b76c53b88fa86ce"
+    }
+  ],
+  "prompt_sha256": "dd09f86ed2677752fb91291889a074ef328e821f6ae9b84250e157edb6cfe84b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_06.jpg"
+  ],
+  "source_album_ids": [
+    "GD2024_03"
+  ]
+}

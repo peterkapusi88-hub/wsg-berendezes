@@ -1,0 +1,53 @@
+{
+  "id": "A902_GD_F23_COGNAC_Cam_12_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "living_kitchen_dining",
+  "function": "konyha / étkező",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "Cam_12",
+  "physical_camera": "Cam_12",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_12_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_COGNAC_Cam_12_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A GD119 fekete konyhája, világos breccsa munkalapja és négy konyakbőr széke a meglévő konyha–étkezőben; a GD2023_06 nappalijával összehangolva.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 eredeti kamerák, ablakosztás, padló és fehér mennyezet szemrevételezéssel megőrzött.",
+      "Öt nappali–esti pár összevetve; gyerek/dolgozó/gardrób az egyetlen 05.1 szoba egymást helyettesítő változatai.",
+      "A gyerekszoba fordított ágyiránya és korábbi stílusból átvett dekoráció javítva.",
+      "GD119 + GD2023_06 + GD2023_05 összetartozása javasolt albumfolytatás, nem igazolt projektazonosság; GD105 opcionális forrástárs megőrizve.",
+      "Generatív textil-, bőr- és kőmintarészletek, tükröződések és kilátás finom részletei eltérhetnek; méretek, termékek, villamos megoldások és árak nem igazoltak."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_02_DAY_v2.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_12_NIGHT_v1.png",
+  "sha256": "55fa8cb8b827300facd8d2c93f9d7282aa6a68f81bdaf50c8aaad4d54b42eb24",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_12_DAY_v1.png",
+      "sha256": "5068c40999bc9d2533a80277f9ab4483c30e4005b7e820ea7ac9ca4c61a84a9e"
+    }
+  ],
+  "prompt_sha256": "fa9191cc418ad5e99f9c086490ea258d89c6e44cfb37024abf4e98aa65321d30",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/01_700818545377407.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg"
+  ],
+  "source_album_ids": [
+    "GD119"
+  ]
+}

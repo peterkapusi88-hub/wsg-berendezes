@@ -1,0 +1,60 @@
+{
+  "id": "A811_GD_F23_ZOD_ALT_STUDY_MASTER_MEDIA_DAY_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "dolgozó",
+  "style_id": "GD_F23_ZOD",
+  "module_id": "GD110_CREATIVE_STUDY",
+  "source_relationship": "CONFIRMED_SAME_PROJECT_ZOD_SERIES",
+  "functional_pairing": "CREATIVE_FUNCTION_ADAPTATION_SAME_PROJECT_MATERIALS",
+  "function_alternative_group": "A811_05.2–3",
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.png"
+  ],
+  "shared_unchanged_views": [
+    "A811_GD_F23_ZOD_MASTER_GARD_HERO_NIGHT_v1"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_ZOD_ALT_STUDY_MASTER_MEDIA_DAY_v1.txt",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_MEDIA_DAY_v1.png",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Fixed shell/camera/real windowview compared to baseline. Child bed orientation correction checked. Opposite views reviewed for furniture and function.",
+      "MASTER_GARD_HERO reused unchanged: no visible furniture from altered mainroom. Fine child roof joinery/reflections/material patterns and measured clearance still need construction validation."
+    ]
+  },
+  "checkpoint": null,
+  "sha256": "b8ebfa4a2ae91159457fcdad0e7e13840c57270fca0a83d9f1b8da9ab722d671",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "cadf43c2d2c6232f21419b549d14df86e4297786e2b0f227011eeb090829fe75"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg",
+      "sha256": "f30e26870e0922dbc0dc337ae4970efe64a99bf0a0e562cedb16b02e78c75099"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+      "sha256": "ea27975758aac18374552eb985e144e2b955c42f0ec59b99a918e1fc5ddd936a"
+    }
+  ],
+  "prompt_sha256": "e1eb817e2ccb0f19ebbda3e0838dcb45fe86876160b3e7598e2e2a3b30b74c88",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD110/06_804587855000475.jpg"
+  ],
+  "source_album_ids": [
+    "GD110"
+  ]
+}

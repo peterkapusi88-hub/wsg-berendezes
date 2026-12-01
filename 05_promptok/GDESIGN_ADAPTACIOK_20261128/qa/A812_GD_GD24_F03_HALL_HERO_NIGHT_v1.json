@@ -1,0 +1,52 @@
+{
+  "id": "A812_GD_GD24_F03_HALL_HERO_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "07",
+  "function": "közlekedő",
+  "style_id": "GD_GD24_F03",
+  "style_label": "Slender",
+  "module_id": null,
+  "camera_id": "HALL_HERO",
+  "physical_camera": "HALL_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_04.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_HALL_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Slender a meglévő A812 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Fürdők, előszoba, közlekedő és mosóhelyiség. Egyező zuhanyfej a két kamerából."
+    ]
+  },
+  "connected_glimpse_check": "BATH2_VANITY_FINISH_MATCHED",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ENTRY_HERO_NIGHT_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_HALL_HERO_NIGHT_v1.png",
+  "sha256": "ee68a6dd9916ddd30ea7aaad4178f8a406a1835a146fddd9d352bb9325c346a7",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_HALL_HERO_NIGHT_v1.png",
+      "sha256": "26c4f4b5d3ed2ef82f6ae3bfab9be96170a9019cfb1c1be721db6819cb991974"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ENTRY_HERO_NIGHT_v1.png",
+      "sha256": "d14a248b843789644bdd47f4959f3abab2fa06bbb99911a89c55d9d495dbe69f"
+    }
+  ],
+  "prompt_sha256": "d0e9e59facc32374ac3dffc7e059f2591f0a40e7f9f6732447b04de6204d5e0e",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_04.jpg"
+  ],
+  "source_album_ids": [
+    "GD064"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "A811_GD_F23_DUBAI_MASTER_MEDIA_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "05.2–3",
+  "function": "fő háló",
+  "style_id": "GD_F23_DUBAI",
+  "module_id": "M23_WALNUT_MASTER",
+  "camera_id": "MASTER_MEDIA_DAY",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_MASTER_MEDIA_DAY_v2.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUBAI_MASTER_MEDIA_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A javított két hálónézet és esti párjuk összevetve. A kő erezete és a tükröződések látványtervi közelítések. A gardrób eredeti szélessége és végfala a referenciaképpel összevetve."
+    ]
+  },
+  "style_label": "Dubai – bézs, arany és márvány",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Dubai – bézs, arany és márvány a meglévő helyiség és kamera megtartásával.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_MASTER_MEDIA_NIGHT_v1.png",
+  "sha256": "2d1cc7e35e3fe3b7765a4283ff1749dadac30f25112cc21ccfa98e7582d6aa05",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_MASTER_MEDIA_DAY_v2.png",
+      "sha256": "38c5cd745ce04564f666ccab7f8003d20ef9c38f0a9775e57fb1a47d3ef61d98"
+    }
+  ],
+  "prompt_sha256": "68b7c5e5307ce4bd35ff1d651f903d3412bb09669375cd75c8d345528e7c6384",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/01_889787023147224.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/02_889787116480548.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/03_889787006480559.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/04_889787109813882.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_01/05_889787013147225.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_01"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "style_id": "GD_F23_ZOD",
+  "status": "BASELINE_AND_REQUESTED_DRY_ROOM_ALTERNATIVES_COMPLETE_CONCEPT_REVIEW_ONLY",
+  "current_images": 100,
+  "apartment_counts": {
+    "A902": 17,
+    "A812": 49,
+    "A811": 34
+  },
+  "lighting_pairs": 21,
+  "rejected_attempts": 24,
+  "coverage": [
+    {
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "roles": [
+        "dolgozó",
+        "fő háló / gardrób",
+        "gardróbszoba",
+        "gyerekszoba"
+      ],
+      "images": 10
+    },
+    {
+      "apartment": "A812",
+      "physical_room": "05.1",
+      "roles": [
+        "dolgozó",
+        "fő háló – egyszemélyes",
+        "gardróbszoba",
+        "gyerekszoba"
+      ],
+      "images": 10
+    },
+    {
+      "apartment": "A812",
+      "physical_room": "05.2",
+      "roles": [
+        "dolgozó",
+        "fő háló",
+        "gardróbszoba",
+        "gyerekszoba"
+      ],
+      "images": 10
+    },
+    {
+      "apartment": "A812",
+      "physical_room": "05.3",
+      "roles": [
+        "dolgozó",
+        "fő háló",
+        "gardróbszoba",
+        "gyerekszoba"
+      ],
+      "images": 10
+    },
+    {
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "roles": [
+        "dolgozó",
+        "fő háló",
+        "gardróbszoba",
+        "gyerekszoba"
+      ],
+      "images": 10
+    },
+    {
+      "apartment": "A811",
+      "physical_room": "05.2–3",
+      "roles": [
+        "dolgozó",
+        "fő háló",
+        "gardróbszoba",
+        "gyerekszoba"
+      ],
+      "images": 10
+    }
+  ],
+  "shared_view_rule": "A811 MASTER_GARD_HERO unchanged across 05.2–3 roles. A812 connected utility and dressing views separately updated.",
+  "geometry": "CONCEPT_NOT_VALIDATED",
+  "owner_approved": false,
+  "remaining": "Owner decisions, measured geometry/circulation, exact product/electrical/cost checks. 38 other residential styles and separately applicable modules remain."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v2",
+  "apartment": "A812",
+  "physical_room": "07",
+  "function": "közlekedő",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "HALL_HERO",
+  "physical_camera": "HALL_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Az eredeti folyosó és ajtósor marad; a tükör az előszoba világos fa bútorát, a távoli átlátás a sötét bordázott fürdőbútort követi.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original camera/shell, doors and fixed fixtures visually preserved.",
+      "Final bathroom vanity finish propagated into BED1 and far HALL glimpses; entrance material reflection corrected.",
+      "Bathrooms retain original tile/grout and fixtures; integrated basin and dry-side vanity retained.",
+      "Bath source GD048 is a creative companion, not the original Dunakanyar project.",
+      "Fine decor/reflections, exact cabinet clearances, shower-glass measurement, electrical/product specification and budget remain unvalidated."
+    ]
+  },
+  "connected_glimpse_check": "BATH2_VANITY_FINISH_MATCHED",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "07",
+      "function": "közlekedő",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "HALL_HERO",
+      "physical_camera": "HALL_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_HALL_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Az eredeti folyosó és ajtósor marad; a tükör az előszoba világos fa bútorát, a távoli átlátás a sötét bordázott fürdőbútort követi.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v1.png",
+      "connected_glimpse_check": "BATH2_VANITY_FINISH_MATCHED",
+      "sha256": "7e3160259b53d001ec3fe6bb4a254472eba3d5584ec0558904ed3f6777b2f63f",
+      "failure": "Reflected lower-console front retained old stone finish and old decor instead of current pale-oak entrance furniture."
+    }
+  ],
+  "sha256": "4a05d1387613e3a93d08f3426a5b0ebe6bbd8d4cead64cc210412bdfbda58d24",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_HALL_HERO_NIGHT_v1.png",
+      "sha256": "7e3160259b53d001ec3fe6bb4a254472eba3d5584ec0558904ed3f6777b2f63f"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_DUNAKANYAR_ENTRY_HERO_NIGHT_v1.png",
+      "sha256": "a844618ae6ce32d7062f93f8bbfb76bdbaef87a29b248fc7b73dd52daf6bcd31"
+    }
+  ],
+  "prompt_sha256": "d92dfb45291be8c4a885c54518d5f51d59acc121557a04ca143bd469273b9016",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD107/04_831574298968497.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD048/02_1314951363964119.jpg"
+  ],
+  "source_album_ids": [
+    "GD048",
+    "GD107",
+    "GD2023_02"
+  ]
+}

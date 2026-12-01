@@ -1,0 +1,56 @@
+{
+  "id": "A902_GD_F23_GRAPHITE_Cam_02_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "living_kitchen_dining",
+  "function": "nappali",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": null,
+  "camera_id": "Cam_02",
+  "physical_camera": "Cam_02",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/01_879099054216021.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/02_879099050882688.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/03_879099047549355.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/04_879099170882676.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/05_879099167549343.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_02_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_GRAPHITE_Cam_02_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Önálló GD102 nappalialbum: grafit kanapé, taupe panel, bronzos vitrin és gyűrűs lámpa az eredeti A902 bútorhelyeken. A forrás puffjai helyett a konyak hangsúlyt párna adja, szabad közlekedéssel.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 sorozat vizuálisan átnézve; a meglévő kamerák, nyílászárók, padló, fehér mennyezet és szobaszám követése.",
+      "A gyerek-, dolgozó- és gardróbváltozat ugyanazon 05.1 szoba külön választható funkciója; külön eredetű GD032/GD051 forrástársak kreatív adaptációja.",
+      "A gyerekszoba szekrénye a meglévő horizontális osztást tartja a referencia függőleges színmezői helyett; mindkét nézet az adaptált kiosztást követi.",
+      "Generált koncepció: pontos geometria, méretek, bútorilleszkedés, termékek, elektromos kialakítás és költség nem igazolt. Finom textúra- és perspektívaeltérések lehetségesek."
+    ]
+  },
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_Cam_02_NIGHT_v1.png",
+  "sha256": "7f65342ae13c3e2c50bad7382406015cf1b37bea107f53fa282841153bfdb76e",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_Cam_02_DAY_v1.png",
+      "sha256": "d68f1a6c01fd12638ab8e972426e3e374903b2688bab7afc416ed25bdcbf3ff2"
+    }
+  ],
+  "prompt_sha256": "ff15198f4d944ed0b338fc848049a5978f953e371bff018bf5b89990ca630e6e",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/01_879099054216021.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/02_879099050882688.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/03_879099047549355.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/04_879099170882676.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD102/05_879099167549343.jpg"
+  ],
+  "source_album_ids": [
+    "GD102"
+  ]
+}

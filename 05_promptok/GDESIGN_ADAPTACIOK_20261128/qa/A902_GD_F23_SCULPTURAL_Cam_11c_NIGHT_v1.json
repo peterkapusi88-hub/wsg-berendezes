@@ -1,0 +1,53 @@
+{
+  "id": "A902_GD_F23_SCULPTURAL_Cam_11c_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "fő háló",
+  "style_id": "GD_F23_SCULPTURAL",
+  "style_label": "Törtfehér szoborszerű nappali",
+  "module_id": "M25_SAND_MASTER",
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_SCULPTURAL_Cam_11c_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Az A902 rögzített kamerája, a már elkészült nézet bútorai és anyagai. GD104 nappali/konyha és külön GD042 hálóforrástárs; a szövött vonalas képfelület is GD042 kreatív átvétele; a konyha két párhuzamos sora és a valódi nyílásrend megmarad.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "notes_hu": "Eredeti kamerával és nyílásrenddel összevetve; nappali–esti berendezés egyezik. Cam12 kanapékontúr a harmadik próbában visszaállítva; konyha és étkező tárgyai egyeztetve. Méretezett geometriai és tulajdonosi jóváhagyás függőben."
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_04_DAY_v2.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_11c_NIGHT_v1.png",
+  "sha256": "5185d697614e3169219637bdcb5dae4dff254a904ac95b710d34b60298accf30",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_SCULPTURAL_Cam_11c_DAY_v1.png",
+      "sha256": "cd2739848382c2cd21664ea487c77d12541d0abcdca90c5e09e573856425983a"
+    }
+  ],
+  "prompt_sha256": "e8394ea20f4c65e6afc9d0c09d30edceba84dd5071df0185166c858ac2988dcd",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/01_1368662748592980.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/02_1368662741926314.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/03_1368662738592981.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/04_1368662735259648.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD042/05_1368662745259647.jpg"
+  ],
+  "source_album_ids": [
+    "GD042"
+  ]
+}

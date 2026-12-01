@@ -1,0 +1,87 @@
+{
+  "id": "A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v2",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "gyerekszoba",
+  "style_id": "GD_F23_DUBAI",
+  "module_id": "M25_CHILD_POWDER",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "continuity_inputs": [],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A 05.1 szoba gyerekszobai és alternatív főhálós változata külön szerepel. A háló mindkét esti párjának berendezése és a javított gyerekágy helyzete összevetve."
+    ]
+  },
+  "style_label": "Dubai – bézs, arany és márvány",
+  "adaptation_notes_hu": "Kreatív forrástárs az A811 lakáshoz. A kamera és a meglévő szerkezetek az A811 lakásból származnak.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F23_DUBAI",
+      "module_id": "M25_CHILD_POWDER",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "continuity_inputs": [],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v1.png",
+      "style_label": "Dubai – bézs, arany és márvány",
+      "adaptation_notes_hu": "Kreatív forrástárs az A811 lakáshoz. A kamera és a meglévő szerkezetek az A811 lakásból származnak.",
+      "sha256": "e88321ffed8d962a823ff21b054d795ab469d4715d973baf6efa153b19c3af78",
+      "failure": "A médiafal csak az ellenkező nézetben látható. Az ágy hosszanti tengelyének helyreállítása."
+    }
+  ],
+  "sha256": "0f3fe4a60e63e51fe6c670af650030890c0c7b2b4d6512c120a698f490ff8db9",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_BED1_HERO_NIGHT_v1.png",
+      "sha256": "e88321ffed8d962a823ff21b054d795ab469d4715d973baf6efa153b19c3af78"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_ZOD_BED1_HERO_NIGHT_v1.png",
+      "sha256": "fbe84add45eb6a745597ad0d5ca7a97411a80e8b8349b481e4e9cd75965ee043"
+    }
+  ],
+  "prompt_sha256": "66f11c0efd5252101ede6acecaf0f22469c78b176a821e75b48cde6e1f01057c",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/04_1303076915151564.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/05_1303076901818232.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/06_1303077018484887.jpg"
+  ],
+  "source_album_ids": [
+    "GD051"
+  ]
+}

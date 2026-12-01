@@ -1,0 +1,59 @@
+{
+  "id": "A902_GD_F23_COGNAC_Cam_11c_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "fő háló",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_COGNAC_Cam_11c_DAY_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Az egyetlen A902-háló ellenirányú nézete, ugyanazzal a tükrös szekrénnyel, konyak ággyal és valós városi kilátással.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 eredeti kamerák, ablakosztás, padló és fehér mennyezet szemrevételezéssel megőrzött.",
+      "Öt nappali–esti pár összevetve; gyerek/dolgozó/gardrób az egyetlen 05.1 szoba egymást helyettesítő változatai.",
+      "A gyerekszoba fordított ágyiránya és korábbi stílusból átvett dekoráció javítva.",
+      "GD119 + GD2023_06 + GD2023_05 összetartozása javasolt albumfolytatás, nem igazolt projektazonosság; GD105 opcionális forrástárs megőrizve.",
+      "Generatív textil-, bőr- és kőmintarészletek, tükröződések és kilátás finom részletei eltérhetnek; méretek, termékek, villamos megoldások és árak nem igazoltak."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_04_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_11c_DAY_v1.png",
+  "sha256": "be9c27586eb4299d880c7cba674dbf5b3e76e364aa0349f241dd957b2741bbea",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "sha256": "04e626cef893663e7d0fa1fa4ec892fa0f2ee62c3e697531d26b917e577f9d8d"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_COGNAC_Cam_04_DAY_v1.png",
+      "sha256": "410521b934aa0e66e61291a3db2a4598deab1e775d3b1d362c7452e2bb044df5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg",
+      "sha256": "508aa43ed9d2aced29f7a773b1f59b08c47e523f806750a8d3b7b50f5db2c383"
+    }
+  ],
+  "prompt_sha256": "edf1c18ff320734adf511b2ad8726022cdeb0ceff31881e400abd8606e0e4da6",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_05/02_715337950592133.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_05"
+  ]
+}

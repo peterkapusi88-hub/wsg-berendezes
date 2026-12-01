@@ -1,0 +1,50 @@
+{
+  "id": "A902_GD_GD24_F02_ALT_DRESSING_Cam_04_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "gardróbszoba",
+  "style_id": "GD_GD24_F02",
+  "style_label": "Calm / Marbella penthouse",
+  "module_id": null,
+  "camera_id": "Cam_04",
+  "physical_camera": "Cam_04",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_04.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_04_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_GD24_F02_ALT_DRESSING_Cam_04_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Calm / Marbella penthouse a meglévő A902 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A Calm / Marbella A902 teljes. 17 kép, öt nappali–esti pár és három alternatív szobafunkció."
+    ]
+  },
+  "continuity_inputs": [],
+  "function_alternative_group": "A902_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_GD24_F02_ALT_DRESSING_Cam_04_DAY_v1.png",
+  "sha256": "3b374ce30dd5f1ce352f9130ac384b6fd43d550995cc48a62da7c3448a6697ba",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_ALT_DRESSING_Cam_04_DAY_v1.png",
+      "sha256": "835fc4888e5172e51e105875b975c5efacf3952e1dad6b7189fe72a7eb34a55d"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_04.jpg",
+      "sha256": "7dd5d9572fb7142142c21af1efe0a3334a9257cab8644eed2df00cf2ab1d9a8d"
+    }
+  ],
+  "prompt_sha256": "2206ae7796230eb5476aec337bedcd3701376d4d086c7e4e8469c7b3a8fb5446",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_04.jpg"
+  ],
+  "source_album_ids": [
+    "GD061"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v2",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "gyerekszoba",
+  "style_id": "GD_F25_COMPACT",
+  "style_label": "Kompakt dió–szürke lakás",
+  "module_id": "M25_CHILD_GRAPHITE",
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Kompakt dió–szürke lakás a meglévő A902 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A902 kompakt dió–szürke teljes, 17 kép, öt nappali–esti pár. A gyerek-, dolgozó- és gardróbfunkció két nézete és a fürdő elkészült. A játékvonatot a két gyerekszobaképen egyeztettem."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_ALT_CHILD_Cam_04_DAY_v1.png"
+  ],
+  "function_alternative_group": "A902_05.1",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_F25_COMPACT",
+      "style_label": "Kompakt dió–szürke lakás",
+      "module_id": "M25_CHILD_GRAPHITE",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Kompakt dió–szürke lakás a meglévő A902 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_ALT_CHILD_Cam_04_DAY_v1.png"
+      ],
+      "function_alternative_group": "A902_05.1",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v1.png",
+      "sha256": "14d52b17641ca98a62c9675b7dc024c9d3c48619a6d6d4118a7ccd855871c578",
+      "failure": "A gyerekszoba mindkét képén ugyanaz a natúr fa játékvonat szerepel."
+    }
+  ],
+  "sha256": "49d17528af9f62c1eb176ec1b7e7943c827b9453b81000e181cfed3a37888272",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F25_COMPACT_ALT_CHILD_Cam_11c_DAY_v1.png",
+      "sha256": "14d52b17641ca98a62c9675b7dc024c9d3c48619a6d6d4118a7ccd855871c578"
+    }
+  ],
+  "prompt_sha256": "f9901a1559c836291121c8866365c3d4705e7e1ea7b9296a960bbaabba88c486",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "source_album_ids": [
+    "GD051"
+  ]
+}

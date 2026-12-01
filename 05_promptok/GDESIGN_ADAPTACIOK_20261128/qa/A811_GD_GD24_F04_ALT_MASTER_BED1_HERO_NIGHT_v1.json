@@ -1,0 +1,52 @@
+{
+  "id": "A811_GD_GD24_F04_ALT_MASTER_BED1_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "fő háló",
+  "style_id": "GD_GD24_F04",
+  "module_id": null,
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "function_alternative_group": "A811_05.1",
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD083/GD083_02.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD083/GD083_05.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD083/GD083_01.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_ALT_MASTER_BED1_HERO_DAY_v1.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F04_ALT_MASTER_BED1_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A kisebb háló esti párjai és gardróbja, illetve a főszoba gyermekváltozata."
+    ]
+  },
+  "style_label": "Proud",
+  "adaptation_notes_hu": "Proud a meglévő helyiség és kamera megtartásával.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_ALT_MASTER_BED1_HERO_NIGHT_v1.png",
+  "sha256": "78a21e8647830bc7e4a46f0dbdca84780502c78a2d75458a4126b40fd04f820a",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F04_ALT_MASTER_BED1_HERO_DAY_v1.png",
+      "sha256": "4adca79d958996a986b60201224f07517ff72f91b4f126923115740ecc226419"
+    }
+  ],
+  "prompt_sha256": "6817ae09b79d474b2ec5444b6ea242edf47798752229ea10b4ab141c7f2b3cc6",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD083/GD083_02.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD083/GD083_05.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD083/GD083_01.jpg"
+  ],
+  "source_album_ids": [
+    "GD083"
+  ]
+}

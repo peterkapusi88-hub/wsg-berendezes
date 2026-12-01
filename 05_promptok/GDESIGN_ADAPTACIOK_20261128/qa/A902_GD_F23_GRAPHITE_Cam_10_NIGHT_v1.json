@@ -1,0 +1,62 @@
+{
+  "id": "A902_GD_F23_GRAPHITE_Cam_10_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "06.2",
+  "function": "fürdő",
+  "style_id": "GD_F23_GRAPHITE",
+  "style_label": "Grafit és konyak",
+  "module_id": "M25_GRAPHITE_BATH",
+  "camera_id": "Cam_10",
+  "physical_camera": "Cam_10",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_GRAPHITE_Cam_10_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD041 külön fürdőforrástárs: grafit integrált kőmedence és sötét fa. A meglévő csempe, mozaik és fix zuhanyüveg marad; szabadon álló kád vagy új függeszték nem kerül át.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 sorozat vizuálisan átnézve; a meglévő kamerák, nyílászárók, padló, fehér mennyezet és szobaszám követése.",
+      "A gyerek-, dolgozó- és gardróbváltozat ugyanazon 05.1 szoba külön választható funkciója; külön eredetű GD032/GD051 forrástársak kreatív adaptációja.",
+      "A gyerekszoba szekrénye a meglévő horizontális osztást tartja a referencia függőleges színmezői helyett; mindkét nézet az adaptált kiosztást követi.",
+      "Generált koncepció: pontos geometria, méretek, bútorilleszkedés, termékek, elektromos kialakítás és költség nem igazolt. Finom textúra- és perspektívaeltérések lehetségesek."
+    ]
+  },
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_GRAPHITE_Cam_10_NIGHT_v1.png",
+  "sha256": "4395e1979053859a9edc0c4948fe01e49033eefd39a3d941942426b7e0f81db3",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_10_v1.png",
+      "sha256": "6cd5a90b3a90d2b1a1998e65c29c2212ebb7a88c53e87885ad6e65836d7830ab"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+      "sha256": "d04d77472229a5a202f84bc903a7282c997363e8307961faa2d82537ff8a7eb5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg",
+      "sha256": "189b4d9762f78c270425052fe0fa4a99ba6c443c011cdb10674ece98b0274dad"
+    }
+  ],
+  "prompt_sha256": "b332dfffc6cb2685069e046b9899c370fe8df9cbf7c60034a6396f09432b2eec",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "source_album_ids": [
+    "GD041"
+  ]
+}

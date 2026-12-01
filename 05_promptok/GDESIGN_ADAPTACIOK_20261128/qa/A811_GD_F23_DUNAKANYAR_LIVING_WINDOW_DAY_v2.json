@@ -1,0 +1,82 @@
+{
+  "id": "A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v2",
+  "apartment": "A811",
+  "physical_room": "03-04",
+  "function": "nappali–étkező",
+  "style_id": "GD_F23_DUNAKANYAR",
+  "style_label": "Dunakanyar",
+  "module_id": null,
+  "camera_id": "LIVING_WINDOW",
+  "physical_camera": "LIVING_WINDOW",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v2.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "VERIFIED_SAME_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A Dunakanyar szürke ülőbútora, világos fája és fekete lamellái az A811 már javított bútorhelyeire kerülnek. Az eredeti mennyezet, ablakok és kilátás marad.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "Original camera/shell, glazing and corrected sofa placement visually retained; no second 350mm move.",
+      "Same pale oak/black-fluted cabinetry, paired hourglass tables, grey bolster seating and four-chair dining concept across three cameras.",
+      "Three DAY/NIGHT pairs retain fixture positions; actual skyline major forms preserved, micro-details not validated.",
+      "Texture-only correction reduced inherited ornamental upholstery but residual fine motifs remain on some fabric areas; not exact product/material match.",
+      "Small decor, reflections, exact cabinet/sofa dimensions, clearance and costs require measured/product validation."
+    ]
+  },
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v1",
+      "apartment": "A811",
+      "physical_room": "03-04",
+      "function": "nappali–étkező",
+      "style_id": "GD_F23_DUNAKANYAR",
+      "style_label": "Dunakanyar",
+      "module_id": null,
+      "camera_id": "LIVING_WINDOW",
+      "physical_camera": "LIVING_WINDOW",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_LIVING_WINDOW_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_SAME_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "A Dunakanyar szürke ülőbútora, világos fája és fekete lamellái az A811 már javított bútorhelyeire kerülnek. Az eredeti mennyezet, ablakok és kilátás marad.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v1.png",
+      "sha256": "1419ed209e5ddc23580cd1f21bc8e08ad55ee6f54fca013d4ca09001e7bed14e",
+      "failure": "Inherited ornamental upholstery in reverse view inconsistent with plain Dunakanyar source; texture-only correction."
+    }
+  ],
+  "sha256": "4cec0312d0dad83db854cd26f058c6d5a474173f292c7bc990006126d277dc39",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUNAKANYAR_LIVING_WINDOW_DAY_v1.png",
+      "sha256": "1419ed209e5ddc23580cd1f21bc8e08ad55ee6f54fca013d4ca09001e7bed14e"
+    }
+  ],
+  "prompt_sha256": "d7a5ddc98ddca73c29ad2198be87a63a547b2372e3b3b7d63fcb422eca628318",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/02_823019086490685.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_02/03_823019129824014.jpg"
+  ],
+  "source_album_ids": [
+    "GD2023_02"
+  ]
+}

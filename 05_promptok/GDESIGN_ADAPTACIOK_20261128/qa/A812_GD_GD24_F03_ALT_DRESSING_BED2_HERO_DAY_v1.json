@@ -1,0 +1,50 @@
+{
+  "id": "A812_GD_GD24_F03_ALT_DRESSING_BED2_HERO_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.2",
+  "function": "gardróbszoba",
+  "style_id": "GD_GD24_F03",
+  "style_label": "Slender",
+  "module_id": null,
+  "camera_id": "BED2_HERO",
+  "physical_camera": "BED2_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_01.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BED2_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_ALT_DRESSING_BED2_HERO_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Slender a meglévő A812 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A második kis szoba három alternatív funkciója, a közlekedőből látható mosógépekkel."
+    ]
+  },
+  "function_alternative_group": "A812_05.2",
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+  "sha256": "2954c69f975ccedac2a9fcdbc0318a1329c84fa6931397c5075c13cf98312ca8",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_ALT_DRESSING_BED2_HERO_DAY_v1.png",
+      "sha256": "5a7941760cd05018c3c23adab4dc536491b9913d3ac3b10df1d272f0c38b3ec8"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_01.jpg",
+      "sha256": "97c70053ea2f93aa3ec93271183d0b5b6d0be4e216a14ef7477b7a6cf6564706"
+    }
+  ],
+  "prompt_sha256": "a273ec466dd03f9b0368073fc8db77ebeb3d3ed0a6017fc9f61759b8fd02719e",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD062/GD062_01.jpg"
+  ],
+  "source_album_ids": [
+    "GD062"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "A811_GD_F23_COGNAC_HALL_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "07",
+  "function": "közlekedő",
+  "style_id": "GD_F23_COGNAC",
+  "style_label": "Konyak és grafit",
+  "module_id": null,
+  "camera_id": "HALL_HERO",
+  "physical_camera": "HALL_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_HALL_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_F23_COGNAC_HALL_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "PROPOSED_CAPTION_SEQUENCE",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A Konyak és grafit saját előtér-, konyha- és fürdőforrásainak adaptációja az A811 meglévő helyiségeibe; forráskapcsolat javasolt, az eredeti alaprajz és burkolat megőrzésével.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A811 kiszolgáló helyiségek összevetve: eredeti tároló- és gépelrendezés, szaniterek, burkolatok, zuhanyüveg és ajtónyílások megtartva a koncepcióban.",
+      "Kádas fürdő felső szekrényének anyaga javítva; az ajtóban belátszó étkező és mosógéptorony a teljes sorral összehangolva.",
+      "Generált koncepció: pontos méretek, termékek, költség és elektromos kialakítás nem igazolt; finom textúra- és tükrözési eltérések lehetségesek."
+    ]
+  },
+  "function_alternative_group": "A811_05.2–3",
+  "shared_across_room_roles": true,
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_HALL_HERO_NIGHT_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_UTILITY_HERO_NIGHT_v1.png"
+  ],
+  "sha256": "10140f80a08ba820607f81072785ff1034f1016b446ade81a11ae6088c24e7aa",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_HALL_HERO_v1.png",
+      "sha256": "1873f58e39c90eda683d537119e8b0cd15916f28c2f4e68dd0a217fcffc8b1ec"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_COGNAC_UTILITY_HERO_NIGHT_v1.png",
+      "sha256": "89ede138b9ea1b98c119e88926ae4f64e9353191dc359060e137a6fd40e276e5"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+      "sha256": "dcbebf212caf0579dd5ca0f03a65c2c1e5f63e08dc39b120114145a3dc204b31"
+    }
+  ],
+  "prompt_sha256": "cd9188b2e5e35158a5b070b6e752e7348866dff30668ea6047baf02dc5bb1746",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2023_06/04_709418871184041.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD119/04_700818752044053.jpg"
+  ],
+  "source_album_ids": [
+    "GD119",
+    "GD2023_06"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v2",
+  "apartment": "A812",
+  "physical_room": "06.2",
+  "function": "fürdő",
+  "style_id": "GD_F25_MONUMENT",
+  "style_label": "Monumentális dió–szürke nappali",
+  "module_id": "M25_GRAPHITE_BATH",
+  "camera_id": "BATH2_HERO",
+  "physical_camera": "BATH2_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Monumentális dió–szürke nappali a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Két fürdő, a zuhany részlete, előtér, folyosó és a háztartási helyiség. A zuhanyfej a két nézeten egységes."
+    ]
+  },
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v1",
+      "apartment": "A812",
+      "physical_room": "06.2",
+      "function": "fürdő",
+      "style_id": "GD_F25_MONUMENT",
+      "style_label": "Monumentális dió–szürke nappali",
+      "module_id": "M25_GRAPHITE_BATH",
+      "camera_id": "BATH2_HERO",
+      "physical_camera": "BATH2_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_BATH2_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Monumentális dió–szürke nappali a meglévő helyiség és kamera megtartásával.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "e012d38949d80b69d99a9c63d1644bbb4b835d3c85d97a2412310c0655faba7a",
+      "failure": "A zuhanyfej négyszögletes formája egyezik a zuhany részletnézetével."
+    }
+  ],
+  "sha256": "d7926ff52e14be079da9a12b89ab3a4abe8f1aecbaf295280cbd6b2901901679",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_MONUMENT_BATH2_HERO_NIGHT_v1.png",
+      "sha256": "e012d38949d80b69d99a9c63d1644bbb4b835d3c85d97a2412310c0655faba7a"
+    }
+  ],
+  "prompt_sha256": "85fd0902d5510f2fd4724a8358a954b9e96ac81de30f17ba228c74e048b9a0ff",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/01_1375059261286662.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/02_1375059257953329.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/03_1375059267953328.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD041/04_1375059264619995.jpg"
+  ],
+  "source_album_ids": [
+    "GD041"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "A902_GD_F23_WALNUT_DINING_Cam_12_NIGHT_v1",
+  "apartment": "A902",
+  "physical_room": "living_kitchen_dining",
+  "function": "konyha / étkező",
+  "style_id": "GD_F23_WALNUT_DINING",
+  "style_label": "Dió és fekete korongok",
+  "module_id": null,
+  "camera_id": "Cam_12",
+  "physical_camera": "Cam_12",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_12_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_WALNUT_DINING_Cam_12_NIGHT_v1.txt",
+  "status": "GENERATED_VISUALLY_REVIEWED",
+  "source_relationship": "INDEPENDENT_SINGLE_ALBUM",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "GD103 étkező–konyha anyagai, az A902 meglévő két konyhasorához igazítva. Négy szék, kompakt koronglámpa, dió tálca; a nagy falikép új, palettához illesztett absztrakt.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "PASS_WITH_LIMITATIONS",
+    "notes": [
+      "A902 diós sorozat vizuálisan átnézve, a meglévő kamerák, nyílászárók, padló, fehér mennyezet és egyetlen száraz szoba követésével.",
+      "A fő háló és a három alternatív funkció ugyanazon 05.1 szobát használja; GD2023_01, GD033 és GD036 külön projektek, kreatív forrástársak. A gyerekfunkció saját adaptáció a háló és dolgozó mintáiból.",
+      "A Cam_11c ágytengelyét és a Cam_02 esti kilátását javítottuk. A textilek redőiben és finom anyagmintákban nézetek közti eltérés lehetséges.",
+      "Generált koncepció: pontos méretek, bútorilleszkedés, kivitelezés, termékek, elektromos megoldások és költség még nem igazolt."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_02_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_12_NIGHT_v1.png",
+  "sha256": "12ce98816a6b4960dcfc92462726e5478eb0a1dd3ac9ffc55f8704fe488b1058",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WALNUT_DINING_Cam_12_DAY_v1.png",
+      "sha256": "7ba6d0235ea37b47b14eab587f81c93d58bfeec653316f6835a9fb045aefcdea"
+    }
+  ],
+  "prompt_sha256": "9f931a9f701ca3a4acfd9fd82084b8725fee9d0330277f0f6ebd8ad010fa9dca",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/01_866123958846864.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/02_866123962180197.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/03_866123965513530.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD103/04_866124082180185.jpg"
+  ],
+  "source_album_ids": [
+    "GD103"
+  ]
+}
