@@ -1,0 +1,57 @@
+{
+  "id": "A902_GD_GD24_F02_Cam_03_DAY_v1",
+  "apartment": "A902",
+  "physical_room": "living_kitchen_dining",
+  "function": "konyha",
+  "style_id": "GD_GD24_F02",
+  "style_label": "Calm / Marbella penthouse",
+  "module_id": null,
+  "camera_id": "Cam_03",
+  "physical_camera": "Cam_03",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_03.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_03_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_GD24_F02_Cam_03_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Calm / Marbella penthouse a meglévő A902 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A Calm nappali, étkező, konyha és fő háló öt beállításból, nappal és este."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_GD24_F02_Cam_12_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_GD24_F02_Cam_03_DAY_v1.png",
+  "sha256": "40c8e68306766ad4a9ffcfe6f16afb1e5ad8fc04a5ff90301b8a13e655ababd7",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_WARM_BLACK_Cam_03_DAY_v1.png",
+      "sha256": "4510d9d2e3e095f6501b6609e71183f8c40c098bbc74dd4c1a6bd67a8aa3c4a0"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_GD24_F02_Cam_12_DAY_v1.png",
+      "sha256": "9350c57330057733840be4a8931ea6f3bdecb7dfcb6b938832b3183efd3de380"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_01.jpg",
+      "sha256": "84df938234cdf1ee83e01e160c5d46c8eab8eb8010e3bacc82c0468e7cfa9292"
+    }
+  ],
+  "prompt_sha256": "856cfeafa6671f769c3b93956291a4a3f7b6a899acaf41adcc97b69c2fbc7fcb",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD061/GD061_03.jpg"
+  ],
+  "source_album_ids": [
+    "GD061"
+  ]
+}

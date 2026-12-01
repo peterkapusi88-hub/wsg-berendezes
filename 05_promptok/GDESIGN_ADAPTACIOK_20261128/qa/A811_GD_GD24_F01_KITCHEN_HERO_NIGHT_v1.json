@@ -1,0 +1,49 @@
+{
+  "id": "A811_GD_GD24_F01_KITCHEN_HERO_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "03-04",
+  "function": "konyha–étkező",
+  "style_id": "GD_GD24_F01",
+  "style_label": "50 m²-es társasházi lakás",
+  "module_id": null,
+  "camera_id": "KITCHEN_HERO",
+  "physical_camera": "KITCHEN_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_03.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_KITCHEN_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Az 50 m²-es forráscsaládból készült A811 öt nappali–esti párja. A háló textilje és sötét hátfala a folytatásalbum alapján."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_KITCHEN_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_KITCHEN_HERO_NIGHT_v1.png",
+  "sha256": "db76c42c04b9f4c182af5cb3449519c8ce6a433e374587e9ac460d8c4141b2bc",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_KITCHEN_HERO_DAY_v1.png",
+      "sha256": "b9603f1b58b95009500c71d8a8b9fc643673b8937f654372e21f27350a718503"
+    }
+  ],
+  "prompt_sha256": "dd09f86ed2677752fb91291889a074ef328e821f6ae9b84250e157edb6cfe84b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_01.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD059/GD059_03.jpg"
+  ],
+  "source_album_ids": [
+    "GD059"
+  ]
+}

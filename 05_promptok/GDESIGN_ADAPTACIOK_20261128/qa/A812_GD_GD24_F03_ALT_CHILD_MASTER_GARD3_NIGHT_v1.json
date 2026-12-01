@@ -1,0 +1,58 @@
+{
+  "id": "A812_GD_GD24_F03_ALT_CHILD_MASTER_GARD3_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "10.3",
+  "function": "gardrób",
+  "style_id": "GD_GD24_F03",
+  "style_label": "Slender",
+  "module_id": "M25_CHILD_GRAPHITE",
+  "camera_id": "GARD3_HERO",
+  "physical_camera": "GARD3_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_GARD3_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_ALT_CHILD_MASTER_GARD3_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Slender a meglévő helyiség és kamera megtartásával.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A főszoba három funkcióváltozata és az ezekhez illeszkedő gardróbátjárók."
+    ]
+  },
+  "dependent_function_alternative_group": "A812_05.3",
+  "related_room_function": "gyerekszoba",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_GARD3_HERO_NIGHT_v1.png",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_CHILD_MASTER_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_CHILD_MASTER_GARD3_NIGHT_v1.png",
+  "sha256": "87d5eebd7a3189a070a179c2cea68c1a580212314c4970a628e8574d97bbc68d",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_GARD3_HERO_NIGHT_v1.png",
+      "sha256": "8940a712e70083b49c6149964662cb4902006490cfff0300d78c351a3b316fbc"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_ALT_CHILD_MASTER_HERO_DAY_v1.png",
+      "sha256": "3396c67cedea829ea4e44f6effa1569dfefee4afe91e5106756892e402ac2c25"
+    }
+  ],
+  "prompt_sha256": "bc70a6c23248e6bfe1c6bc796991a62093321596758fa428c848a288147f546f",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "source_album_ids": [
+    "GD051"
+  ]
+}

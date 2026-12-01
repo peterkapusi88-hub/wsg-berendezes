@@ -1,0 +1,55 @@
+{
+  "id": "A811_GD_GD24_F01_BED1_MEDIA_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "gyerekszoba",
+  "style_id": "GD_GD24_F01",
+  "module_id": "M25_CHILD_GRAPHITE",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "camera_id": "BED1_MEDIA",
+  "physical_camera": "BED1_MEDIA",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_MEDIA_v1.png",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BED1_HERO_NIGHT_v1.png"
+  ],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_BED1_MEDIA_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A kisebb szoba négy funkciója, az alternatív felnőtt háló mindkét esti párja, szabad erkélykijárat."
+    ]
+  },
+  "style_label": "50 m²-es társasházi lakás",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő A811 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BED1_MEDIA_NIGHT_v1.png",
+  "sha256": "01583177ceec7d7b116c67252e689e480be9639ae2210a05383d2ffaf5fde1a1",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_F23_DUBAI_BED1_MEDIA_NIGHT_v1.png",
+      "sha256": "f491854d29881a934ed04ecb7a0783d1526d081eb74f85739eb70ad063dcefe4"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BED1_HERO_NIGHT_v1.png",
+      "sha256": "c450173ba92f4de7dc2ba6a646e55921f5a1b157e37e909eb05d5238871eeb5a"
+    }
+  ],
+  "prompt_sha256": "c81781ddbf60a25d17a7adabf55ff31399c1429d1a1b2a7fe7de9df52709bf31",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "source_album_ids": [
+    "GD051"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "A811_GD_GD24_F01_BATH2_SHOWER_NIGHT_v1",
+  "apartment": "A811",
+  "physical_room": "06.2",
+  "function": "fürdő – zuhany",
+  "style_id": "GD_GD24_F01",
+  "module_id": null,
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "camera_id": "BATH2_SHOWER",
+  "physical_camera": "BATH2_SHOWER",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_07.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+  "continuity_inputs": [],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_BATH2_SHOWER_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Az 50 m²-es referencia A811-adaptációja teljes, 34 képpel és hét nappali–esti párral."
+    ]
+  },
+  "style_label": "50 m²-es társasházi lakás",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő helyiség és kamera megtartásával.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BATH2_SHOWER_NIGHT_v1.png",
+  "sha256": "f0a3c92854b66b5185f5b465cf03c1fdf29b377f9fcefca008c9e135ec5a48a8",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BATH2_SHOWER_v1.png",
+      "sha256": "9d575f1e3b9c8057ffe53ebf8656e44505e3d7b2520449f2213084ac33fd7c2a"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_07.jpg",
+      "sha256": "7e191f27cafdc55623a6129326a17c0cbb204200a145ab66c1c9a2fc20c0f371"
+    }
+  ],
+  "prompt_sha256": "a832df2c4bd7f0095594d02fb5ef02e0f4bfa835081a8dd4c0f89c474e2e5f6b",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD2024_03/GD2024_03_07.jpg"
+  ],
+  "source_album_ids": [
+    "GD2024_03"
+  ]
+}

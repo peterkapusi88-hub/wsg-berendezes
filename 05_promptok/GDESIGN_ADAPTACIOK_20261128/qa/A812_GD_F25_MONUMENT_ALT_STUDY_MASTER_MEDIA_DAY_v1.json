@@ -1,0 +1,58 @@
+{
+  "id": "A812_GD_F25_MONUMENT_ALT_STUDY_MASTER_MEDIA_DAY_v1",
+  "apartment": "A812",
+  "physical_room": "05.3",
+  "function": "dolgozó",
+  "style_id": "GD_F25_MONUMENT",
+  "style_label": "Monumentális dió–szürke nappali",
+  "module_id": "M25_STUDY",
+  "camera_id": "MASTER_MEDIA",
+  "physical_camera": "MASTER_MEDIA",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_MASTER_MEDIA_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F25_MONUMENT_ALT_STUDY_MASTER_MEDIA_DAY_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Monumentális dió–szürke nappali a meglévő A812 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Az 05.3 gyerek-, dolgozó- és gardróbfunkciója két nézetből és a kapcsolódó gardróbból elkészült. A gyerekágy lábvégét, az ülőkét és az üveg tükröződését egyeztettem."
+    ]
+  },
+  "function_alternative_group": "A812_05.3",
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_MONUMENT_ALT_STUDY_MASTER_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_MONUMENT_ALT_STUDY_MASTER_MEDIA_DAY_v1.png",
+  "sha256": "e49c20e3664839b1c30bcb7fce29b103afcaf68e8847533f39cfffcf28200ace",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_ALT_STUDY_MASTER_MEDIA_DAY_v1.png",
+      "sha256": "6cafd348fea0b542745b8e5d1df39e02dd6408f6623555c8891169c17c7fb31f"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F25_MONUMENT_ALT_STUDY_MASTER_HERO_DAY_v1.png",
+      "sha256": "2dcaef26aee469574ff254cf69f9b0b8d4ebd7f26c27c52694d89b006f863fe1"
+    }
+  ],
+  "prompt_sha256": "7f627a25f862170876c2cd5c44d92b286538fd7b1508666c6153290d6cce61fe",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/01_1408167014642553.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/02_1408167004642554.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/03_1408167007975887.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD036/04_1408167011309220.jpg"
+  ],
+  "source_album_ids": [
+    "GD036"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "A812_GD_GD24_F03_KITCHEN_HERO_DAY_v2",
+  "apartment": "A812",
+  "physical_room": "living_kitchen_dining",
+  "function": "konyha / étkező",
+  "style_id": "GD_GD24_F03",
+  "style_label": "Slender",
+  "module_id": null,
+  "camera_id": "KITCHEN_HERO",
+  "physical_camera": "KITCHEN_HERO",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_05.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_06.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_KITCHEN_HERO_DAY_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Slender a meglévő A812 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A fő terek öt fénypárja, gardróbátjáró és a nagy szoba gyerekszoba-változata."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_LIVING_WINDOW_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_KITCHEN_HERO_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A812_GD_GD24_F03_KITCHEN_HERO_DAY_v1",
+      "apartment": "A812",
+      "physical_room": "living_kitchen_dining",
+      "function": "konyha / étkező",
+      "style_id": "GD_GD24_F03",
+      "style_label": "Slender",
+      "module_id": null,
+      "camera_id": "KITCHEN_HERO",
+      "physical_camera": "KITCHEN_HERO",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_05.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_06.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_KITCHEN_HERO_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_GD24_F03_KITCHEN_HERO_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "VERIFIED_ORIGINAL_FAMILY",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Slender a meglévő A812 lakás kiosztásán. A megadott eredeti stílusforrás alapján.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "continuity_inputs": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_LIVING_WINDOW_DAY_v1.png"
+      ],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_KITCHEN_HERO_DAY_v1.png",
+      "sha256": "826434be1597fa1040fa1a8744d3991cd9f9e07bfb395ef54a4c67e25c394db2",
+      "failure": "Az A812 konyhakép bal szélén a zárt függöny végig takarja az üveget."
+    }
+  ],
+  "sha256": "0d99fd172866b6b115f37417412f8b41d51479f21a30754b814076d052723a2a",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_GD24_F03_KITCHEN_HERO_DAY_v1.png",
+      "sha256": "826434be1597fa1040fa1a8744d3991cd9f9e07bfb395ef54a4c67e25c394db2"
+    }
+  ],
+  "prompt_sha256": "ccb591b798041f1a10ae8944ec8cf9cc983904c6582b35be078d4bf3862a7239",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_05.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD064/GD064_06.jpg"
+  ],
+  "source_album_ids": [
+    "GD064"
+  ]
+}

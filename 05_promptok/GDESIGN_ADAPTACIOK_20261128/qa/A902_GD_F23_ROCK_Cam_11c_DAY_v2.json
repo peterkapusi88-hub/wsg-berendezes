@@ -1,0 +1,83 @@
+{
+  "id": "A902_GD_F23_ROCK_Cam_11c_DAY_v2",
+  "apartment": "A902",
+  "physical_room": "05.1",
+  "function": "fő háló",
+  "style_id": "GD_F23_ROCK",
+  "style_label": "Fekete szikla és dió",
+  "module_id": "M23_ROCK_MASTER",
+  "camera_id": "Cam_11c",
+  "physical_camera": "Cam_11c",
+  "lighting": "DAY",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/01_840778878048039.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/02_840778891381371.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_ROCK_Cam_11c_DAY_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "Fekete szikla és dió a meglévő A902 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Az A902 szoba három alternatívájának két-két képe, a javított mosdópult és mind az öt világítási pár összevetve. A finom textúrák és apró tárgyak ábrázolása változhat."
+    ]
+  },
+  "continuity_inputs": [],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_ROCK_Cam_11c_DAY_v2.png",
+  "attempts": [
+    {
+      "id": "A902_GD_F23_ROCK_Cam_11c_DAY_v1",
+      "apartment": "A902",
+      "physical_room": "05.1",
+      "function": "fő háló",
+      "style_id": "GD_F23_ROCK",
+      "style_label": "Fekete szikla és dió",
+      "module_id": "M23_ROCK_MASTER",
+      "camera_id": "Cam_11c",
+      "physical_camera": "Cam_11c",
+      "lighting": "DAY",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/01_840778878048039.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/02_840778891381371.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A902_S18A_LakeForestPlus_Cam_11c_v1.png",
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A902_GD_F23_ROCK_Cam_11c_DAY_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "adaptation_notes_hu": "Fekete szikla és dió a meglévő A902 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "continuity_inputs": [],
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_ROCK_Cam_11c_DAY_v1.png",
+      "sha256": "d02ded241abffc057a3bd8178c6878cff4ffda4716717df7467fbc817f87fab5",
+      "failure": "Az éjjelibútor egyeztetése a fejvég felőli képpel."
+    }
+  ],
+  "sha256": "dbd59b39cffa930a5e58e7090783566a1753d9e7a94c8cf79da31b6dedba2a78",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A902_GD_F23_ROCK_Cam_11c_DAY_v1.png",
+      "sha256": "d02ded241abffc057a3bd8178c6878cff4ffda4716717df7467fbc817f87fab5"
+    }
+  ],
+  "prompt_sha256": "286c6117ef5a1e4f44bf234b93d78db71a45a5e5ee1403cb1be2142ff5cbb279",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/01_840778878048039.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/02_840778891381371.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD105/03_840778858048041.jpg"
+  ],
+  "source_album_ids": [
+    "GD105"
+  ]
+}

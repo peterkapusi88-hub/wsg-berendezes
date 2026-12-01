@@ -1,0 +1,83 @@
+{
+  "id": "A811_GD_GD24_F01_BED1_HERO_NIGHT_v2",
+  "apartment": "A811",
+  "physical_room": "05.1",
+  "function": "gyerekszoba",
+  "style_id": "GD_GD24_F01",
+  "module_id": "M25_CHILD_GRAPHITE",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "camera_id": "BED1_HERO",
+  "physical_camera": "BED1_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+  "continuity_inputs": [],
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_BED1_HERO_NIGHT_v2.txt",
+  "status": "GENERATED_REVIEWED",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "A kisebb szoba négy funkciója, az alternatív felnőtt háló mindkét esti párja, szabad erkélykijárat."
+    ]
+  },
+  "style_label": "50 m²-es társasházi lakás",
+  "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő A811 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BED1_HERO_NIGHT_v2.png",
+  "attempts": [
+    {
+      "id": "A811_GD_GD24_F01_BED1_HERO_NIGHT_v1",
+      "apartment": "A811",
+      "physical_room": "05.1",
+      "function": "gyerekszoba",
+      "style_id": "GD_GD24_F01",
+      "module_id": "M25_CHILD_GRAPHITE",
+      "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+      "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+      "camera_id": "BED1_HERO",
+      "physical_camera": "BED1_HERO",
+      "lighting": "NIGHT",
+      "source_images": [
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+        "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+      ],
+      "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A811_S18A_LakeForestPlus_BED1_HERO_v1.png",
+      "continuity_inputs": [],
+      "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A811_GD_GD24_F01_BED1_HERO_NIGHT_v1.txt",
+      "status": "REJECTED_VISUAL",
+      "validation": {
+        "geometry": "CONCEPT_NOT_VALIDATED",
+        "owner_approved": false,
+        "visual": "PENDING"
+      },
+      "style_label": "50 m²-es társasházi lakás",
+      "adaptation_notes_hu": "50 m²-es társasházi lakás a meglévő A811 lakás kiosztásán. Külön projektből választott helyiségforrás.",
+      "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BED1_HERO_NIGHT_v1.png",
+      "sha256": "c450173ba92f4de7dc2ba6a646e55921f5a1b157e37e909eb05d5238871eeb5a",
+      "failure": "Az erkélyajtó megközelítése szabad."
+    }
+  ],
+  "sha256": "e37dc45109430cd6b5544ae6d255eab87611d4ee0e6ac8db7832cbac70082804",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A811_GD_GD24_F01_BED1_HERO_NIGHT_v1.png",
+      "sha256": "c450173ba92f4de7dc2ba6a646e55921f5a1b157e37e909eb05d5238871eeb5a"
+    }
+  ],
+  "prompt_sha256": "9e79193a9437a53c42f71348bc5c6ed6f001798e0f057a091eb9c56eeb15a888",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/01_1303076825151573.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/02_1303076815151574.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD051/03_1303076955151560.jpg"
+  ],
+  "source_album_ids": [
+    "GD051"
+  ]
+}

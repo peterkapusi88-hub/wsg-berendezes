@@ -1,0 +1,61 @@
+{
+  "id": "A812_GD_F23_BRONZE_GALLERY_ENTRY_HERO_NIGHT_v1",
+  "apartment": "A812",
+  "physical_room": "entry",
+  "function": "előszoba",
+  "style_id": "GD_F23_BRONZE_GALLERY",
+  "style_label": "Bronz keretes lakógaléria",
+  "module_id": "M25_ENTRY_BRONZE",
+  "camera_id": "ENTRY_HERO",
+  "physical_camera": "ENTRY_HERO",
+  "lighting": "NIGHT",
+  "source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD037/03_1400288955430359.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD037/04_1400288952097026.jpg"
+  ],
+  "geometry_input": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+  "prompt": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/prompts/A812_GD_F23_BRONZE_GALLERY_ENTRY_HERO_NIGHT_v1.txt",
+  "status": "GENERATED_REVIEWED",
+  "source_relationship": "CREATIVE_COMPANION_DIFFERENT_PROJECT",
+  "functional_pairing": "CREATIVE_ADAPTATION_TO_EXISTING_APARTMENT",
+  "adaptation_notes_hu": "A GD037 album 3–4. fotója adja az előszoba forrástársát. A fehér bejárati ajtó és a közlekedősáv az eredeti helyén látható.",
+  "validation": {
+    "geometry": "CONCEPT_NOT_VALIDATED",
+    "owner_approved": false,
+    "visual": "REVIEWED_CONCEPT",
+    "limitations_hu": [
+      "Látvány alapján ellenőrzött koncepció. A nézetek között a finom textúra, a fémperem árnyalata és az apró dekoráció eltérhet."
+    ]
+  },
+  "continuity_inputs": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png"
+  ],
+  "output": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_ENTRY_HERO_NIGHT_v1.png",
+  "sha256": "cbc94b144a239fa1a4f12aee8fcadce7fb1b2a4c901ad5a808057812abf76256",
+  "input_integrity": [
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/S18_LAKE_FOREST_PLUS_20261123/renders/A812_S18A_LakeForestPlus_ENTRY_HERO_v1.png",
+      "sha256": "dd68f13563f0a15eedfeb1f9d40d0d72324a161fd8c3c3156823a5a614140dfb"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD037/03_1400288955430359.jpg",
+      "sha256": "54179331bb77b07200b31fcba97e25131ab5da9d826ab7effef9bac330007ff2"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD037/04_1400288952097026.jpg",
+      "sha256": "800ad17d7d60374752d631cd1478237d1eab1dacf23a708e363750eb19464204"
+    },
+    {
+      "path": "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/05_promptok/GDESIGN_ADAPTACIOK_20261128/renders/A812_GD_F23_BRONZE_GALLERY_LIVING_HERO_DAY_v1.png",
+      "sha256": "03af657ca60da5a916448693a4a37dd479558fadac0ad3a41e193ca1d4478a70"
+    }
+  ],
+  "prompt_sha256": "6138007ec2d572d4d942f86fd0c20a96e3c2ece6ae378b1fc68cdf31320cbe62",
+  "original_source_images": [
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD037/03_1400288955430359.jpg",
+    "/Users/peterkapusi/Documents/ChatGPT/WSG – Stíluslabor/02_referenciak/GDESIGN3D_20261127/facebook_full/GD037/04_1400288952097026.jpg"
+  ],
+  "source_album_ids": [
+    "GD037"
+  ]
+}
